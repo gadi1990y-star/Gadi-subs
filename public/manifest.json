@@ -1,0 +1,17 @@
+{
+  "id": "yr-srt-upload",
+  "version": "1.0.0",
+  "name": "כתוביות שלי - Gadi Subs",
+  "description": "כתוביות שהעליתי לאתר - נמשכות מ-GitHub לפי שם קובץ",
+  "resources": [
+    "subtitles"
+  ],
+  "types": [
+    "series",
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": []
+}
