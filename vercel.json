@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "api/upload.js": {
+      "maxDuration": 60
+    },
+    "api/translate.js": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/manifest.json",
+      "destination": "/api/manifest"
+    }
+  ]
+}
