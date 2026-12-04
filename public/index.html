@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>העלאת כתוביות לנוביו</title>
+<style>body{font-family:system-ui;background:#0f1115;color:#fff;max-width:720px;margin:0 auto;padding:20px} .card{background:#1a1d24;border-radius:16px;padding:20px;margin:14px 0} button{background:#e50914;color:#fff;border:0;padding:14px 20px;border-radius:12px;font-size:17px;width:100%;cursor:pointer;margin:8px 0} button.secondary{background:#333} input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#111;color:#fff;margin:8px 0;box-sizing:border-box} #log{background:#000;border-radius:12px;padding:12px;white-space:pre-wrap;min-height:100px;font-size:14px} small{color:#aaa} .ok{color:#4ade80} .err{color:#f87171}</style>
+</head><body>
+<h1>📺 העלאת כתוביות לנוביו</h1>
+<p>מעלים קובץ SRT → בוחרים שפה → שמים API → זה עולה ל-GitHub → ה-Addon מושך לנוביו לפי שם הקובץ.</p>
+<div class="card"><h2>1. הגדרות API (נשמרות רק בדפדפן שלך)</h2>
+<label>GitHub Token <small>(Personal Access Token עם הרשאת contents:write)</small></label>
+<input id="ghToken" type="password" placeholder="ghp_...">
+<label>Gemini API Key <small>(אופציונלי - רק אם רוצים תרגום אוטומטי מאנגלית)</small></label>
+<input id="geminiKey" type="password" placeholder="AIza...">
+<small>המפתחות לא נשמרים בשרת, רק נשלחים עם כל בקשה מהדפדפן שלך.</small>
+</div>
+<div class="card"><h2>2. העלאת קובץ SRT</h2>
+<input type="file" id="file" accept=".srt,.txt">
+<label>שם קובץ שישמר ב-GitHub <small>(חייב לכלול S51E151 - ככה נוביו מזהה את הפרק)</small></label>
+<input id="filename" placeholder="The_Young_and_the_Restless_S51E151_HEB.srt">
+<label>שפת הכתוביות</label>
+<select id="lang"><option value="HEB">עברית (HEB)</option><option value="ENG">אנגלית (ENG)</option><option value="ARA">ערבית (ARA)</option><option value="FRE">צרפתית (FRE)</option><option value="SPA">ספרדית (SPA)</option><option value="RUS">רוסית (RUS)</option></select>
+<label>סוג תוכן</label>
+    <select id="contentType"><option value="series">סדרה - פרק (למשל צעירים חסרי מנוח, דרגון בול סופר)</option><option value="movie">סרט (למשל דרגון בול סופר: ברולי, ורדים וחטאים)</option></select>
+    <label>מצב העלאה</label>
+    <select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן בעברית - העלה כמו שהוא, בלי תרגום</option><option value="translate">🤖 תרגם אוטומטית מאנגלית לשפה שבחרתי (עם Gemini)</option></select>
+<button id="go">⬆️ העלה ל-GitHub</button>
+<button class="secondary" id="check">בדוק מה נוביו יראה לפרק הזה</button>
+</div>
+<div class="card"><h2>לוג</h2><div id="log">מחכה...</div></div>
+<div class="card"><h2>3. הוסף לנוביו (פעם אחת)</h2>
+<p>נוביו &gt; Addons &gt; Add Addon &gt; הדבק:</p>
+<p><b id="manifestUrl">https://YOUR-APP.vercel.app/manifest.json</b></p>
+<small>החלף YOUR-APP בשם האפליקציה שלך ב-Vercel. אחרי זה, כל קובץ שתעלה כאן יופיע אוטומטית ב-CC של הפרק המתאים, לפי שם הקובץ.</small>
+</div>
+<script>
+const log = (m, cls='') => { const el = document.getElementById('log'); const d = document.createElement('div'); d.className = cls; d.textContent = m; el.appendChild(d); };
+document.getElementById('file').addEventListener('change', (e) => {
+  const f = e.target.files[0]; if (!f) return;
+  document.getElementById('filename').value = f.name;
+  log('נבחר: ' + f.name);
+});
+document.getElementById('go').onclick = async () => {
+  const f = document.getElementById('file').files[0];
+  const filename = document.getElementById('filename').value.trim();
+  const lang = document.getElementById('lang').value;
+  const ghToken = document.getElementById('ghToken').value.trim();
+  const geminiKey = document.getElementById('geminiKey').value.trim();
+  if (!f) { log('בחר קובץ SRT קודם', 'err'); return; }
+  if (!filename) { log('חסר שם קובץ', 'err'); return; }
+  if (document.getElementById('contentType').value === 'series' && !filename.toUpperCase().match(/S\d+E\d+/)) { log('לסדרה שם הקובץ חייב לכלול S51E151 (עונה+פרק) - אחרת נוביו לא ידע לאיזה פרק זה', 'err'); return; } if (document.getElementById('contentType').value === 'movie' && filename.length < 5) { log('לסרט תן שם מלא, למשל Dragon_Ball_Super_Broly_HEB.srt', 'err'); return; }
+  let srt = await f.text();
+  log('קורא קובץ... ' + srt.length + ' תווים');
+  if (document.getElementById('mode').value === 'translate') {
+    if (!geminiKey) { log('לתרגום צריך Gemini API Key', 'err'); return; }
+    log('מתרגם עם Gemini...');
+    const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-key': geminiKey }, body: JSON.stringify({ srt, targetLang: lang }) });
+    const tj = await tr.json();
+    if (!tj.ok) { log('שגיאת תרגום: ' + tj.error, 'err'); return; }
+    srt = tj.srt; log('תורגם: ' + tj.cues + ' כתוביות', 'ok');
+  }
+  log('מעלה ל-GitHub...');
+  const r = await fetch('/api/upload', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-github-token': ghToken }, body: JSON.stringify({ filename, srt, lang }) });
+  const j = await r.json();
+  if (j.ok) { log('✅ נשמר ב-GitHub: ' + j.filename, 'ok'); log('לינק: ' + j.githubUrl); log('עכשיו פתח את הפרק בנוביו, פתח CC - הכתובית תופיע שם.', 'ok'); }
+  else { log('❌ שגיאה: ' + j.error, 'err'); }
+};
+document.getElementById('check').onclick = async () => {
+  const filename = document.getElementById('filename').value;
+  const m = filename.toUpperCase().match(/S(\d+)E(\d+)/);
+  if (!m) { log('שם הקובץ חייב לכלול SxxExx', 'err'); return; }
+  const r = await fetch(`/api/subtitles?season=${parseInt(m[1])}&episode=${parseInt(m[2])}`);
+  const j = await r.json();
+  log('נוביו יראה לפרק הזה ' + j.subtitles.length + ' כתוביות: ' + j.subtitles.map(s => s.name + ' (' + s.lang + ')').join(', '));
+};
+document.getElementById('manifestUrl').textContent = location.origin + '/manifest.json';
+</script></body></html>
