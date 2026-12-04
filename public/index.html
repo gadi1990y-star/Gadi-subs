@@ -18,10 +18,7 @@
 <input id="filename" placeholder="The_Young_and_the_Restless_S51E151_HEB.srt">
 <label>שפת הכתוביות</label>
 <select id="lang"><option value="HEB">עברית (HEB)</option><option value="ENG">אנגלית (ENG)</option><option value="ARA">ערבית (ARA)</option><option value="FRE">צרפתית (FRE)</option><option value="SPA">ספרדית (SPA)</option><option value="RUS">רוסית (RUS)</option></select>
-<label>סוג תוכן</label>
-    <select id="contentType"><option value="series">סדרה - פרק (למשל צעירים חסרי מנוח, דרגון בול סופר)</option><option value="movie">סרט (למשל דרגון בול סופר: ברולי, ורדים וחטאים)</option></select>
-    <label>מצב העלאה</label>
-    <select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן בעברית - העלה כמו שהוא, בלי תרגום</option><option value="translate">🤖 תרגם אוטומטית מאנגלית לשפה שבחרתי (עם Gemini)</option></select>
+<label><input type="checkbox" id="translate" style="width:auto"> תרגם אוטומטית מאנגלית לשפה שבחרתי (עם Gemini)</label>
 <button id="go">⬆️ העלה ל-GitHub</button>
 <button class="secondary" id="check">בדוק מה נוביו יראה לפרק הזה</button>
 </div>
@@ -46,10 +43,10 @@ document.getElementById('go').onclick = async () => {
   const geminiKey = document.getElementById('geminiKey').value.trim();
   if (!f) { log('בחר קובץ SRT קודם', 'err'); return; }
   if (!filename) { log('חסר שם קובץ', 'err'); return; }
-  if (document.getElementById('contentType').value === 'series' && !filename.toUpperCase().match(/S\d+E\d+/)) { log('לסדרה שם הקובץ חייב לכלול S51E151 (עונה+פרק) - אחרת נוביו לא ידע לאיזה פרק זה', 'err'); return; } if (document.getElementById('contentType').value === 'movie' && filename.length < 5) { log('לסרט תן שם מלא, למשל Dragon_Ball_Super_Broly_HEB.srt', 'err'); return; }
+  if (!filename.toUpperCase().match(/S\d+E\d+/)) { log('שם הקובץ חייב לכלול S51E151 (עונה+פרק) - אחרת נוביו לא ידע לאיזה פרק זה', 'err'); return; }
   let srt = await f.text();
   log('קורא קובץ... ' + srt.length + ' תווים');
-  if (document.getElementById('mode').value === 'translate') {
+  if (document.getElementById('translate').checked) {
     if (!geminiKey) { log('לתרגום צריך Gemini API Key', 'err'); return; }
     log('מתרגם עם Gemini...');
     const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-key': geminiKey }, body: JSON.stringify({ srt, targetLang: lang }) });
