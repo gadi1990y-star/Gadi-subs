@@ -1,5 +1,5 @@
 // POST /api/translate - FINAL: supports both srt (full) and srtChunk (single chunk)
-// Model: gemini-3.8-flash (2.0-flash was removed by Google)
+// Model: gemini-3.5-flash-lite (2.0-flash was removed by Google)
 // Free tier: small chunks + retry on 429
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
@@ -30,7 +30,7 @@ module.exports = async (req, res) => {
       let lastErr = null;
       for (let attempt = 0; attempt < 4; attempt++) {
         try {
-          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${apiKey}`, {
+          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`, {
             method: 'POST', headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
           });
@@ -51,7 +51,7 @@ module.exports = async (req, res) => {
           return text.replace(/```srt|```/g, '').trim();
         } catch (e) {
           lastErr = e;
-          if (attempt < 3) { await sleep(5000); continue; }
+          if (attempt < 3) { await sleep(4000); // Lite: 15 RPM, 4s is safe continue; }
         }
       }
       throw lastErr || new Error('Failed chunk ' + chunkIndex);
@@ -65,11 +65,11 @@ module.exports = async (req, res) => {
     // Full mode: 30 cues + 5s pause
     const cues = inputSrt.trim().split(/\n\s*\n/);
     const out = [];
-    for (let i = 0; i < cues.length; i += 30) {
-      const chunk = cues.slice(i, i + 30).join('\n\n');
+    for (let i = 0; i < cues.length; i += 150) {
+      const chunk = cues.slice(i, i + 150).join('\n\n');
       const translated = await translateOneChunk(chunk, Math.floor(i/30)+1);
       out.push(translated);
-      if (i + 30 < cues.length) await sleep(5000);
+      if (i + 30 < cues.length) await sleep(4000); // Lite: 15 RPM, 4s is safe
     }
     const finalSrt = out.join('\n\n') + '\n';
     const outCues = finalSrt.trim().split(/\n\s*\n/).filter(b => b.includes('-->')).length;
