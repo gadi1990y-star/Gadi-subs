@@ -11,6 +11,8 @@ module.exports = async (req, res) => {
   try {
     const { filename, srt, lang } = req.body || {};
     if (!filename || !srt) return res.status(400).json({ error: 'חסר filename או srt' });
+        if (srt.length < 500) return res.status(400).json({ error: 'SRT קטן מדי - לא כתוביות אמיתיות, כנראה שגיאת תרגום. לא שומר.' });
+        if (!srt.includes('-->')) return res.status(400).json({ error: 'SRT בלי זמנים - לא תקין.' });
     const token = req.headers['x-github-token'] || process.env.GITHUB_TOKEN;
     const user = process.env.GITHUB_USER;
     const repo = process.env.GITHUB_REPO || 'yr-hebrew-subs';
