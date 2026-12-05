@@ -1,8 +1,6 @@
-// POST /api/translate - FINAL: supports both srt (full) and srtChunk (single chunk)
-// Model: gemini-3.5-flash-lite (2.0-flash was removed by Google)
-// Free tier: small chunks + retry on 429
-const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-
+// POST /api/translate - RELIABLE like Shonti: one chunk per request, slow but never fails
+// Client sends one chunk at a time, waits 15s between chunks, retries on 429
+// Vercel timeout is 10s on Hobby - so server must finish FAST (one chunk only), client does the waiting
 module.exports = async (req, res) => {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type, x-gemini-key');
@@ -10,74 +8,52 @@ module.exports = async (req, res) => {
   if (req.method !== 'POST') return res.status(405).json({ error: 'POST only' });
   try {
     const body = req.body || {};
-    // Accept BOTH field names - this fixes "חסר srt" when site sends srtChunk
     const inputSrt = body.srtChunk || body.srt || body.text || '';
     const targetLang = body.targetLang || 'HEB';
     const sourceLang = body.sourceLang || 'ENG';
-    const isChunk = body.isChunk === true || !!body.srtChunk;
-    if (!inputSrt || inputSrt.length < 10) {
-      return res.status(400).json({ error: 'חסר srt - השרת קיבל קובץ ריק. ודא שהאתר שולח srtChunk או srt. קיבל שדות: ' + Object.keys(body).join(', ') });
-    }
-    const apiKey = req.headers['x-gemini-key'] || process.env.GEMINI_API_KEY;
-    if (!apiKey) return res.status(500).json({ error: 'חסר GEMINI_API_KEY' });
+    if (!inputSrt || inputSrt.length < 10) return res.status(400).json({ error: 'חסר srt' });
+    const apiKey = (req.headers['x-gemini-key'] || process.env.GEMINI_API_KEY || '').toString().trim();
+    if (!apiKey) return res.status(500).json({ error: 'חסר GEMINI_API_KEY - הכנס מפתח כמו בשונטי' });
 
-    const langMapFull = { HEB: 'Hebrew', ENG: 'English', TUR: 'Turkish', ARA: 'Arabic', FRE: 'French', SPA: 'Spanish', RUS: 'Russian', JPN: 'Japanese' };
-    const langName = langMapFull[targetLang] || targetLang || 'Hebrew';
-    const srcName = langMapFull[sourceLang] || sourceLang || 'English';
+    const langMap = { HEB: 'Hebrew', ENG: 'English', TUR: 'Turkish', ARA: 'Arabic', FRE: 'French', SPA: 'Spanish', RUS: 'Russian' };
+    const langName = langMap[targetLang] || 'Hebrew';
+    const srcName = langMap[sourceLang] || 'English';
 
-    async function translateOneChunk(chunkText, chunkIndex) {
-      const prompt = `Translate these SRT subtitles from ${srcName} to spoken ${langName}. Keep cue numbers and timestamps EXACTLY. Remove speaker prefixes like "Phyllis:". Max 2 lines per cue. Return ONLY SRT:\n\n${chunkText}`;
-      let lastErr = null;
-      for (let attempt = 0; attempt < 4; attempt++) {
-        try {
-          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`, {
-            method: 'POST', headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
-          });
-          const j = await r.json();
-          if (j?.error) {
-            const msg = j.error.message || JSON.stringify(j.error);
-            if (r.status === 429 || msg.toLowerCase().includes('quota') || msg.toLowerCase().includes('rate')) {
-              const wait = [15000, 30000, 60000][attempt] || 60000;
-              console.log(`Chunk ${chunkIndex}: quota, waiting ${wait}ms`);
-              await sleep(wait);
-              lastErr = new Error('Quota: ' + msg);
-              continue;
-            }
-            throw new Error('Gemini API error: ' + msg);
-          }
-          const text = j?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-          if (!text) throw new Error('Gemini returned empty');
-          return text.replace(/```srt|```/g, '').trim();
-        } catch (e) {
-          lastErr = e;
-          if (attempt < 3) { await sleep(4000); // Lite: 15 RPM, 4s is safe continue; }
+    const prompt = `Translate these SRT subtitles from ${srcName} to spoken ${langName}. Keep cue numbers and timestamps EXACTLY. Remove speaker prefixes like "Phyllis:". Max 2 lines per cue. Return ONLY SRT:\n\n${inputSrt}`;
+
+    // Try models in order - if one is down, try next
+    const models = ['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.8-flash'];
+    let lastErr = null;
+    for (const model of models) {
+      try {
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.2 } })
+        });
+        const j = await r.json();
+        if (j?.error) {
+          const msg = j.error.message || JSON.stringify(j.error);
+          if (r.status === 404) { lastErr = new Error('Model ' + model + ' not found'); continue; }
+          // Return quota error to client so client waits and retries - do NOT fail
+          if (r.status === 429) return res.status(429).json({ error: 'QUOTA: ' + msg, retryAfter: 60 });
+          if (r.status === 403) return res.status(403).json({ error: 'מפתח לא תקין (403) - בדוק את המפתח כמו בשונטי' });
+          if (r.status === 400 && msg.toLowerCase().includes('api key')) return res.status(400).json({ error: 'מפתח API לא תקין' });
+          throw new Error('Gemini [' + r.status + '] ' + msg);
         }
+        const text = j?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+        if (!text) throw new Error('Gemini returned empty');
+        const clean = text.replace(/```srt|```/g, '').trim();
+        if (!clean.includes('-->')) throw new Error('Gemini returned no timestamps');
+        return res.json({ ok: true, srt: clean, model });
+      } catch (e) {
+        lastErr = e;
+        if (String(e.message).includes('not found')) continue;
+        // Other error - try next model
+        continue;
       }
-      throw lastErr || new Error('Failed chunk ' + chunkIndex);
     }
-
-    if (isChunk) {
-      const out = await translateOneChunk(inputSrt, 0);
-      return res.json({ ok: true, srt: out, isChunk: true });
-    }
-
-    // Full mode: 30 cues + 5s pause
-    const cues = inputSrt.trim().split(/\n\s*\n/);
-    const out = [];
-    for (let i = 0; i < cues.length; i += 150) {
-      const chunk = cues.slice(i, i + 150).join('\n\n');
-      const translated = await translateOneChunk(chunk, Math.floor(i/30)+1);
-      out.push(translated);
-      if (i + 30 < cues.length) await sleep(4000); // Lite: 15 RPM, 4s is safe
-    }
-    const finalSrt = out.join('\n\n') + '\n';
-    const outCues = finalSrt.trim().split(/\n\s*\n/).filter(b => b.includes('-->')).length;
-    if (finalSrt.length < 500) return res.status(500).json({ error: 'Gemini החזיר תשובה ריקה' });
-    if (outCues < cues.length * 0.5) return res.status(500).json({ error: `Gemini החזיר רק ${outCues} מתוך ${cues.length}` });
-    return res.json({ ok: true, srt: finalSrt, cues: cues.length, outCues });
+    return res.status(500).json({ error: String(lastErr?.message || 'All models failed') });
   } catch (e) {
-    console.error(e);
     return res.status(500).json({ error: String(e.message || e) });
   }
 };
