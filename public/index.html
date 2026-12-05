@@ -34,6 +34,14 @@
 <button id="go">⬆️ העלה ל-GitHub</button>
 <button class="secondary" id="check">בדוק מה נוביו יראה לפרק הזה</button>
 </div>
+
+<div class="card"><h2>📁 תרגום תיקייה - אחד אחד, אוטומטי</h2>
+<p>בחר את כל הקבצים האנגליים בבת אחת - האתר יתרגם פרק, ישמור ל-GitHub, ויעבור לבא בתור. אתה בוחר פעם אחת והולך.</p>
+<input type="file" id="folderFiles" multiple accept=".srt,.txt">
+<p><small>טיפ: במחשב - Ctrl+A לבחירת כל הקבצים בתיקייה. בטלפון - בחר כמה קבצים ביחד.</small></p>
+<button id="goFolder">📁 תרגם את כל התיקייה - אחד אחד</button>
+<div id="folderList" style="font-size:13px;opacity:.9;margin-top:8px"></div>
+</div>
 <div class="card"><h2>לוג</h2><div id="log">מחכה...</div></div>
 <div class="card"><h2>3. הוסף לנוביו (פעם אחת)</h2>
 <p>נוביו &gt; Addons &gt; Add Addon &gt; הדבק:</p>
@@ -159,6 +167,85 @@ document.getElementById('go').onclick = async () => {
   if (j.ok) { log('✅ נשמר ב-GitHub: ' + j.filename, 'ok'); log('לינק: ' + j.githubUrl); log('עכשיו פתח את הפרק בנוביו, פתח CC - הכתובית תופיע שם.', 'ok'); }
   else { log('❌ שגיאה: ' + j.error, 'err'); }
 };
+
+document.getElementById('folderFiles').addEventListener('change', (e) => {
+  const files = Array.from(e.target.files || []);
+  const list = document.getElementById('folderList');
+  if (!files.length) { list.textContent = ''; return; }
+  // Sort by episode number SxxExx if present
+  files.sort((a,b) => {
+    const ma = a.name.toUpperCase().match(/S(\d+)E(\d+)/);
+    const mb = b.name.toUpperCase().match(/S(\d+)E(\d+)/);
+    if (ma && mb) return (parseInt(ma[1])*1000+parseInt(ma[2])) - (parseInt(mb[1])*1000+parseInt(mb[2]));
+    return a.name.localeCompare(b.name);
+  });
+  // Store sorted back via a global
+  window._folderFiles = files;
+  list.innerHTML = 'נבחרו ' + files.length + ' קבצים:<br>' + files.map((f,i) => (i+1) + '. ' + f.name).join('<br>');
+  log('נבחרו ' + files.length + ' קבצים לתרגום תיקייה, ממוינים לפי פרק', 'ok');
+});
+document.getElementById('goFolder').onclick = async () => {
+  const files = window._folderFiles || Array.from(document.getElementById('folderFiles').files || []);
+  if (!files.length) { log('בחר קבצים קודם - כפתור בחר קבצים למעלה', 'err'); return; }
+  const ghToken = getTrim('ghToken');
+  saveAllKeys(); const geminiKey = getAllKeys().join(',');
+  const lang = getVal('lang', 'HEB');
+  const sourceLang = getVal('sourceLang', 'ENG');
+  if (!geminiKey) { log('לתרגום צריך Gemini API Key', 'err'); return; }
+  log('🚀 מתחיל תרגום תיקייה: ' + files.length + ' פרקים, אחד אחד. אל תסגור את הדף.', 'ok');
+  for (let fi = 0; fi < files.length; fi++) {
+    const f = files[fi];
+    // Build HEB filename: The.Young...S51E171.en.srt -> The.Young...S51E171.HEB.srt
+    let outName = f.name.replace(/\.txt$/i, '.srt').replace(/\.en(\.srt)$/i, '.HEB.srt').replace(/_en(\.srt)$/i, '_HEB.srt');
+    if (!/HEB/i.test(outName)) outName = outName.replace(/\.srt$/i, '.HEB.srt');
+    log('=== פרק ' + (fi+1) + '/' + files.length + ': ' + f.name + ' -> ' + outName + ' ===', 'ok');
+    try {
+      let srt = await f.text();
+      const allCues = srt.trim().split(/\n\s*\n/);
+      const CHUNK = 100;
+      const total = Math.ceil(allCues.length / CHUNK);
+      log('  ' + allCues.length + ' כתוביות, ' + total + ' חתיכות של 100');
+      const translatedParts = [];
+      let failed = false;
+      for (let i = 0; i < allCues.length; i += CHUNK) {
+        const part = allCues.slice(i, i + CHUNK).join('\n\n');
+        const chunkNum = Math.floor(i / CHUNK) + 1;
+        let done = false;
+        const waits = [10000, 20000, 30000, 60000, 120000];
+        for (let attempt = 0; attempt < 5 && !done; attempt++) {
+          try {
+            const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-keys': geminiKey }, body: JSON.stringify({ srtChunk: part, isChunk: true, targetLang: lang, sourceLang: sourceLang }) });
+            const tj = await tr.json();
+            if (tr.status === 422) throw new Error('STRICT - ג\'מיני חיבר משפטים, מנסה שוב מיד');
+            if (tr.status === 429 || (tj.error && tj.error.includes('QUOTA'))) throw new Error('QUOTA - גוגל ביקשה לחכות');
+            if (!tj.ok) throw new Error(tj.error || 'שגיאה');
+            translatedParts.push(tj.srt);
+            done = true;
+            log('  חתיכה ' + chunkNum + '/' + total + ' ✅');
+          } catch (e) {
+            if (String(e.message).includes('STRICT')) { log('  חתיכה ' + chunkNum + ' - חיבר משפטים, מנסה שוב מיד...'); continue; }
+            log('  חתיכה ' + chunkNum + ' - מחכה ' + Math.floor(waits[attempt]/1000) + ' שניות... ' + e.message);
+            await new Promise(r => setTimeout(r, waits[attempt]));
+          }
+        }
+        if (!done) { log('  ❌ פרק ' + f.name + ' נכשל בחתיכה ' + chunkNum + ' - מדלג לפרק הבא, תנסה אותו שוב אחר כך', 'err'); failed = true; break; }
+        if (i + CHUNK < allCues.length) await new Promise(r => setTimeout(r, 2000));
+      }
+      if (failed) continue;
+      srt = translatedParts.join('\n\n') + '\n';
+      log('  מעלה ל-GitHub: ' + outName + '...');
+      const r = await fetch('/api/upload', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-github-token': ghToken }, body: JSON.stringify({ filename: outName, srt, lang }) });
+      const j = await r.json();
+      if (j.ok) log('  ✅ נשמר: ' + outName + ' - מופיע בנוביו כעברית (Gadi)', 'ok');
+      else { log('  ❌ שגיאת העלאה: ' + j.error, 'err'); }
+      if (fi + 1 < files.length) { log('  הפסקה 3 שניות לפני הפרק הבא...'); await new Promise(r => setTimeout(r, 3000)); }
+    } catch (e) {
+      log('  ❌ שגיאה בפרק ' + f.name + ': ' + e.message, 'err');
+    }
+  }
+  log('🎉 סיימנו את כל התיקייה: ' + files.length + ' פרקים. פתח נוביו - כולם שם.', 'ok');
+};
+
 document.getElementById('check').onclick = async () => {
   const filename = getTrim('filename');
   const m = filename.toUpperCase().match(/S(\d+)E(\d+)/);
