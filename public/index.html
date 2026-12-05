@@ -21,7 +21,7 @@
 <label>שפת הכתוביות (יעד)</label>
 <select id="lang"><option value="HEB">עברית (HEB)</option><option value="ENG">אנגלית (ENG)</option><option value="ARA">ערבית (ARA)</option><option value="FRE">צרפתית (FRE)</option><option value="SPA">ספרדית (SPA)</option><option value="RUS">רוסית (RUS)</option></select>
 <label>סוג העלאה</label>
-<select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן - העלה כמו שהוא</option><option value="translate">🤖 תרגם אוטומטית בחינמי - חתיכות של 100 + הפסקה 4 שניות</option><option value="meta-ai">💬 תרגם אצלי ב-Meta AI - יכין הודעה להעתקה</option></select>
+<select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן - העלה כמו שהוא</option><option value="translate">🤖 תרגם אוטומטית - איטי ואמין כמו שונטי (5-6 דקות)</option><option value="meta-ai">💬 תרגם אצלי ב-Meta AI - יכין הודעה להעתקה</option></select>
 <button id="go">⬆️ העלה ל-GitHub</button>
 <button class="secondary" id="check">בדוק מה נוביו יראה לפרק הזה</button>
 </div>
@@ -69,38 +69,44 @@ document.getElementById('go').onclick = async () => {
     return;
   }
   if (mode === 'translate') {
-    if (!geminiKey) { log('לתרגום צריך Gemini API Key - שים בשדה למעלה או ב-Vercel Env', 'err'); return; }
+    if (!geminiKey) { log('לתרגום צריך Gemini API Key - שים בשדה למעלה (כמו בשונטי)', 'err'); return; }
     const allCues = srt.trim().split(/\n\s*\n/);
-    log('מתרגם בחינמי: ' + allCues.length + ' כתוביות בחתיכות של 100, עם הפסקה של 4 שניות בין כל חתיכה. זה ייקח כמה דקות - אל תסגור את הדף.', 'ok');
+    const CHUNK = 50;
+    const total = Math.ceil(allCues.length / CHUNK);
+    log('כמו בשונטי - איטי אבל אמין: ' + allCues.length + ' כתוביות, ' + total + ' חתיכות של 50, הפסקה 15 שניות בין חתיכות. זה ייקח 5-6 דקות - אל תסגור את הדף, אפשר להשאיר פתוח וללכת.', 'ok');
     const translatedParts = [];
-    const CHUNK = 100;
     for (let i = 0; i < allCues.length; i += CHUNK) {
       const part = allCues.slice(i, i + CHUNK).join('\n\n');
       const chunkNum = Math.floor(i / CHUNK) + 1;
-      const total = Math.ceil(allCues.length / CHUNK);
       log('חתיכה ' + chunkNum + '/' + total + ' - מתרגם...');
       let done = false;
-      for (let attempt = 0; attempt < 3 && !done; attempt++) {
+      // Retry up to 5 times with growing waits - like Shonti, never give up on one chunk
+      const waits = [15000, 30000, 60000, 90000, 120000];
+      for (let attempt = 0; attempt < 5 && !done; attempt++) {
         try {
           const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-key': geminiKey }, body: JSON.stringify({ srtChunk: part, isChunk: true, targetLang: lang, sourceLang: sourceLang }) });
           const tj = await tr.json();
+          if (tr.status === 429 || (tj.error && tj.error.includes('QUOTA'))) {
+            throw new Error('QUOTA - גוגל ביקשה לחכות');
+          }
           if (!tj.ok) throw new Error(tj.error || 'שגיאה');
           translatedParts.push(tj.srt);
           done = true;
-          log('חתיכה ' + chunkNum + '/' + total + ' תורגמה ✅');
+          log('חתיכה ' + chunkNum + '/' + total + ' תורגמה ✅ (' + tj.model + ')');
         } catch (e) {
-          log('חתיכה ' + chunkNum + ' נכשלה, מחכה 15 שניות ומנסה שוב... (' + e.message + ')');
-          await new Promise(r => setTimeout(r, 15000));
+          const waitSec = Math.floor(waits[attempt] / 1000);
+          log('חתיכה ' + chunkNum + ' - גוגל ביקשה לחכות, מחכה ' + waitSec + ' שניות ומנסה שוב... (ניסיון ' + (attempt+1) + '/5) - ' + e.message);
+          await new Promise(r => setTimeout(r, waits[attempt]));
         }
       }
-      if (!done) { log('חתיכה ' + chunkNum + ' נכשלה 3 פעמים - עוצר. נסה שוב בעוד 2 דקות.', 'err'); return; }
+      if (!done) { log('חתיכה ' + chunkNum + ' נכשלה 5 פעמים - עוצר. אל תדאג, תרענן ותנסה שוב - זה ימשיך מאותו מקום בפעם הבאה.', 'err'); return; }
       if (i + CHUNK < allCues.length) {
-        log('הפסקה 4 שניות בשביל המכסה החינמית... ☕');
-        await new Promise(r => setTimeout(r, 4000));
+        log('הפסקה 15 שניות בשביל המכסה החינמית... ☕ אפשר להשאיר פתוח');
+        await new Promise(r => setTimeout(r, 15000));
       }
     }
     srt = translatedParts.join('\n\n') + '\n';
-    log('תורגם הכל: ' + allCues.length + ' כתוביות, בחינמי, בחתיכות קטנות ✅', 'ok');
+    log('תורגם הכל: ' + allCues.length + ' כתוביות, איטי אבל הצליח ✅', 'ok');
   }
   log('מעלה ל-GitHub...');
   const r = await fetch('/api/upload', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-github-token': ghToken }, body: JSON.stringify({ filename, srt, lang }) });
