@@ -18,7 +18,10 @@
 <input id="filename" placeholder="The_Young_and_the_Restless_S51E151_HEB.srt">
 <label>שפת הכתוביות</label>
 <select id="lang"><option value="HEB">עברית (HEB)</option><option value="ENG">אנגלית (ENG)</option><option value="ARA">ערבית (ARA)</option><option value="FRE">צרפתית (FRE)</option><option value="SPA">ספרדית (SPA)</option><option value="RUS">רוסית (RUS)</option></select>
-<label><input type="checkbox" id="translate" style="width:auto"> תרגם אוטומטית מאנגלית לשפה שבחרתי (עם Gemini)</label>
+<label>שפת המקור של ה-SRT שהעלית (מאיזו שפה לתרגם)</label>
+<select id="sourceLang"><option value="ENG">אנגלית (ENG)</option><option value="TUR">טורקית (TUR) - לורדים וחטאים</option><option value="HEB">עברית (HEB)</option><option value="ARA">ערבית (ARA)</option><option value="SPA">ספרדית (SPA)</option><option value="FRE">צרפתית (FRE)</option></select>
+<label>סוג העלאה</label>
+<select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן - העלה כמו שהוא, בלי תרגום</option><option value="translate">🤖 תרגם אוטומטית משפת המקור לשפה שבחרתי (עם Gemini)</option></select>
 <button id="go">⬆️ העלה ל-GitHub</button>
 <button class="secondary" id="check">בדוק מה נוביו יראה לפרק הזה</button>
 </div>
@@ -30,6 +33,16 @@
 </div>
 <script>
 const log = (m, cls='') => { const el = document.getElementById('log'); const d = document.createElement('div'); d.className = cls; d.textContent = m; el.appendChild(d); };
+
+    // שמירת API - לא נמחק יותר
+    try {
+      const sGh = localStorage.getItem('yr_gh_token'); const sGem = localStorage.getItem('yr_gemini_key');
+      if (sGh) document.getElementById('ghToken').value = sGh;
+      if (sGem) document.getElementById('geminiKey').value = sGem;
+    } catch {}
+    document.getElementById('ghToken').addEventListener('input', e => { try { localStorage.setItem('yr_gh_token', e.target.value.trim()); } catch {} });
+    document.getElementById('geminiKey').addEventListener('input', e => { try { localStorage.setItem('yr_gemini_key', e.target.value.trim()); } catch {} });
+
 document.getElementById('file').addEventListener('change', (e) => {
   const f = e.target.files[0]; if (!f) return;
   document.getElementById('filename').value = f.name;
@@ -46,10 +59,10 @@ document.getElementById('go').onclick = async () => {
   if (!filename.toUpperCase().match(/S\d+E\d+/)) { log('שם הקובץ חייב לכלול S51E151 (עונה+פרק) - אחרת נוביו לא ידע לאיזה פרק זה', 'err'); return; }
   let srt = await f.text();
   log('קורא קובץ... ' + srt.length + ' תווים');
-  if (document.getElementById('translate').checked) {
+  if (document.getElementById('mode').value === 'translate') {
     if (!geminiKey) { log('לתרגום צריך Gemini API Key', 'err'); return; }
     log('מתרגם עם Gemini...');
-    const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-key': geminiKey }, body: JSON.stringify({ srt, targetLang: lang }) });
+    const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-key': geminiKey }, body: JSON.stringify({ srt, targetLang: lang, sourceLang: document.getElementById('sourceLang').value }) });
     const tj = await tr.json();
     if (!tj.ok) { log('שגיאת תרגום: ' + tj.error, 'err'); return; }
     srt = tj.srt; log('תורגם: ' + tj.cues + ' כתוביות', 'ok');
