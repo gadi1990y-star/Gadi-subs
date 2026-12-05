@@ -1,51 +1,70 @@
-// GET /api/subtitles?season=51&episode=151  (series)
-// GET /api/subtitles?imdb=tt1234567 (movie, e.g. Dragon Ball Super: Broly)
-// Addon pulls from GitHub by FILENAME:
-// Series: ..._S51E151_HEB.srt -> matches S51E151
-// Movie:  Dragon_Ball_Super_Broly_HEB.srt -> matches by title/imdb mapping in movies.json
-//         OR Dragon_Ball_Super_Broly_tt1234567_HEB.srt -> matches by tt id in filename
-// Language from suffix: _HEB / _ENG / _ARA / _FRE / _SPA / _RUS
-const MOVIES = {
-  // Add your movies here: imdbId -> keywords in filename (lowercase, no spaces)
-  // Dragon Ball Super: Broly
-  'tt7961060': ['broly', 'dragonballsuperbroly', 'dragon_ball_super_broly'],
-  // Dragon Ball Super: Super Hero
-  'tt14614892': ['superhero', 'super_hero'],
-  // Add more movies in movies.json in GitHub repo - this file is fallback
-};
+// GET /api/subtitles.js - Dynamic Stremio subtitles endpoint for Nuvio
+// Nuvio calls: /subtitles/series/:id.json where id = ttXXXX:Season:Episode  e.g. tt0574496:51:169
+// This scans GitHub repo Gadi-subs for *.srt files containing S51E169 and returns them.
+// Also supports query: /api/subtitles?season=51&episode=169  or  ?sxxexx=S51E169
+
 module.exports = async (req, res) => {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Content-Type', 'application/json');
-  const { season, episode, imdb } = req.query;
-  const user = process.env.GITHUB_USER;
-  const repo = process.env.GITHUB_REPO || 'yr-hebrew-subs';
-  const token = process.env.GITHUB_TOKEN;
-  const pad = (n) => String(n).padStart(2, '0');
-  const needleSeries = (season && episode) ? `S${pad(season)}E${pad(episode)}` : null;
-  const needleImdb = imdb ? imdb.toLowerCase() : null;
-  const movieKeywords = imdb && MOVIES[imdb] ? MOVIES[imdb] : [];
+  if (req.method === 'OPTIONS') return res.status(200).end();
   try {
-    const r = await fetch(`https://api.github.com/repos/${user}/${repo}/contents/`, {
-      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': 'yr-addon' }
-    });
-    if (!r.ok) return res.json({ subtitles: [] });
-    const files = await r.json();
+    const url = new URL(req.url, 'http://localhost');
+    // Try to get SxxExx from query or from path
+    let sxxexx = (url.searchParams.get('sxxexx') || url.searchParams.get('episodeId') || '').toUpperCase();
+    let season = url.searchParams.get('season');
+    let episode = url.searchParams.get('episode');
+
+    // Parse Stremio path: /subtitles/series/tt123:51:169.json  -> req.url contains it when using vercel rewrite
+    // Also Vercel passes /api/subtitles? id in query if rewrite uses ?id=
+    const rawId = url.searchParams.get('id') || url.searchParams.get('type') || '';
+    const pathParts = url.pathname.split('/');
+    // Look for something like tt...:51:169 in path or query
+    const combined = req.url + ' ' + JSON.stringify(req.query || {});
+    const m = combined.match(/:(\d{1,3}):(\d{1,3})/);
+    if (m) { season = m[1]; episode = m[2]; }
+    // Also S51E169 directly in URL
+    const m2 = combined.match(/S(\d{1,3})E(\d{1,3})/i);
+    if (m2) { season = m2[1]; episode = m2[2]; }
+
+    if (!sxxexx && season && episode) {
+      sxxexx = 'S' + String(season).padStart(2,'0') + 'E' + String(episode).padStart(2,'0');
+    }
+    if (!sxxexx) {
+      // No episode - return empty, Nuvio will show no subs (not error)
+      return res.json({ subtitles: [] });
+    }
+
+    const token = process.env.GITHUB_TOKEN;
+    const user = process.env.GITHUB_USER || 'gadi1990y-star';
+    const repo = process.env.GITHUB_REPO || 'Gadi-subs';
+    // List repo root via GitHub API
+    const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'gadi-subs-addon' };
+    if (token) headers.Authorization = `Bearer ${token}`;
+    const listRes = await fetch(`https://api.github.com/repos/${user}/${repo}/contents/`, { headers });
+    if (!listRes.ok) {
+      console.error('GitHub list failed', listRes.status);
+      return res.json({ subtitles: [] });
+    }
+    const files = await listRes.json();
     const subs = [];
-    const langMap = { HEB: { lang: 'heb', name: 'עברית' }, ENG: { lang: 'eng', name: 'English' }, ARA: { lang: 'ara', name: 'Arabic' }, FRE: { lang: 'fre', name: 'French' }, SPA: { lang: 'spa', name: 'Spanish' }, RUS: { lang: 'rus', name: 'Russian' }, JPN: { lang: 'jpn', name: 'Japanese' } };
     for (const f of files) {
-      if (!f.name.endsWith('.srt')) continue;
-      const upper = f.name.toUpperCase();
-      const lower = f.name.toLowerCase().replace(/[^a-z0-9]/g, '');
-      let match = false;
-      if (needleSeries && upper.includes(needleSeries)) match = true;
-      if (needleImdb && lower.includes(needleImdb.replace('tt','tt'))) match = true;
-      if (movieKeywords.some(k => lower.includes(k.replace(/[^a-z0-9]/g,'')))) match = true;
-      // Fallback: if Nuvio asks for a movie and filename has no SxxExx, and user uploaded it as movie - match by checking movies.json in repo (loaded separately, skipped here for simplicity)
-      if (!match) continue;
-      const m = upper.match(/[_\-](HEB|ENG|ARA|FRE|SPA|RUS|JPN)\.SRT$/);
-      const info = m ? langMap[m[1]] : { lang: 'heb', name: 'עברית' };
-      subs.push({ id: f.name.replace('.srt',''), url: `https://raw.githubusercontent.com/${user}/${repo}/main/${encodeURIComponent(f.name)}`, lang: info.lang, name: info.name });
+      if (f.type !== 'file') continue;
+      if (!f.name.toLowerCase().endsWith('.srt')) continue;
+      if (!f.name.toUpperCase().includes(sxxexx)) continue;
+      // Language from suffix _HEB / _ENG / _TUR etc, default HEB
+      const langM = f.name.match(/_(HEB|ENG|TUR|ARA|FRE|SPA|RUS)\.srt$/i);
+      const langCode = (langM ? langM[1].toLowerCase() : 'heb');
+      const langName = langCode === 'heb' ? 'עברית' : langCode === 'eng' ? 'English' : langCode.toUpperCase();
+      subs.push({
+        id: `gadi-${sxxexx.toLowerCase()}-${langCode}`,
+        url: `https://raw.githubusercontent.com/${user}/${repo}/main/${encodeURIComponent(f.name)}`,
+        lang: langCode === 'heb' ? 'heb' : langCode,
+        name: `${langName} (Gadi)`,
+      });
     }
     return res.json({ subtitles: subs });
-  } catch (e) { console.error(e); return res.json({ subtitles: [] }); }
+  } catch (e) {
+    console.error(e);
+    return res.json({ subtitles: [] });
+  }
 };
