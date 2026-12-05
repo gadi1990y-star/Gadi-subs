@@ -48,7 +48,13 @@ module.exports = async (req, res) => {
     // Send ONLY text lines to Gemini (numbered), ask for translated text only - no timestamps to break
     const textOnly = origCues.map((c, i) => `${i+1}. ${c.text.replace(/\n/g, ' / ')}`).join('\n');
     const prompt = `Translate these ${origCues.length} subtitle lines from ${srcName} to spoken ${langName}.
-STRICT RULE: 1 input line = 1 output line. NEVER merge 2 lines into 1, NEVER split 1 line into 2. If input has 100 lines, output MUST have exactly 100 lines with same numbers. Return ONLY numbered lines in same order, same numbering, no timestamps, no extra text, no markdown.
+STRICT RULE: 1 input line = 1 output line. NEVER merge 2 lines into 1, NEVER split 1 line into 2.
+CRITICAL - FRAGMENTS: English subtitles split ONE sentence across 2-3 cues. Translate EACH FRAGMENT ALONE, do NOT complete it from the next cue.
+Example - DO NOT DO THIS:
+Input: 1. Do you want / 2. some more? / 3. No, no thanks.
+WRONG output: 1. רוצה עוד? / 2. לא, לא תודה. (merged!)
+CORRECT output: 1. אתה רוצה / 2. עוד? / 3. לא, לא תודה.
+Keep fragments as fragments, even if they sound incomplete. If input has 100 lines, output MUST have exactly 100 lines with same numbers. Return ONLY numbered lines in same order, same numbering, no timestamps, no extra text, no markdown.
 Remove speaker prefixes like "Phyllis:".
 Max 2 lines per cue, use " / " for line break if needed.
 Example:
@@ -90,6 +96,9 @@ ${textOnly}`;
           }
           // Clean: remove markdown, speaker prefixes
           const cleaned = out.map(t => t.replace(/```/g, '').replace(/^[A-Za-zא-ת]+:\s*/, '').trim()).filter(Boolean);
+          // STRICT 1:1 + NO ENGLISH LEFTOVER
+          const engLines = cleaned.filter(l => /[A-Za-z]{3,}/.test(l) && !/^\s*(<i>|<\/i>|\[|\()/i.test(l)).length;
+          if (engLines > 5) throw new Error(`STRICT ENGLISH: ${engLines} lines still in English - Gemini copied instead of translating, retrying`);
           // STRICT 1:1 - if Gemini merged even 1 cue, reject and retry. No 80% tolerance.
           if (cleaned.length !== origCues.length) throw new Error(`STRICT MISMATCH: Gemini returned ${cleaned.length}/${origCues.length} lines - merged cues, retrying`);
           translatedTexts = cleaned;
@@ -103,6 +112,12 @@ ${textOnly}`;
     }
     if (!translatedTexts) return res.status(422).json({ error: 'תרגום נדחה - ג\'מיני חיבר משפטים (לא 1:1). נסה שוב, לא נשמר קובץ עם סטייה. פרט: ' + String(lastErr?.message || '') });
 
+    // Extra guard: if any translated line has 2x words of original, it likely merged 2 cues - reject
+    for (let i = 0; i < origCues.length; i++) {
+      const ow = origCues[i].text.split(/\s+/).length;
+      const tw = (translatedTexts[i] || '').split(/\s+/).length;
+      if (tw > ow * 2.5 + 4) throw new Error(`STRICT MERGE at line ${i+1}: orig ${ow} words -> trans ${tw} words, likely merged 2 cues`);
+    }
     // REBUILD SRT with ORIGINAL numbers + timestamps + TRANSLATED text only
     // This is exactly what Meta translation does - guarantees valid SRT
     const rebuilt = origCues.map((c, i) => {
