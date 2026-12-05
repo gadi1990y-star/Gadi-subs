@@ -48,7 +48,7 @@ module.exports = async (req, res) => {
     // Send ONLY text lines to Gemini (numbered), ask for translated text only - no timestamps to break
     const textOnly = origCues.map((c, i) => `${i+1}. ${c.text.replace(/\n/g, ' / ')}`).join('\n');
     const prompt = `Translate these ${origCues.length} subtitle lines from ${srcName} to spoken ${langName}.
-Return ONLY numbered lines in same order, same numbering, no timestamps, no extra text, no markdown.
+STRICT RULE: 1 input line = 1 output line. NEVER merge 2 lines into 1, NEVER split 1 line into 2. If input has 100 lines, output MUST have exactly 100 lines with same numbers. Return ONLY numbered lines in same order, same numbering, no timestamps, no extra text, no markdown.
 Remove speaker prefixes like "Phyllis:".
 Max 2 lines per cue, use " / " for line break if needed.
 Example:
@@ -90,7 +90,8 @@ ${textOnly}`;
           }
           // Clean: remove markdown, speaker prefixes
           const cleaned = out.map(t => t.replace(/```/g, '').replace(/^[A-Za-zא-ת]+:\s*/, '').trim()).filter(Boolean);
-          if (cleaned.length < origCues.length * 0.8) throw new Error(`Gemini returned ${cleaned.length}/${origCues.length} lines`);
+          // STRICT 1:1 - if Gemini merged even 1 cue, reject and retry. No 80% tolerance.
+          if (cleaned.length !== origCues.length) throw new Error(`STRICT MISMATCH: Gemini returned ${cleaned.length}/${origCues.length} lines - merged cues, retrying`);
           translatedTexts = cleaned;
           usedModel = model; usedKey = ki+1;
         } catch (e) {
@@ -100,7 +101,7 @@ ${textOnly}`;
         }
       }
     }
-    if (!translatedTexts) return res.status(429).json({ error: 'כל המפתחות נגמרו - ' + String(lastErr?.message || '') });
+    if (!translatedTexts) return res.status(422).json({ error: 'תרגום נדחה - ג\'מיני חיבר משפטים (לא 1:1). נסה שוב, לא נשמר קובץ עם סטייה. פרט: ' + String(lastErr?.message || '') });
 
     // REBUILD SRT with ORIGINAL numbers + timestamps + TRANSLATED text only
     // This is exactly what Meta translation does - guarantees valid SRT
