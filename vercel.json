@@ -1,13 +1,9 @@
 {
-  "functions": {
-    "api/upload.js": {
-      "maxDuration": 60
-    },
-    "api/translate.js": {
-      "maxDuration": 60
-    }
-  },
   "rewrites": [
+    {
+      "source": "/subtitles/:path*",
+      "destination": "/api/subtitles"
+    },
     {
       "source": "/manifest.json",
       "destination": "/api/manifest"
