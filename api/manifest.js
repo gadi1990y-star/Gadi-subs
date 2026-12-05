@@ -4,7 +4,7 @@ module.exports = async (req, res) => {
   res.setHeader('Content-Type', 'application/json');
   return res.json({
     id: "gadi-subs",
-    version: "2.0.0",
+    version: "2.0.1",
     name: "Gadi Subs - עברית",
     description: "כתוביות עברית דינמיות - סורק את Gadi-subs לפי SxxExx",
     resources: ["subtitles"],

@@ -46,13 +46,18 @@ module.exports = async (req, res) => {
       return res.json({ subtitles: [] });
     }
     const files = await listRes.json();
+    if (url.searchParams.get('debug') === '1') {
+      return res.json({ debug: true, sxxexx, totalFiles: files.length, allNames: files.map(f=>f.name) });
+    }
     const subs = [];
     for (const f of files) {
       if (f.type !== 'file') continue;
-      if (!f.name.toLowerCase().endsWith('.srt')) continue;
+      // Accept .srt AND files without extension that end with _HEB (user forgot .srt)
+      const isSrt = f.name.toLowerCase().endsWith('.srt') || /_(HEB|ENG|TUR|ARA)$/i.test(f.name);
+      if (!isSrt) continue;
       if (!f.name.toUpperCase().includes(sxxexx)) continue;
       // Language from suffix _HEB / _ENG / _TUR etc, default HEB
-      const langM = f.name.match(/_(HEB|ENG|TUR|ARA|FRE|SPA|RUS)\.srt$/i);
+      const langM = f.name.match(/_(HEB|ENG|TUR|ARA|FRE|SPA|RUS)(\.srt)?$/i);
       const langCode = (langM ? langM[1].toLowerCase() : 'heb');
       const langName = langCode === 'heb' ? 'עברית' : langCode === 'eng' ? 'English' : langCode.toUpperCase();
       subs.push({
