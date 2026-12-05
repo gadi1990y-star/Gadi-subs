@@ -37,12 +37,22 @@ module.exports = async (req, res) => {
     const token = process.env.GITHUB_TOKEN;
     const user = process.env.GITHUB_USER || 'gadi1990y-star';
     const repo = process.env.GITHUB_REPO || 'Gadi-subs';
-    // List repo root via GitHub API
+    // Public repo - try WITH token first, if 401 (token expired) try WITHOUT token
+    let listRes = null;
     const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'gadi-subs-addon' };
     if (token) headers.Authorization = `Bearer ${token}`;
-    const listRes = await fetch(`https://api.github.com/repos/${user}/${repo}/contents/`, { headers });
+    listRes = await fetch(`https://api.github.com/repos/${user}/${repo}/contents/`, { headers });
+    if (!listRes.ok && token) {
+      console.log('GitHub with token failed ' + listRes.status + ', retrying without token (public repo)');
+      const headers2 = { Accept: 'application/vnd.github+json', 'User-Agent': 'gadi-subs-addon' };
+      listRes = await fetch(`https://api.github.com/repos/${user}/${repo}/contents/`, { headers: headers2 });
+    }
     if (!listRes.ok) {
       console.error('GitHub list failed', listRes.status);
+      // Return debug info so user sees token problem, not just empty
+      if (url.searchParams.get('debug') === '1') {
+        return res.json({ debug: true, sxxexx, error: 'GitHub list failed ' + listRes.status + ' - token expired? repo=' + user + '/' + repo });
+      }
       return res.json({ subtitles: [] });
     }
     const files = await listRes.json();
