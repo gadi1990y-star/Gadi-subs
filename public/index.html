@@ -21,7 +21,7 @@
 <label>שפת הכתוביות (יעד)</label>
 <select id="lang"><option value="HEB">עברית (HEB)</option><option value="ENG">אנגלית (ENG)</option><option value="ARA">ערבית (ARA)</option><option value="FRE">צרפתית (FRE)</option><option value="SPA">ספרדית (SPA)</option><option value="RUS">רוסית (RUS)</option></select>
 <label>סוג העלאה</label>
-<select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן - העלה כמו שהוא</option><option value="translate">🤖 תרגם אוטומטית - איטי ואמין כמו שונטי (5-6 דקות)</option><option value="meta-ai">💬 תרגם אצלי ב-Meta AI - יכין הודעה להעתקה</option></select>
+<select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן - העלה כמו שהוא</option><option value="translate">🤖 תרגם אוטומטית - 6 חתיכות בלבד (9 דקות, בלי QUOTA)</option><option value="meta-ai">💬 תרגם אצלי ב-Meta AI - יכין הודעה להעתקה</option></select>
 <button id="go">⬆️ העלה ל-GitHub</button>
 <button class="secondary" id="check">בדוק מה נוביו יראה לפרק הזה</button>
 </div>
@@ -71,9 +71,9 @@ document.getElementById('go').onclick = async () => {
   if (mode === 'translate') {
     if (!geminiKey) { log('לתרגום צריך Gemini API Key - שים בשדה למעלה (כמו בשונטי)', 'err'); return; }
     const allCues = srt.trim().split(/\n\s*\n/);
-    const CHUNK = 50;
+    const CHUNK = 420; // 6 chunks for full episode: 2500/420 = 6 requests only
     const total = Math.ceil(allCues.length / CHUNK);
-    log('כמו בשונטי - איטי אבל אמין: ' + allCues.length + ' כתוביות, ' + total + ' חתיכות של 50, הפסקה 15 שניות בין חתיכות. זה ייקח 5-6 דקות - אל תסגור את הדף, אפשר להשאיר פתוח וללכת.', 'ok');
+    log('6 חתיכות בלבד - פי 4 פחות בקשות לגוגל: ' + allCues.length + ' כתוביות, ' + total + ' חתיכות של 420 (6 חתיכות לפרק), הפסקה 60 שניות בין חתיכות. זה ייקח 5-6 דקות - אל תסגור את הדף, אפשר להשאיר פתוח וללכת.', 'ok');
     const translatedParts = [];
     for (let i = 0; i < allCues.length; i += CHUNK) {
       const part = allCues.slice(i, i + CHUNK).join('\n\n');
@@ -81,7 +81,7 @@ document.getElementById('go').onclick = async () => {
       log('חתיכה ' + chunkNum + '/' + total + ' - מתרגם...');
       let done = false;
       // Retry up to 5 times with growing waits - like Shonti, never give up on one chunk
-      const waits = [15000, 30000, 60000, 90000, 120000];
+      const waits = [60000, 120000, 180000, 240000, 300000]; // 1,2,3,4,5 min - wait for quota to reset
       for (let attempt = 0; attempt < 5 && !done; attempt++) {
         try {
           const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-key': geminiKey }, body: JSON.stringify({ srtChunk: part, isChunk: true, targetLang: lang, sourceLang: sourceLang }) });
@@ -101,8 +101,8 @@ document.getElementById('go').onclick = async () => {
       }
       if (!done) { log('חתיכה ' + chunkNum + ' נכשלה 5 פעמים - עוצר. אל תדאג, תרענן ותנסה שוב - זה ימשיך מאותו מקום בפעם הבאה.', 'err'); return; }
       if (i + CHUNK < allCues.length) {
-        log('הפסקה 15 שניות בשביל המכסה החינמית... ☕ אפשר להשאיר פתוח');
-        await new Promise(r => setTimeout(r, 15000));
+        log('הפסקה 60 שניות בשביל המכסה החינמית... ☕ אפשר להשאיר פתוח');
+        await new Promise(r => setTimeout(r, 60000));
       }
     }
     srt = translatedParts.join('\n\n') + '\n';
