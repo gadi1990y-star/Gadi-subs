@@ -8,8 +8,17 @@
 <div class="card"><h2>1. הגדרות API</h2>
 <label>GitHub Token (מתחיל ב-ghp_...)</label>
 <input id="ghToken" type="password" placeholder="ghp_...">
-<label>Gemini API Key (מתחיל ב-AIza... או AQ...)</label>
-<input id="geminiKey" type="password" placeholder="AIza...">
+<label>מפתחות Gemini API - אחד בכל שדה (כמה שיש לך, עד 5)</label>
+<div id="keysBox">
+  <input class="gemKey" type="password" placeholder="מפתח 1 - AIza...">
+  <input class="gemKey" type="password" placeholder="מפתח 2 - AIza... (אופציונלי)">
+  <input class="gemKey" type="password" placeholder="מפתח 3 - AIza... (אופציונלי)">
+  <input class="gemKey" type="password" placeholder="מפתח 4 - AIza... (אופציונלי)">
+</div>
+<button class="secondary" id="addKey" type="button">➕ הוסף עוד מפתח</button>
+<p style="font-size:12px;opacity:.7">כל מפתח מפרויקט אחר ב-aistudio.google.com = מכסה חדשה. אם מפתח 1 נגמר, עוברים אוטומטית ל-2, אז ל-3, בלי לעצור.</p>
+<!-- שדה נסתר לתאימות אחורה -->
+<input id="geminiKey" type="hidden">
 <small>נשמר רק בדפדפן שלך, לא בשרת. אם שמת ב-Vercel Env אפשר להשאיר ריק.</small>
 </div>
 <div class="card"><h2>2. העלאת קובץ SRT</h2>
@@ -35,13 +44,43 @@ const log = (m, cls='') => { const el = document.getElementById('log'); const d 
 const getVal = (id, fallback) => { const el = document.getElementById(id); return el ? el.value : fallback; };
 const getTrim = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
 // שמירת טוקנים - לא נמחק יותר
+// Multi-key storage: yr_gemini_keys = JSON array, plus backward compat yr_gemini_key
+const getAllKeys = () => {
+  return Array.from(document.querySelectorAll('.gemKey')).map(i => i.value.trim()).filter(v => v.length > 10);
+};
+const saveAllKeys = () => {
+  try {
+    const keys = getAllKeys();
+    localStorage.setItem('yr_gemini_keys', JSON.stringify(keys));
+    // Keep hidden single field in sync for old code
+    const h = document.getElementById('geminiKey'); if (h) h.value = keys.join(',');
+  } catch {}
+};
 try {
-  const sGh = localStorage.getItem('yr_gh_token'); const sGem = localStorage.getItem('yr_gemini_key');
+  const sGh = localStorage.getItem('yr_gh_token');
   if (sGh) document.getElementById('ghToken').value = sGh;
-  if (sGem) document.getElementById('geminiKey').value = sGem;
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem('yr_gemini_keys') || '[]'); } catch { saved = []; }
+  if (!saved.length) {
+    const old = localStorage.getItem('yr_gemini_key') || '';
+    if (old) saved = old.split(/[,\n;]+/).map(s=>s.trim()).filter(Boolean);
+  }
+  const inputs = document.querySelectorAll('.gemKey');
+  saved.slice(0, inputs.length).forEach((k, idx) => { if (inputs[idx]) inputs[idx].value = k; });
+  saveAllKeys();
 } catch {}
 document.getElementById('ghToken').addEventListener('input', e => { try { localStorage.setItem('yr_gh_token', e.target.value.trim()); } catch {} });
-document.getElementById('geminiKey').addEventListener('input', e => { try { localStorage.setItem('yr_gemini_key', e.target.value.trim()); } catch {} });
+document.querySelectorAll('.gemKey').forEach(inp => inp.addEventListener('input', saveAllKeys));
+document.getElementById('addKey').onclick = () => {
+  const box = document.getElementById('keysBox');
+  const count = box.querySelectorAll('.gemKey').length;
+  if (count >= 8) return;
+  const inp = document.createElement('input');
+  inp.className = 'gemKey'; inp.type = 'password';
+  inp.placeholder = 'מפתח ' + (count+1) + ' - AIza... (אופציונלי)';
+  inp.addEventListener('input', saveAllKeys);
+  box.appendChild(inp);
+};
 document.getElementById('file').addEventListener('change', (e) => {
   const f = e.target.files[0]; if (!f) return;
   document.getElementById('filename').value = f.name;
@@ -54,7 +93,7 @@ document.getElementById('go').onclick = async () => {
   const sourceLang = getVal('sourceLang', 'ENG');
   const mode = getVal('mode', 'ready');
   const ghToken = getTrim('ghToken');
-  const geminiKey = getTrim('geminiKey');
+  saveAllKeys(); const geminiKey = getAllKeys().join(',');
   if (!f) { log('בחר קובץ SRT קודם', 'err'); return; }
   if (!filename) { log('חסר שם קובץ', 'err'); return; }
   let srt = await f.text();
@@ -69,10 +108,12 @@ document.getElementById('go').onclick = async () => {
     return;
   }
   if (mode === 'translate') {
+    const keyCount = geminiKey.split(/[,\n;]+/).filter(k=>k.trim().length>10).length;
     if (!geminiKey) { log('לתרגום צריך Gemini API Key - שים בשדה למעלה (כמו בשונטי)', 'err'); return; }
     const allCues = srt.trim().split(/\n\s*\n/);
     const CHUNK = 420; // 6 chunks for full episode: 2500/420 = 6 requests only
     const total = Math.ceil(allCues.length / CHUNK);
+    log('משתמש ב-' + keyCount + ' מפתחות ברוטציה - אם אחד נגמר עוברים לשני אוטומטית. ');
     log('6 חתיכות בלבד - פי 4 פחות בקשות לגוגל: ' + allCues.length + ' כתוביות, ' + total + ' חתיכות של 420 (6 חתיכות לפרק), הפסקה 60 שניות בין חתיכות. זה ייקח 5-6 דקות - אל תסגור את הדף, אפשר להשאיר פתוח וללכת.', 'ok');
     const translatedParts = [];
     for (let i = 0; i < allCues.length; i += CHUNK) {
@@ -84,7 +125,7 @@ document.getElementById('go').onclick = async () => {
       const waits = [60000, 120000, 180000, 240000, 300000]; // 1,2,3,4,5 min - wait for quota to reset
       for (let attempt = 0; attempt < 5 && !done; attempt++) {
         try {
-          const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-key': geminiKey }, body: JSON.stringify({ srtChunk: part, isChunk: true, targetLang: lang, sourceLang: sourceLang }) });
+          const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-keys': geminiKey }, body: JSON.stringify({ srtChunk: part, isChunk: true, targetLang: lang, sourceLang: sourceLang }) });
           const tj = await tr.json();
           if (tr.status === 429 || (tj.error && tj.error.includes('QUOTA'))) {
             throw new Error('QUOTA - גוגל ביקשה לחכות');
@@ -92,7 +133,7 @@ document.getElementById('go').onclick = async () => {
           if (!tj.ok) throw new Error(tj.error || 'שגיאה');
           translatedParts.push(tj.srt);
           done = true;
-          log('חתיכה ' + chunkNum + '/' + total + ' תורגמה ✅ (' + tj.model + ')');
+          log('חתיכה ' + chunkNum + '/' + total + ' תורגמה ✅ (' + tj.model + ' | מפתח ' + (tj.keyIndex||1) + '/' + (tj.totalKeys||1) + ')');
         } catch (e) {
           const waitSec = Math.floor(waits[attempt] / 1000);
           log('חתיכה ' + chunkNum + ' - גוגל ביקשה לחכות, מחכה ' + waitSec + ' שניות ומנסה שוב... (ניסיון ' + (attempt+1) + '/5) - ' + e.message);
