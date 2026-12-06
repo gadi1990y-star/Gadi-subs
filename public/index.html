@@ -1,14 +1,15 @@
 <!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>העלאת כתוביות לנוביו</title>
-<style>body{font-family:system-ui;background:#0f1115;color:#fff;max-width:720px;margin:0 auto;padding:20px} .card{background:#1a1d24;border-radius:16px;padding:20px;margin:14px 0} button{background:#e50914;color:#fff;border:0;padding:14px 20px;border-radius:12px;font-size:17px;width:100%;cursor:pointer;margin:8px 0} button.secondary{background:#333} input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#111;color:#fff;margin:8px 0;box-sizing:border-box} #log{background:#000;border-radius:12px;padding:12px;white-space:pre-wrap;min-height:100px;font-size:14px} small{color:#aaa} .ok{color:#4ade80} .err{color:#f87171}</style>
+<style>body{font-family:system-ui;background:#0f1115;color:#fff;max-width:720px;margin:0 auto;padding:20px} .card{background:#1a1d24;border-radius:16px;padding:20px;margin:14px 0} button{background:#e50914;color:#fff;border:0;padding:14px 20px;border-radius:12px;font-size:17px;width:100%;cursor:pointer;margin:8px 0} button.secondary{background:#333} button.blue{background:#2563eb} input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#111;color:#fff;margin:8px 0;box-sizing:border-box} #log{background:#000;border-radius:12px;padding:12px;white-space:pre-wrap;min-height:100px;font-size:14px;max-height:380px;overflow-y:auto} small{color:#aaa} .ok{color:#4ade80} .err{color:#f87171} .row{display:flex;gap:10px} .row > div{flex:1}</style>
 </head><body>
 <h1>📺 העלאת כתוביות לנוביו</h1>
-<p>מעלים SRT → בוחרים שפה → האתר מעלה ל-GitHub → נוביו מושך לפי שם קובץ.</p>
+<p>מעלים SRT ← בוחרים שפה ← האתר מתרגם ומעלה ל-GitHub ← נוביו מושך לפי שם קובץ.</p>
+
 <div class="card"><h2>1. הגדרות API</h2>
 <label>GitHub Token (מתחיל ב-ghp_...)</label>
 <input id="ghToken" type="password" placeholder="ghp_...">
-<label>מפתחות Gemini API - אחד בכל שדה (כמה שיש לך, עד 5)</label>
+<label>מפתחות Gemini API - אחד בכל שדה (רוטציה אוטומטית, עד 8)</label>
 <div id="keysBox">
   <input class="gemKey" type="password" placeholder="מפתח 1 - AIza...">
   <input class="gemKey" type="password" placeholder="מפתח 2 - AIza... (אופציונלי)">
@@ -17,50 +18,77 @@
 </div>
 <button class="secondary" id="addKey" type="button">➕ הוסף עוד מפתח</button>
 <p style="font-size:12px;opacity:.7">כל מפתח מפרויקט אחר ב-aistudio.google.com = מכסה חדשה. אם מפתח 1 נגמר, עוברים אוטומטית ל-2, אז ל-3, בלי לעצור.</p>
-<!-- שדה נסתר לתאימות אחורה -->
 <input id="geminiKey" type="hidden">
 <small>נשמר רק בדפדפן שלך, לא בשרת. אם שמת ב-Vercel Env אפשר להשאיר ריק.</small>
 </div>
-<div class="card"><h2>2. העלאת קובץ SRT</h2>
+
+<div class="card"><h2>🚀 משיכה אוטומטית מ-Easynews / AIOStreams (דרך Termux)</h2>
+<p>לחיצה אחת מורידה לך סקריפט Python מותאם אישית עם המפתחות שכבר הזנת למעלה — מריצים ב-Termux והוא מושך את הכתוביות מ-Easynews, מתרגם ומעלה לכאן אוטומטית.</p>
+<div class="row">
+  <div>
+    <label>מזהה IMDb של הסדרה</label>
+    <input id="aioImdb" value="tt0069658">
+  </div>
+  <div>
+    <label>עונה</label>
+    <input id="aioSeason" type="number" value="51">
+  </div>
+</div>
+<div class="row">
+  <div>
+    <label>מפרק</label>
+    <input id="aioStartEp" type="number" value="192">
+  </div>
+  <div>
+    <label>עד פרק</label>
+    <input id="aioEndEp" type="number" value="200">
+  </div>
+</div>
+<label>קידומת שם קובץ ב-GitHub</label>
+<input id="aioPrefix" value="Young_and_Restless">
+<button class="blue" id="downloadTermux" type="button">⬇️ הורד סקריפט מוכן ל-Termux (auto_subs.py)</button>
+<button class="secondary" id="testAio" type="button">🔍 בדוק זמינות פרק ב-AIOStreams</button>
+</div>
+
+<div class="card"><h2>2. העלאת קובץ SRT בודד</h2>
 <input type="file" id="file" accept=".srt,.txt">
 <label>שם קובץ שישמר ב-GitHub</label>
-<input id="filename" placeholder="The_Young_and_the_Restless_S51E151_HEB.srt">
+<input id="filename" placeholder="Young_and_Restless_S51E192_HEB.srt">
 <label>שפת המקור של ה-SRT</label>
 <select id="sourceLang"><option value="ENG">אנגלית (ENG)</option><option value="TUR">טורקית (TUR) - לורדים וחטאים</option><option value="HEB">עברית (HEB)</option><option value="ARA">ערבית (ARA)</option><option value="SPA">ספרדית (SPA)</option></select>
 <label>שפת הכתוביות (יעד)</label>
 <select id="lang"><option value="HEB">עברית (HEB)</option><option value="ENG">אנגלית (ENG)</option><option value="ARA">ערבית (ARA)</option><option value="FRE">צרפתית (FRE)</option><option value="SPA">ספרדית (SPA)</option><option value="RUS">רוסית (RUS)</option></select>
 <label>סוג העלאה</label>
-<select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן - העלה כמו שהוא</option><option value="translate">🤖 תרגם אוטומטית - חתיכות של 100, קפדני 1:1 (5-6 דקות)</option><option value="meta-ai">💬 תרגם אצלי ב-Meta AI - יכין הודעה להעתקה</option></select>
+<select id="mode"><option value="ready">✅ יש לי כבר תרגום מוכן - העלה כמו שהוא</option><option value="translate">🤖 תרגם אוטומטית - חתיכות של 100, קפדני 1:1</option><option value="meta-ai">💬 תרגם אצלי ב-Meta AI - יכין הודעה להעתקה</option></select>
 <button id="go">⬆️ העלה ל-GitHub</button>
 <button class="secondary" id="check">בדוק מה נוביו יראה לפרק הזה</button>
 </div>
 
 <div class="card"><h2>📁 תרגום תיקייה - אחד אחד, אוטומטי</h2>
-<p>בחר את כל הקבצים האנגליים בבת אחת - האתר יתרגם פרק, ישמור ל-GitHub, ויעבור לבא בתור. אתה בוחר פעם אחת והולך.</p>
+<p>בחר את כל הקבצים האנגליים בבת אחת - האתר יתרגם פרק, ישמור ל-GitHub, ויעבור לבא בתור.</p>
 <input type="file" id="folderFiles" multiple accept=".srt,.txt">
-<p><small>טיפ: במחשב - Ctrl+A לבחירת כל הקבצים בתיקייה. בטלפון - בחר כמה קבצים ביחד.</small></p>
 <button id="goFolder">📁 תרגם את כל התיקייה - אחד אחד</button>
 <div id="folderList" style="font-size:13px;opacity:.9;margin-top:8px"></div>
 </div>
+
 <div class="card"><h2>לוג</h2><div id="log">מחכה...</div></div>
+
 <div class="card"><h2>3. הוסף לנוביו (פעם אחת)</h2>
 <p>נוביו &gt; Addons &gt; Add Addon &gt; הדבק:</p>
 <p><b id="manifestUrl">https://gadi-subs.vercel.app/manifest.json</b></p>
 </div>
+
 <script>
-const log = (m, cls='') => { const el = document.getElementById('log'); const d = document.createElement('div'); d.className = cls; d.textContent = m; el.appendChild(d); };
+const AIO_MANIFEST = "https://aiostreams.elfhosted.com/stremio/2d6ee141-611d-4ffe-a2e0-39651000a10c/eyJpIjoiSng5TnFmTFN6Vld6a1A5dUdPWUVMZz09IiwiZSI6IlJpaVBwcDcxZFNVa0l1bkhab09ONmc9PSIsInQiOiJhIn0/manifest.json";
+const log = (m, cls='') => { const el = document.getElementById('log'); const d = document.createElement('div'); d.className = cls; d.textContent = m; el.appendChild(d); el.scrollTop = el.scrollHeight; };
 const getVal = (id, fallback) => { const el = document.getElementById(id); return el ? el.value : fallback; };
 const getTrim = (id) => { const el = document.getElementById(id); return el ? el.value.trim() : ''; };
-// שמירת טוקנים - לא נמחק יותר
-// Multi-key storage: yr_gemini_keys = JSON array, plus backward compat yr_gemini_key
-const getAllKeys = () => {
-  return Array.from(document.querySelectorAll('.gemKey')).map(i => i.value.trim()).filter(v => v.length > 10);
-};
+
+const getAllKeys = () => Array.from(document.querySelectorAll('.gemKey')).map(i => i.value.trim()).filter(v => v.length > 10);
 const saveAllKeys = () => {
   try {
     const keys = getAllKeys();
     localStorage.setItem('yr_gemini_keys', JSON.stringify(keys));
-    // Keep hidden single field in sync for old code
     const h = document.getElementById('geminiKey'); if (h) h.value = keys.join(',');
   } catch {}
 };
@@ -89,11 +117,149 @@ document.getElementById('addKey').onclick = () => {
   inp.addEventListener('input', saveAllKeys);
   box.appendChild(inp);
 };
+
+// בדיקת זמינות ב-AIOStreams
+document.getElementById('testAio').onclick = async () => {
+  const imdb = getTrim('aioImdb') || 'tt0069658';
+  const season = getTrim('aioSeason') || '51';
+  const ep = getTrim('aioStartEp') || '192';
+  log(`בודק ב-AIOStreams עבור ${imdb} S${season}E${ep}...`);
+  try {
+    const r = await fetch(`/api/aio-fetch?imdb=${encodeURIComponent(imdb)}&season=${season}&episode=${ep}`);
+    const j = await r.json();
+    if (j.ok) log(`✅ נמצא מקור Easynews: ${j.title || j.url}`, 'ok');
+    else log(`❌ לא נמצא מקור Easynews לפרק ${ep}: ${j.error || ''}`, 'err');
+  } catch (e) {
+    log('❌ שגיאה בבדיקה: ' + e.message, 'err');
+  }
+};
+
+// הורדת סקריפט Python מוכן ל-Termux עם כל המפתחות של המשתמש
+document.getElementById('downloadTermux').onclick = () => {
+  saveAllKeys();
+  const keys = getAllKeys();
+  const ghToken = getTrim('ghToken');
+  const imdb = getTrim('aioImdb') || 'tt0069658';
+  const season = parseInt(getTrim('aioSeason') || '51', 10);
+  const startEp = parseInt(getTrim('aioStartEp') || '192', 10);
+  const endEp = parseInt(getTrim('aioEndEp') || '200', 10);
+  const prefix = getTrim('aioPrefix') || 'Young_and_Restless';
+  const siteUrl = location.origin;
+
+  const pyCode = `import os
+import time
+import subprocess
+import requests
+
+AIO_BASE = "${AIO_MANIFEST.replace('/manifest.json', '')}"
+SITE_URL = "${siteUrl}"
+GEMINI_KEYS = ${JSON.stringify(keys)}
+GITHUB_TOKEN = "${ghToken}"
+
+IMDB_ID = "${imdb}"
+SEASON = ${season}
+START_EP = ${startEp}
+END_EP = ${endEp}
+PREFIX = "${prefix}"
+CHUNK_SIZE = 100
+
+def already_exists(season, ep):
+    try:
+        r = requests.get(f"{SITE_URL}/api/subtitles?season={season}&episode={ep}", timeout=15)
+        subs = r.json().get("subtitles", [])
+        return any(s.get("lang") == "heb" for s in subs)
+    except Exception:
+        return False
+
+def translate_srt(srt_text):
+    blocks = [b.strip() for b in srt_text.strip().split("\n\n") if b.strip()]
+    total = (len(blocks) + CHUNK_SIZE - 1) // CHUNK_SIZE
+    out_parts = []
+    keys_header = ",".join(GEMINI_KEYS)
+    for idx in range(0, len(blocks), CHUNK_SIZE):
+        chunk = "\n\n".join(blocks[idx:idx + CHUNK_SIZE])
+        c_num = (idx // CHUNK_SIZE) + 1
+        done = False
+        for attempt in range(5):
+            r = requests.post(
+                f"{SITE_URL}/api/translate",
+                headers={"Content-Type": "application/json", "x-gemini-keys": keys_header},
+                json={"srtChunk": chunk, "targetLang": "HEB", "sourceLang": "ENG"},
+                timeout=60
+            )
+            j = r.json()
+            if j.get("ok"):
+                out_parts.append(j["srt"].strip())
+                print(f"  חתיכה {c_num}/{total} תורגמה ({j.get('model')})")
+                done = True
+                break
+            wait_s = 5 if r.status_code == 422 else (15 * (attempt + 1))
+            print(f"  ניסיון {attempt+1}/5 בחתיכה {c_num}: {j.get('error')} - ממתין {wait_s} שנ'...")
+            time.sleep(wait_s)
+        if not done:
+            return None
+        if idx + CHUNK_SIZE < len(blocks):
+            time.sleep(2)
+    return "\n\n".join(out_parts) + "\n"
+
+for ep in range(START_EP, END_EP + 1):
+    ep_tag = f"S{str(SEASON).zfill(2)}E{str(ep).zfill(2)}"
+    if already_exists(SEASON, ep):
+        print(f"⏭️ {ep_tag} כבר קיים מתורגם באתר, מדלג.")
+        continue
+
+    print(f"🔍 מחפש {ep_tag} ב-AIOStreams / Easynews...")
+    res = requests.get(f"{AIO_BASE}/stream/series/{IMDB_ID}:{SEASON}:{ep}.json", timeout=25)
+    streams = res.json().get("streams", []) if res.status_code == 200 else []
+    en_stream = next((s for s in streams if "easynews" in (s.get("name","") + s.get("description","")).lower() and s.get("url")), None)
+    if not en_stream:
+        en_stream = next((s for s in streams if s.get("url")), None)
+    if not en_stream:
+        print(f"❌ לא נמצא מקור ל-{ep_tag}")
+        continue
+
+    en_file = f"{PREFIX}_{ep_tag}_EN.srt"
+    print(f"⬇️ מחלץ כתוביות אנגלית מתוך הסטרים...")
+    subprocess.run(["ffmpeg", "-y", "-i", en_stream["url"], "-map", "0:s:0", en_file], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+    if not os.path.exists(en_file) or os.path.getsize(en_file) < 200:
+        print(f"⚠️ לא נמצאה רצועת כתוביות מוטמעת ב-{ep_tag}")
+        continue
+
+    with open(en_file, "r", encoding="utf-8", errors="ignore") as f:
+        en_srt = f.read()
+
+    print(f"🤖 מתרגם {ep_tag} לעברית...")
+    heb_srt = translate_srt(en_srt)
+    if not heb_srt:
+        print(f"❌ התרגום נכשל עבור {ep_tag}")
+        continue
+
+    out_name = f"{PREFIX}_{ep_tag}_HEB.srt"
+    headers = {"Content-Type": "application/json"}
+    if GITHUB_TOKEN:
+        headers["x-github-token"] = GITHUB_TOKEN
+    up = requests.post(f"{SITE_URL}/api/upload", headers=headers, json={"filename": out_name, "srt": heb_srt, "lang": "HEB"}, timeout=30)
+    uj = up.json()
+    if uj.get("ok"):
+        print(f"✅ הועלה בהצלחה: {out_name} — מוכן בנוביו!")
+    else:
+        print(f"❌ שגיאת העלאה: {uj.get('error')}")
+`;
+  const blob = new Blob([pyCode], { type: 'text/x-python;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'auto_subs.py';
+  a.click();
+  log('✅ הורד סקריפט auto_subs.py מוכן להרצה ב-Termux!', 'ok');
+};
+
 document.getElementById('file').addEventListener('change', (e) => {
   const f = e.target.files[0]; if (!f) return;
   document.getElementById('filename').value = f.name;
   log('נבחר: ' + f.name);
 });
+
 document.getElementById('go').onclick = async () => {
   const f = document.getElementById('file').files[0];
   const filename = getTrim('filename');
@@ -117,49 +283,41 @@ document.getElementById('go').onclick = async () => {
   }
   if (mode === 'translate') {
     const keyCount = geminiKey.split(/[,\n;]+/).filter(k=>k.trim().length>10).length;
-    if (!geminiKey) { log('לתרגום צריך Gemini API Key - שים בשדה למעלה (כמו בשונטי)', 'err'); return; }
+    if (!geminiKey) { log('לתרגום צריך Gemini API Key - שים בשדה למעלה', 'err'); return; }
     const allCues = srt.trim().split(/\n\s*\n/);
-    const CHUNK = 100; // STRICT 1:1 needs small chunks: 100 cues = ~5 sec, fits Vercel 10s, Gemini stays exact
+    const CHUNK = 100;
     const total = Math.ceil(allCues.length / CHUNK);
-    log('משתמש ב-' + keyCount + ' מפתחות ברוטציה - אם אחד נגמר עוברים לשני אוטומטית. ');
-    log('חתיכות קטנות של 100 - קפדני 1:1, בלי חיבור משפטים: ' + allCues.length + ' כתוביות, ' + total + ' חתיכות של 100, הפסקה 2 שניות בין חתיכות. זה ייקח 5-6 דקות - אל תסגור את הדף.', 'ok');
+    log('משתמש ב-' + keyCount + ' מפתחות ברוטציה. ' + allCues.length + ' כתוביות, ' + total + ' חתיכות של 100.', 'ok');
     const translatedParts = [];
     for (let i = 0; i < allCues.length; i += CHUNK) {
       const part = allCues.slice(i, i + CHUNK).join('\n\n');
       const chunkNum = Math.floor(i / CHUNK) + 1;
-      const keyIdx = ((chunkNum - 1) % Math.max(1, getAllKeys().length)) + 1;
-      log('חתיכה ' + chunkNum + '/' + total + ' - משתמש במפתח ' + keyIdx + ' (רוטציה, בלי לחכות)');
-      log('חתיכה ' + chunkNum + '/' + total + ' - מתרגם...');
       let done = false;
-      // Retry up to 5 times with growing waits - like Shonti, never give up on one chunk
-      const waits = [10000, 20000, 30000, 60000, 120000]; // only if ALL keys fail - then wait
+      const waits = [10000, 20000, 30000, 60000, 120000];
       for (let attempt = 0; attempt < 5 && !done; attempt++) {
         try {
           const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-keys': geminiKey }, body: JSON.stringify({ srtChunk: part, isChunk: true, targetLang: lang, sourceLang: sourceLang }) });
           const tj = await tr.json();
-          if (tr.status === 422) { throw new Error('STRICT - ג\'מיני חיבר משפטים, מנסה שוב מיד בלי לחכות'); }
-          if (tr.status === 429 || (tj.error && tj.error.includes('QUOTA'))) {
-            throw new Error('QUOTA - גוגל ביקשה לחכות');
-          }
+          if (tr.status === 422) { throw new Error('STRICT - ג\'מיני חיבר משפטים, מנסה שוב מיד'); }
+          if (tr.status === 429 || (tj.error && tj.error.includes('QUOTA'))) { throw new Error('QUOTA - גוגל ביקשה לחכות'); }
           if (!tj.ok) throw new Error(tj.error || 'שגיאה');
           translatedParts.push(tj.srt);
           done = true;
           log('חתיכה ' + chunkNum + '/' + total + ' תורגמה ✅ (' + tj.model + ' | מפתח ' + (tj.keyIndex||1) + '/' + (tj.totalKeys||1) + ')');
         } catch (e) {
+          if (String(e.message).includes('STRICT')) { log('חתיכה ' + chunkNum + ' - חיבר משפטים, מנסה שוב מיד...'); continue; }
           const waitSec = Math.floor(waits[attempt] / 1000);
-          if (String(e.message).includes('STRICT')) { log('חתיכה ' + chunkNum + ' - ג\'מיני חיבר משפטים, מנסה שוב מיד (ניסיון ' + (attempt+1) + '/5)...'); continue; }
-          log('חתיכה ' + chunkNum + ' - גוגל ביקשה לחכות, מחכה ' + waitSec + ' שניות ומנסה שוב... (ניסיון ' + (attempt+1) + '/5) - ' + e.message);
+          log('חתיכה ' + chunkNum + ' - מחכה ' + waitSec + ' שניות... ' + e.message);
           await new Promise(r => setTimeout(r, waits[attempt]));
         }
       }
-      if (!done) { log('חתיכה ' + chunkNum + ' נכשלה 5 פעמים - עוצר. אל תדאג, תרענן ותנסה שוב - זה ימשיך מאותו מקום בפעם הבאה.', 'err'); return; }
+      if (!done) { log('חתיכה ' + chunkNum + ' נכשלה 5 פעמים - עוצר.', 'err'); return; }
       if (i + CHUNK < allCues.length) {
-        log('הפסקה 2 שניות - מחליפים מפתח... ☕');
-        await new Promise(r => setTimeout(r, 2000)); // 2s only - small chunks, rotate keys
+        await new Promise(r => setTimeout(r, 2000));
       }
     }
     srt = translatedParts.join('\n\n') + '\n';
-    log('תורגם הכל: ' + allCues.length + ' כתוביות, איטי אבל הצליח ✅', 'ok');
+    log('תורגם הכל: ' + allCues.length + ' כתוביות ✅', 'ok');
   }
   log('מעלה ל-GitHub...');
   const r = await fetch('/api/upload', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-github-token': ghToken }, body: JSON.stringify({ filename, srt, lang }) });
@@ -172,30 +330,28 @@ document.getElementById('folderFiles').addEventListener('change', (e) => {
   const files = Array.from(e.target.files || []);
   const list = document.getElementById('folderList');
   if (!files.length) { list.textContent = ''; return; }
-  // Sort by episode number SxxExx if present
   files.sort((a,b) => {
     const ma = a.name.toUpperCase().match(/S(\d+)E(\d+)/);
     const mb = b.name.toUpperCase().match(/S(\d+)E(\d+)/);
     if (ma && mb) return (parseInt(ma[1])*1000+parseInt(ma[2])) - (parseInt(mb[1])*1000+parseInt(mb[2]));
     return a.name.localeCompare(b.name);
   });
-  // Store sorted back via a global
   window._folderFiles = files;
   list.innerHTML = 'נבחרו ' + files.length + ' קבצים:<br>' + files.map((f,i) => (i+1) + '. ' + f.name).join('<br>');
-  log('נבחרו ' + files.length + ' קבצים לתרגום תיקייה, ממוינים לפי פרק', 'ok');
+  log('נבחרו ' + files.length + ' קבצים לתרגום תיקייה', 'ok');
 });
+
 document.getElementById('goFolder').onclick = async () => {
   const files = window._folderFiles || Array.from(document.getElementById('folderFiles').files || []);
-  if (!files.length) { log('בחר קבצים קודם - כפתור בחר קבצים למעלה', 'err'); return; }
+  if (!files.length) { log('בחר קבצים קודם', 'err'); return; }
   const ghToken = getTrim('ghToken');
   saveAllKeys(); const geminiKey = getAllKeys().join(',');
   const lang = getVal('lang', 'HEB');
   const sourceLang = getVal('sourceLang', 'ENG');
   if (!geminiKey) { log('לתרגום צריך Gemini API Key', 'err'); return; }
-  log('🚀 מתחיל תרגום תיקייה: ' + files.length + ' פרקים, אחד אחד. אל תסגור את הדף.', 'ok');
+  log('🚀 מתחיל תרגום תיקייה: ' + files.length + ' פרקים.', 'ok');
   for (let fi = 0; fi < files.length; fi++) {
     const f = files[fi];
-    // Build HEB filename: The.Young...S51E171.en.srt -> The.Young...S51E171.HEB.srt
     let outName = f.name.replace(/\.txt$/i, '.srt').replace(/\.en(\.srt)$/i, '.HEB.srt').replace(/_en(\.srt)$/i, '_HEB.srt');
     if (!/HEB/i.test(outName)) outName = outName.replace(/\.srt$/i, '.HEB.srt');
     log('=== פרק ' + (fi+1) + '/' + files.length + ': ' + f.name + ' -> ' + outName + ' ===', 'ok');
@@ -204,7 +360,6 @@ document.getElementById('goFolder').onclick = async () => {
       const allCues = srt.trim().split(/\n\s*\n/);
       const CHUNK = 100;
       const total = Math.ceil(allCues.length / CHUNK);
-      log('  ' + allCues.length + ' כתוביות, ' + total + ' חתיכות של 100');
       const translatedParts = [];
       let failed = false;
       for (let i = 0; i < allCues.length; i += CHUNK) {
@@ -216,41 +371,39 @@ document.getElementById('goFolder').onclick = async () => {
           try {
             const tr = await fetch('/api/translate', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-gemini-keys': geminiKey }, body: JSON.stringify({ srtChunk: part, isChunk: true, targetLang: lang, sourceLang: sourceLang }) });
             const tj = await tr.json();
-            if (tr.status === 422) throw new Error('STRICT - ג\'מיני חיבר משפטים, מנסה שוב מיד');
-            if (tr.status === 429 || (tj.error && tj.error.includes('QUOTA'))) throw new Error('QUOTA - גוגל ביקשה לחכות');
+            if (tr.status === 422) throw new Error('STRICT - ג\'מיני חיבר משפטים');
+            if (tr.status === 429 || (tj.error && tj.error.includes('QUOTA'))) throw new Error('QUOTA');
             if (!tj.ok) throw new Error(tj.error || 'שגיאה');
             translatedParts.push(tj.srt);
             done = true;
             log('  חתיכה ' + chunkNum + '/' + total + ' ✅');
           } catch (e) {
-            if (String(e.message).includes('STRICT')) { log('  חתיכה ' + chunkNum + ' - חיבר משפטים, מנסה שוב מיד...'); continue; }
-            log('  חתיכה ' + chunkNum + ' - מחכה ' + Math.floor(waits[attempt]/1000) + ' שניות... ' + e.message);
+            if (String(e.message).includes('STRICT')) { continue; }
             await new Promise(r => setTimeout(r, waits[attempt]));
           }
         }
-        if (!done) { log('  ❌ פרק ' + f.name + ' נכשל בחתיכה ' + chunkNum + ' - מדלג לפרק הבא, תנסה אותו שוב אחר כך', 'err'); failed = true; break; }
+        if (!done) { log('  ❌ פרק ' + f.name + ' נכשל בחתיכה ' + chunkNum, 'err'); failed = true; break; }
         if (i + CHUNK < allCues.length) await new Promise(r => setTimeout(r, 2000));
       }
       if (failed) continue;
       srt = translatedParts.join('\n\n') + '\n';
-      log('  מעלה ל-GitHub: ' + outName + '...');
       const r = await fetch('/api/upload', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-github-token': ghToken }, body: JSON.stringify({ filename: outName, srt, lang }) });
       const j = await r.json();
-      if (j.ok) log('  ✅ נשמר: ' + outName + ' - מופיע בנוביו כעברית (Gadi)', 'ok');
-      else { log('  ❌ שגיאת העלאה: ' + j.error, 'err'); }
-      if (fi + 1 < files.length) { log('  הפסקה 3 שניות לפני הפרק הבא...'); await new Promise(r => setTimeout(r, 3000)); }
+      if (j.ok) log('  ✅ נשמר: ' + outName, 'ok');
+      else log('  ❌ שגיאת העלאה: ' + j.error, 'err');
+      if (fi + 1 < files.length) await new Promise(r => setTimeout(r, 3000));
     } catch (e) {
-      log('  ❌ שגיאה בפרק ' + f.name + ': ' + e.message, 'err');
+      log('  ❌ שגיאה: ' + e.message, 'err');
     }
   }
-  log('🎉 סיימנו את כל התיקייה: ' + files.length + ' פרקים. פתח נוביו - כולם שם.', 'ok');
+  log('🎉 סיימנו את כל התיקייה!', 'ok');
 };
 
 document.getElementById('check').onclick = async () => {
   const filename = getTrim('filename');
   const m = filename.toUpperCase().match(/S(\d+)E(\d+)/);
   if (!m) { log('שם הקובץ חייב לכלול SxxExx לסדרה', 'err'); return; }
-  const r = await fetch(`/api/subtitles?season=${parseInt(m[1])}&episode=${parseInt(m[2])}`);
+  const r = await fetch(\`/api/subtitles?season=\${parseInt(m[1])}&episode=\${parseInt(m[2])}\`);
   const j = await r.json();
   log('נוביו יראה לפרק הזה ' + j.subtitles.length + ' כתוביות: ' + j.subtitles.map(s => s.name + ' (' + s.lang + ')').join(', '));
 };
