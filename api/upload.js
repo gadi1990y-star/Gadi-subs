@@ -14,8 +14,8 @@ module.exports = async (req, res) => {
         if (srt.length < 500) return res.status(400).json({ error: 'SRT קטן מדי - לא כתוביות אמיתיות, כנראה שגיאת תרגום. לא שומר.' });
         if (!srt.includes('-->')) return res.status(400).json({ error: 'SRT בלי זמנים - לא תקין.' });
     const token = req.headers['x-github-token'] || process.env.GITHUB_TOKEN;
-    const user = process.env.GITHUB_USER;
-    const repo = process.env.GITHUB_REPO || 'yr-hebrew-subs';
+    const user = process.env.GITHUB_USER || 'gadi1990y-star';
+    const repo = process.env.GITHUB_REPO || 'Gadi-subs';
     if (!token || !user) return res.status(500).json({ error: 'חסר GITHUB_TOKEN או GITHUB_USER ב-Vercel Env' });
     // Normalize filename: ensure it has SxxExx and language suffix _HEB / _ENG
     let outName = filename.trim();
