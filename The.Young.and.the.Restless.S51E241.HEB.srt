@@ -1,4 +1,4 @@
-﻿1
+1
 00:00:01,468 --> 00:00:02,602
 ויש לי חדשות
 
@@ -772,8 +772,7 @@
 
 194
 00:05:51,584 --> 00:05:52,585
-מה אמרת לו?
-Billy: What did you say
+מה אמרת לו? Billy: What did you say
 
 195
 00:05:52,652 --> 00:05:53,453
@@ -1041,8 +1040,7 @@ Billy: What did you say
 
 261
 00:08:21,968 --> 00:08:22,969
-כלומר, הוא מרגיש ש...
-I mean, he feels the way
+כלומר, הוא מרגיש ש... I mean, he feels the way
 
 262
 00:08:23,035 --> 00:08:23,703
@@ -1070,8 +1068,7 @@ I mean, he feels the way
 
 268
 00:08:32,678 --> 00:08:34,146
-כלומר, הרכישה...
-Lily: I mean, the acquisition
+כלומר, הרכישה... Lily: I mean, the acquisition
 
 269
 00:08:34,213 --> 00:08:35,248
@@ -1175,13 +1172,11 @@ Lily: I mean, the acquisition
 
 294
 00:09:09,115 --> 00:09:11,984
-לחטוף חברה מובילה מבילי.
-a prime company away from Billy.
+לחטוף חברה מובילה מבילי. a prime company away from Billy.
 
 295
 00:09:12,051 --> 00:09:13,419
-אני יכולה לחזור על התנאים שלי
-I can reiterate my terms
+אני יכולה לחזור על התנאים שלי I can reiterate my terms
 
 296
 00:09:13,486 --> 00:09:14,320
@@ -1569,123 +1564,99 @@ I can reiterate my terms
 
 392
 00:12:05,324 --> 00:12:06,659
-זה מעלה זכרונות על
-it brings back memories of your
+זה מעלה זכרונות על it brings back memories of your
 
 393
 00:12:06,725 --> 00:12:10,329
-אביך, שהיה, אה,
-father, who, uh, was
+אביך, שהיה, אה, father, who, uh, was
 
 394
 00:12:10,396 --> 00:12:12,198
-איש עסקים ממול מאוד.
-a very astute businessman.
+איש עסקים ממול מאוד. a very astute businessman.
 
 395
 00:12:12,264 --> 00:12:15,000
-זה כאילו שהוא היה כאן,
-It's as if he were here,
+זה כאילו שהוא היה כאן, It's as if he were here,
 
 396
 00:12:15,067 --> 00:12:17,736
-במגדלי ניומן.
-at Newman Tower.
+במגדלי ניומן. at Newman Tower.
 
 397
 00:12:20,673 --> 00:12:22,041
-ג'ק, כשדיברנו
-Diane: Jack, when we spoke
+ג'ק, כשדיברנו Diane: Jack, when we spoke
 
 398
 00:12:22,108 --> 00:12:24,443
-אתמול על קייל, אני...
-yesterday about Kyle, I...
+אתמול על קייל, אני... yesterday about Kyle, I...
 
 399
 00:12:24,510 --> 00:12:26,378
-הייתי ממש מדוכדכת.
-I was really upset.
+הייתי ממש מדוכדכת. I was really upset.
 
 400
 00:12:26,445 --> 00:12:28,447
-אני כועסת על עצמי.
-I'm upset with myself.
+אני כועסת על עצמי. I'm upset with myself.
 
 401
 00:12:28,514 --> 00:12:30,416
-אבל זה לא תפקידך להרגיע
-But it's not your job to soothe
+אבל זה לא תפקידך להרגיע But it's not your job to soothe
 
 402
 00:12:30,483 --> 00:12:31,584
-את הרגשות שלי לגבי
-my feelings about
+את הרגשות שלי לגבי my feelings about
 
 403
 00:12:31,650 --> 00:12:32,351
-הטעויות שעשיתי בעבר.
-my past mistakes.
+הטעויות שעשיתי בעבר. my past mistakes.
 
 404
 00:12:32,418 --> 00:12:33,986
-זה לא התפקיד שלי.
-Jack: It's not my job.
+זה לא התפקיד שלי. Jack: It's not my job.
 
 405
 00:12:34,053 --> 00:12:35,187
-לא, זו החובה שלי.
-No, it's my place.
+לא, זו החובה שלי. No, it's my place.
 
 406
 00:12:35,254 --> 00:12:36,589
-אני בעלך.
-I am your husband.
+אני בעלך. I am your husband.
 
 407
 00:12:36,655 --> 00:12:37,756
-אני חבר שלך.
-I am your friend.
+אני חבר שלך. I am your friend.
 
 408
 00:12:37,823 --> 00:12:39,725
-אני השותף שלך.
-I am your partner.
+אני השותף שלך. I am your partner.
 
 409
 00:12:39,792 --> 00:12:41,927
-הרגשות שלך חשובים לי.
-Your feelings matter to me.
+הרגשות שלך חשובים לי. Your feelings matter to me.
 
 410
 00:12:41,994 --> 00:12:43,095
-ובכן, תודה לך
-Diane: Well, thank you
+ובכן, תודה לך Diane: Well, thank you
 
 411
 00:12:43,162 --> 00:12:43,929
-על שאמרת את זה.
-for saying that.
+על שאמרת את זה. for saying that.
 
 412
 00:12:43,996 --> 00:12:45,197
-ואת מחמירה עם עצמך
-Jack: And you are being much
+ואת מחמירה עם עצמך Jack: And you are being much
 
 413
 00:12:45,264 --> 00:12:46,365
-יותר מדי.
-too hard on yourself.
+יותר מדי. too hard on yourself.
 
 414
 00:12:46,432 --> 00:12:47,533
-ובכן, בהתחשב בכל
-Diane: Well, given all
+ובכן, בהתחשב בכל Diane: Well, given all
 
 415
 00:12:47,600 --> 00:12:48,634
-מה שעשיתי, קשה למדי
-I've done, it's kind of hard
+מה שעשיתי, קשה למדי I've done, it's kind of hard
 
 416
 00:12:48,701 --> 00:12:49,435
@@ -4553,8 +4524,7 @@ I've done, it's kind of hard
 
 1132
 00:36:20,044 --> 00:36:23,047
-לוס אנג'לס דיסטריביושן
-אנד ברודקאסטינג, אינק.
+לוס אנג'לס דיסטריביושן אנד ברודקאסטינג, אינק.
 
 1133
 00:36:23,114 --> 00:36:26,117
@@ -4562,10 +4532,8 @@ I've done, it's kind of hard
 
 1134
 00:36:26,183 --> 00:36:29,220
-סוני פיקצ'רס טלוויזיה
-וסי.בי.אס, אינק.
+סוני פיקצ'רס טלוויזיה וסי.בי.אס, אינק.
 
 1135
 00:36:30,922 --> 00:36:33,958
-<i>הצטרפו אלינו שוב ל</i>
-<i>"צעירים חסרי מנוח."</i>
+הצטרפו אלינו שוב ל "צעירים חסרי מנוח."
