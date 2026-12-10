@@ -306,7 +306,7 @@
 
 70
 00:03:50,563 --> 00:03:51,764
-<font size="20">when we were in Paris.</font>
+<font size="20">כשהיינו בפריז.</font>
 
 71
 00:03:53,566 --> 00:03:55,602
@@ -2071,8 +2071,8 @@
 
 461
 00:22:19,304 --> 00:22:22,407
-<font size="20">into the chocolate
-right after me.</font>
+<font size="20">תוך השוקולד
+ממש אחרי.</font>
 
 462
 00:22:22,874 --> 00:22:24,443
@@ -3070,8 +3070,8 @@ right after me.</font>
 
 680
 00:32:36,020 --> 00:32:37,522
-<font size="20">from whatever the hell
-she's doing out there.</font>
+<font size="20">מכל מה שלא יהיה שהיא
+עושה שם בחוץ.</font>
 
 681
 00:32:37,588 --> 00:32:39,691
