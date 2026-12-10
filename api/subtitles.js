@@ -1,13 +1,7 @@
 const M = {
   "tt0069658": "The.Young.and.the.Restless",
-  "tt38074086": "Guller.ve.Gunahlar" // Sins and Roses,
-  "tt0049689": "Guller.ve.Gunahlar" // The Sins of Rose Bernd,
-  "tt28313786": "Guller.ve.Gunahlar" // Rose Ayling-Ellis: Signs for Change,
-  "tt0143037": "Guller.ve.Gunahlar" // Cutie Pie... Her Loves and Sins,
-  "tt0322014": "Guller.ve.Gunahlar" // Diana Ross Live! The Lady Sings... Jazz & Blues: Stolen Moments,
-  "tt0390438": "Guller.ve.Gunahlar" // Roses Sing on New Snow,
-  "tt0106216": "Guller.ve.Gunahlar" // Acting on Impulse,
-  "tt8114882": "Guller.ve.Gunahlar" // Rosen sind Rot
+  "tt37959573": "Guller.ve.Gunahlar",
+  "tt38074086": "Guller.ve.Gunahlar"
 };
 
 let treeCache = { ts: 0, files: [] };
