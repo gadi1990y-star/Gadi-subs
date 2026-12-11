@@ -196,7 +196,7 @@
 
 50
 00:01:20,480 --> 00:01:21,481
->> Katie: Oh, my gosh, Mom.
+Oh, my gosh, Mom.
 
 51
 00:01:21,548 --> 00:01:22,715
@@ -208,7 +208,7 @@
 
 53
 00:01:23,650 --> 00:01:24,684
->> Johnny: And why are you
+And why are you
 
 54
 00:01:24,751 --> 00:01:25,718
@@ -216,7 +216,7 @@ trying so hard to hate her?
 
 55
 00:01:25,785 --> 00:01:26,619
->> Victoria: Guys, come on.
+Guys, come on.
 
 56
 00:01:26,686 --> 00:01:27,520
@@ -232,7 +232,7 @@ warm up to her at the park.
 
 59
 00:01:29,856 --> 00:01:30,657
->> Katie: You thought wrong.
+You thought wrong.
 
 60
 00:01:30,723 --> 00:01:31,724
@@ -248,27 +248,27 @@ I barely know.
 
 63
 00:01:33,993 --> 00:01:35,295
->> Victoria: Okay.
+Okay.
 
 64
 00:01:35,361 --> 00:01:37,464
->> Cole: Hey, look who's here.
+Hey, look who's here.
 
 65
 00:01:37,530 --> 00:01:38,298
->> Katie: Like him.
+Like him.
 
 66
 00:01:38,364 --> 00:01:39,165
->> Johnny: Stop it.
+Stop it.
 
 67
 00:01:39,232 --> 00:01:40,400
->> Cole: Can you make me a...
+Can you make me a...
 
 68
 00:01:40,467 --> 00:01:41,468
->> Katie: No, why is Cole
+No, why is Cole
 
 69
 00:01:41,534 --> 00:01:42,669
@@ -288,7 +288,7 @@ go hang out by themselves?
 
 73
 00:01:46,406 --> 00:01:47,140
->> Victoria: Okay,
+Okay,
 
 74
 00:01:47,207 --> 00:01:47,807
@@ -296,7 +296,7 @@ that's enough.
 
 75
 00:01:47,874 --> 00:01:48,708
->> Katie: Can everyone stop
+Can everyone stop
 
 76
 00:01:48,775 --> 00:01:49,742
@@ -324,19 +324,19 @@ Sorry if I find that annoying.
 
 82
 00:02:02,655 --> 00:02:03,790
->> Summer: Hey.
+Hey.
 
 83
 00:02:03,857 --> 00:02:04,591
->> Claire: Thank you.
+Thank you.
 
 84
 00:02:04,657 --> 00:02:05,492
->> Harrison: Mommy!
+Mommy!
 
 85
 00:02:05,558 --> 00:02:07,560
->> Summer: Hi!
+Hi!
 
 86
 00:02:07,627 --> 00:02:09,329
@@ -348,11 +348,11 @@ How was your day?
 
 88
 00:02:10,597 --> 00:02:11,364
->> Harrison: Awesome.
+Awesome.
 
 89
 00:02:11,431 --> 00:02:12,198
->> Summer: Yeah?
+Yeah?
 
 90
 00:02:12,265 --> 00:02:13,233
@@ -364,7 +364,7 @@ than usual?
 
 92
 00:02:14,033 --> 00:02:15,335
->> Claire: I'm so sorry, Summer.
+I'm so sorry, Summer.
 
 93
 00:02:15,401 --> 00:02:16,736
@@ -376,7 +376,7 @@ lost track of time.
 
 95
 00:02:17,804 --> 00:02:18,938
->> Harrison: We stopped to watch
+We stopped to watch
 
 96
 00:02:19,005 --> 00:02:19,839
@@ -392,7 +392,7 @@ It was mostly pink.
 
 99
 00:02:22,308 --> 00:02:23,376
->> Summer: Oh, well, it's hard
+Oh, well, it's hard
 
 100
 00:02:23,443 --> 00:02:24,477
@@ -400,11 +400,11 @@ to be mad at that.
 
 101
 00:02:24,544 --> 00:02:26,212
-הו אריסון: היה לי היום הכי טוב.
+היה לי היום הכי טוב.
 
 102
 00:02:26,279 --> 00:02:27,380
-סאמר: אלוהים אדירים.
+אלוהים אדירים.
 
 103
 00:02:27,447 --> 00:02:28,281
@@ -416,7 +416,7 @@ to be mad at that.
 
 105
 00:02:29,015 --> 00:02:30,316
-הו אריסון: זה בסדר.
+זה בסדר.
 
 106
 00:02:30,383 --> 00:02:31,584
@@ -444,7 +444,7 @@ to be mad at that.
 
 112
 00:02:38,024 --> 00:02:39,292
-הו אריסון: אני לא זוכר.
+אני לא זוכר.
 
 113
 00:02:39,359 --> 00:02:40,627
@@ -460,7 +460,7 @@ to be mad at that.
 
 116
 00:02:43,496 --> 00:02:44,297
-הו אריסון: אה, כן.
+אה, כן.
 
 117
 00:02:44,364 --> 00:02:45,331
@@ -488,7 +488,7 @@ to be mad at that.
 
 123
 00:02:52,272 --> 00:02:55,275
-הו אריסון: תתחילי אותו.
+תתחילי אותו.
 
 124
 00:02:55,341 --> 00:02:58,945
@@ -548,11 +548,11 @@ to be mad at that.
 
 138
 00:03:48,695 --> 00:03:50,129
-ניק: ובכן, שלום לכן, גברתן.
+ובכן, שלום לכן, גברתן.
 
 139
 00:03:50,196 --> 00:03:51,030
-טסה: או, היי, ניק.
+או, היי, ניק.
 
 140
 00:03:51,097 --> 00:03:52,398
@@ -560,7 +560,7 @@ to be mad at that.
 
 141
 00:03:52,465 --> 00:03:53,800
-ניק: אהמ, אולי.
+אהמ, אולי.
 
 142
 00:03:53,866 --> 00:03:55,568
@@ -576,11 +576,11 @@ to be mad at that.
 
 145
 00:03:57,837 --> 00:03:58,905
-טסה: אני יכולה להזדהות.
+אני יכולה להזדהות.
 
 146
 00:03:58,972 --> 00:04:00,173
-מריה: האם במקרה אחד
+האם במקרה אחד
 
 147
 00:04:00,239 --> 00:04:01,674
@@ -592,7 +592,7 @@ to be mad at that.
 
 149
 00:04:03,643 --> 00:04:04,611
-ניק: לא.
+לא.
 
 150
 00:04:04,677 --> 00:04:06,579
@@ -600,7 +600,7 @@ to be mad at that.
 
 151
 00:04:06,646 --> 00:04:08,081
-מריה: בצורה, היא לא באה
+בצורה, היא לא באה
 
 152
 00:04:08,147 --> 00:04:09,582
@@ -620,7 +620,7 @@ to be mad at that.
 
 156
 00:04:15,088 --> 00:04:17,557
-ניק: אה, אני מניח שהפעם, אה,
+אה, אני מניח שהפעם, אה,
 
 157
 00:04:17,624 --> 00:04:18,491
@@ -640,7 +640,7 @@ What's going on?
 
 161
 00:04:22,962 --> 00:04:24,063
->> Mariah: I'm probably
+I'm probably
 
 162
 00:04:24,130 --> 00:04:25,331
@@ -648,7 +648,7 @@ overreacting.
 
 163
 00:04:25,398 --> 00:04:26,699
->> Tessa: Mariah's worried that
+Mariah's worried that
 
 164
 00:04:26,766 --> 00:04:28,434
@@ -664,7 +664,7 @@ painful ones.
 
 167
 00:04:31,371 --> 00:04:32,171
->> Mariah: I mean,
+I mean,
 
 168
 00:04:32,238 --> 00:04:34,907
@@ -672,11 +672,11 @@ not about you. About...
 
 169
 00:04:34,974 --> 00:04:36,409
->> Nick: Cassie.
+Cassie.
 
 170
 00:04:36,476 --> 00:04:37,310
->> Mariah: I don't know.
+I don't know.
 
 171
 00:04:37,377 --> 00:04:38,211
@@ -688,7 +688,7 @@ herself lately.
 
 173
 00:04:39,045 --> 00:04:40,580
->> Nick: Yeah. The last few
+Yeah. The last few
 
 174
 00:04:40,647 --> 00:04:41,814
@@ -708,7 +708,7 @@ awkward trip down memory lane.
 
 178
 00:04:56,029 --> 00:04:58,631
->> Nick: So, I think
+So, I think
 
 179
 00:04:58,698 --> 00:04:59,832
@@ -720,7 +720,7 @@ with her friends tonight.
 
 181
 00:05:00,733 --> 00:05:02,001
->> Sharon: Well, grounded
+Well, grounded
 
 182
 00:05:02,068 --> 00:05:02,902
@@ -740,7 +740,7 @@ wants us to.
 
 186
 00:05:06,572 --> 00:05:07,740
->> Nick: Yeah, but she's been on
+Yeah, but she's been on
 
 187
 00:05:07,807 --> 00:05:08,741
@@ -748,7 +748,7 @@ her best behavior.
 
 188
 00:05:08,808 --> 00:05:09,709
->> Sharon: Oh, God.
+Oh, God.
 
 189
 00:05:09,776 --> 00:05:10,610
@@ -764,15 +764,15 @@ Tell me what happened.
 
 192
 00:05:12,378 --> 00:05:13,846
->> Nick: There was an accident.
+There was an accident.
 
 193
 00:05:13,913 --> 00:05:15,081
->> Sharon: Is she okay?
+Is she okay?
 
 194
 00:05:15,148 --> 00:05:16,315
->> Nick: I don't know. Come on,
+I don't know. Come on,
 
 195
 00:05:16,382 --> 00:05:17,350
@@ -780,7 +780,7 @@ we gotta get to the hospital.
 
 196
 00:05:17,417 --> 00:05:18,084
->> Sharon: What?
+What?
 
 197
 00:05:18,151 --> 00:05:20,386
@@ -824,7 +824,7 @@ Cassidy First Technology.
 
 207
 00:05:41,374 --> 00:05:42,542
->> Nick: Nice.
+Nice.
 
 208
 00:05:42,608 --> 00:05:48,881
@@ -832,11 +832,11 @@ Cassidy First Technology.
 
 209
 00:06:23,783 --> 00:06:26,886
->> Cassie: Mom.
+Mom.
 
 210
 00:06:26,953 --> 00:06:28,588
->> Sharon: Cassie?
+Cassie?
 
 211
 00:06:32,892 --> 00:06:35,294
@@ -860,7 +860,7 @@ What's happening to me?
 
 216
 00:06:54,380 --> 00:06:55,982
->> Nick: I know Sharon's having
+I know Sharon's having
 
 217
 00:06:56,048 --> 00:06:57,350
@@ -896,7 +896,7 @@ is an art.
 
 225
 00:07:06,959 --> 00:07:08,161
->> Tessa: It can take a long
+It can take a long
 
 226
 00:07:08,227 --> 00:07:09,228
@@ -908,7 +908,7 @@ are best.
 
 228
 00:07:10,062 --> 00:07:11,063
->> Mariah: Yeah, if that's what
+Yeah, if that's what
 
 229
 00:07:11,130 --> 00:07:12,198
@@ -920,7 +920,7 @@ At least I'll have an answer.
 
 231
 00:07:13,866 --> 00:07:14,567
->> Nick: You think
+You think
 
 232
 00:07:14,634 --> 00:07:15,968
@@ -928,7 +928,7 @@ it's more than that?
 
 233
 00:07:16,035 --> 00:07:17,069
->> Mariah: I think she's working
+I think she's working
 
 234
 00:07:17,136 --> 00:07:17,837
@@ -964,7 +964,7 @@ she won't let anything go.
 
 242
 00:07:30,149 --> 00:07:31,551
->> Tessa: You also said that
+You also said that
 
 243
 00:07:31,617 --> 00:07:32,585
@@ -976,7 +976,7 @@ at Crimson Lights.
 
 245
 00:07:33,386 --> 00:07:34,587
->> Mariah: Yeah, and it's
+Yeah, and it's
 
 246
 00:07:34,654 --> 00:07:35,521
@@ -1008,7 +1008,7 @@ ground as a distraction.
 
 253
 00:07:47,733 --> 00:07:48,801
->> Nick: What do you think
+What do you think
 
 254
 00:07:48,868 --> 00:07:52,505
@@ -1016,11 +1016,11 @@ she's trying to avoid?
 
 255
 00:07:52,572 --> 00:07:54,907
->> Mariah: How lonely she is.
+How lonely she is.
 
 256
 00:07:57,710 --> 00:07:58,911
->> Claire/Harrison: He jumped so
+Claire/Harrison: He jumped so
 
 257
 00:07:58,978 --> 00:08:00,580
@@ -1044,7 +1044,7 @@ July-ly-ly! Woo!
 
 262
 00:08:11,657 --> 00:08:13,693
->> Summer: Wow, you learned
+Wow, you learned
 
 263
 00:08:13,759 --> 00:08:14,527
@@ -1052,7 +1052,7 @@ all of that today?
 
 264
 00:08:14,594 --> 00:08:15,695
->> Harrison: We've been
+We've been
 
 265
 00:08:15,761 --> 00:08:16,596
@@ -1064,7 +1064,7 @@ since camp started.
 
 267
 00:08:17,430 --> 00:08:18,231
->> Summer: Mm.
+Mm.
 
 268
 00:08:18,297 --> 00:08:19,932
@@ -1072,11 +1072,11 @@ You never showed me.
 
 269
 00:08:19,999 --> 00:08:21,634
->> Harrison: I forgot.
+I forgot.
 
 270
 00:08:21,701 --> 00:08:22,935
->> Claire: I only knew about it
+I only knew about it
 
 271
 00:08:23,002 --> 00:08:24,337
@@ -1088,7 +1088,7 @@ when I picked him up today.
 
 273
 00:08:25,738 --> 00:08:26,639
->> Summer: You know what,
+You know what,
 
 274
 00:08:26,706 --> 00:08:27,673
@@ -1100,7 +1100,7 @@ for dinner, bud.
 
 276
 00:08:28,774 --> 00:08:29,942
->> Claire: Yeah, yeah,
+Yeah, yeah,
 
 277
 00:08:30,009 --> 00:08:30,910
@@ -1108,7 +1108,7 @@ I gotta go.
 
 278
 00:08:30,977 --> 00:08:31,878
->> Harrison: Don't forget
+Don't forget
 
 279
 00:08:31,944 --> 00:08:32,945
@@ -1116,11 +1116,11 @@ the stuff tomorrow.
 
 280
 00:08:33,012 --> 00:08:34,547
->> Summer: What stuff?
+What stuff?
 
 281
 00:08:34,614 --> 00:08:36,215
->> Claire: Uh, we talked about
+Uh, we talked about
 
 282
 00:08:36,282 --> 00:08:37,583
@@ -1136,7 +1136,7 @@ in the park.
 
 285
 00:08:39,652 --> 00:08:40,753
->> Harrison: So it looks like
+So it looks like
 
 286
 00:08:40,820 --> 00:08:42,321
@@ -1144,7 +1144,7 @@ little fairies live in there.
 
 287
 00:08:42,388 --> 00:08:44,090
->> Summer: Wow,
+Wow,
 
 288
 00:08:44,156 --> 00:08:45,758
@@ -1156,7 +1156,7 @@ after another.
 
 290
 00:08:51,330 --> 00:08:52,231
->> Claire: I'll see you
+I'll see you
 
 291
 00:08:52,298 --> 00:08:55,001
@@ -1164,11 +1164,11 @@ tomorrow, Harrison.
 
 292
 00:08:55,067 --> 00:08:58,004
->> Harrison: Wait!
+Wait!
 
 293
 00:09:04,010 --> 00:09:04,944
->> Claire: I'll see you
+I'll see you
 
 294
 00:09:05,011 --> 00:09:05,678
@@ -1176,15 +1176,15 @@ tomorrow.
 
 295
 00:09:05,745 --> 00:09:06,479
->> Harrison: Bye.
+Bye.
 
 296
 00:09:06,545 --> 00:09:07,413
->> Claire: Bye.
+Bye.
 
 297
 00:09:13,085 --> 00:09:15,421
->> Summer: Wow, busy day, buddy.
+Wow, busy day, buddy.
 
 298
 00:09:15,488 --> 00:09:16,756
@@ -1192,7 +1192,7 @@ You must be pooped.
 
 299
 00:09:16,822 --> 00:09:17,823
->> Harrison: I could have stayed
+I could have stayed
 
 300
 00:09:17,890 --> 00:09:18,557
@@ -1284,7 +1284,7 @@ about that?
 
 322
 00:09:47,987 --> 00:09:48,888
->> Johnny: How cringe can
+How cringe can
 
 323
 00:09:48,955 --> 00:09:49,622
@@ -1292,7 +1292,7 @@ you be, Katie?
 
 324
 00:09:49,689 --> 00:09:50,423
->> Katie: No one's
+No one's
 
 325
 00:09:50,489 --> 00:09:51,157
@@ -1300,19 +1300,19 @@ talking to you.
 
 326
 00:09:51,223 --> 00:09:52,258
->> Billy: Hey, what's going on?
+Hey, what's going on?
 
 327
 00:09:52,325 --> 00:09:52,992
->> Cole: Hey, Billy.
+Hey, Billy.
 
 328
 00:09:53,059 --> 00:09:53,693
->> Billy: Hi, Cole.
+Hi, Cole.
 
 329
 00:09:53,759 --> 00:09:54,694
->> Johnny: Your daughter is
+Your daughter is
 
 330
 00:09:54,760 --> 00:09:56,362
@@ -1328,15 +1328,15 @@ she's embarrassing herself.
 
 333
 00:09:58,364 --> 00:09:59,198
->> Katie: Shut up, Johnny.
+Shut up, Johnny.
 
 334
 00:09:59,265 --> 00:10:00,066
->> Johnny: You shut up.
+You shut up.
 
 335
 00:10:00,132 --> 00:10:01,100
->> Victoria: Okay, both of you,
+Okay, both of you,
 
 336
 00:10:01,167 --> 00:10:02,401
@@ -1356,7 +1356,7 @@ and uncalled for.
 
 340
 00:10:07,340 --> 00:10:08,374
->> Cole: No, there's no need
+No, there's no need
 
 341
 00:10:08,441 --> 00:10:09,308
@@ -1412,15 +1412,15 @@ instead of my mom?
 
 354
 00:10:25,424 --> 00:10:26,292
->> Victoria: Hey!
+Hey!
 
 355
 00:10:26,359 --> 00:10:27,426
->> Billy: Okay, that was rude.
+Okay, that was rude.
 
 356
 00:10:27,493 --> 00:10:28,627
->> Cole: No, no, just let her
+No, no, just let her
 
 357
 00:10:28,694 --> 00:10:30,997
@@ -1472,7 +1472,7 @@ or your brother.
 
 369
 00:10:49,749 --> 00:10:50,916
->> Johnny: And for the record,
+And for the record,
 
 370
 00:10:50,983 --> 00:10:52,284
@@ -1492,7 +1492,7 @@ for attention.
 
 374
 00:10:56,522 --> 00:10:57,390
->> Katie: I am not!
+I am not!
 
 375
 00:10:57,456 --> 00:10:58,257
@@ -1500,7 +1500,7 @@ You're being such a suck-up!
 
 376
 00:10:58,324 --> 00:10:59,125
->> Billy: Knock it off,
+Knock it off,
 
 377
 00:10:59,191 --> 00:10:59,825
@@ -1508,7 +1508,7 @@ both of you.
 
 378
 00:10:59,892 --> 00:11:00,693
->> Katie: No, seriously, Dad.
+No, seriously, Dad.
 
 379
 00:11:00,760 --> 00:11:01,994
@@ -1528,15 +1528,15 @@ Is that not an option?
 
 383
 00:11:10,169 --> 00:11:11,337
->> Claire: Hey, guys.
+Hey, guys.
 
 384
 00:11:11,404 --> 00:11:12,138
->> Victoria: Hey, sweetie.
+Hey, sweetie.
 
 385
 00:11:12,204 --> 00:11:13,205
->> Cole: Hey. Didn't see you
+Hey. Didn't see you
 
 386
 00:11:13,272 --> 00:11:13,873
@@ -1544,7 +1544,7 @@ come in.
 
 387
 00:11:13,939 --> 00:11:14,573
->> Claire: That's because
+That's because
 
 388
 00:11:14,640 --> 00:11:15,274
@@ -1552,7 +1552,7 @@ I just got here.
 
 389
 00:11:15,341 --> 00:11:16,509
->> Billy: Would you like
+Would you like
 
 390
 00:11:16,575 --> 00:11:17,443
@@ -1560,7 +1560,7 @@ to pull up a chair?
 
 391
 00:11:17,510 --> 00:11:19,412
->> Claire: Thank you, but I was
+Thank you, but I was
 
 392
 00:11:19,478 --> 00:11:21,113
@@ -1572,11 +1572,11 @@ to Katie in private.
 
 394
 00:11:23,549 --> 00:11:25,351
->> Katie: I'm eating.
+I'm eating.
 
 395
 00:11:25,418 --> 00:11:26,886
->> Victoria: Katie, don't you
+Katie, don't you
 
 396
 00:11:26,952 --> 00:11:28,054
@@ -1588,7 +1588,7 @@ hear Claire out?
 
 398
 00:11:41,600 --> 00:11:42,735
->> Johnny: Teenage hormones
+Teenage hormones
 
 399
 00:11:42,802 --> 00:11:43,469
@@ -1596,15 +1596,15 @@ are no joke.
 
 400
 00:11:43,536 --> 00:11:45,838
->> Billy: Yeah, you would know.
+Yeah, you would know.
 
 401
 00:11:45,905 --> 00:11:47,606
-וויקטוריה: אני ממש מצטערת, קול.
+אני ממש מצטערת, קול.
 
 402
 00:11:47,673 --> 00:11:49,375
-קול: תשמעי, אל תדאגי.
+תשמעי, אל תדאגי.
 
 403
 00:11:49,442 --> 00:11:50,409
@@ -1624,7 +1624,7 @@ are no joke.
 
 407
 00:12:04,590 --> 00:12:05,691
-קלייר: תודה שהסכמת
+תודה שהסכמת
 
 408
 00:12:05,758 --> 00:12:08,160
@@ -1644,7 +1644,7 @@ are no joke.
 
 412
 00:12:12,932 --> 00:12:14,166
-קייטי: את רוצה את העזרה שלי?
+את רוצה את העזרה שלי?
 
 413
 00:12:14,233 --> 00:12:15,501
@@ -1652,15 +1652,15 @@ are no joke.
 
 414
 00:12:15,568 --> 00:12:16,402
-קלייר: אמא.
+אמא.
 
 415
 00:12:16,469 --> 00:12:17,603
-קייטי: מה לגביה?
+מה לגביה?
 
 416
 00:12:17,670 --> 00:12:19,305
-קלייר: אני עדיין די חדשה
+אני עדיין די חדשה
 
 417
 00:12:19,371 --> 00:12:20,539
@@ -1724,7 +1724,7 @@ of her generosity.
 
 432
 00:12:46,832 --> 00:12:47,733
->> Katie: You might be.
+You might be.
 
 433
 00:12:47,800 --> 00:12:49,468
@@ -1732,7 +1732,7 @@ She'd never say no.
 
 434
 00:12:49,535 --> 00:12:50,836
->> Claire: See, that's exactly
+See, that's exactly
 
 435
 00:12:50,903 --> 00:12:52,738
@@ -1752,7 +1752,7 @@ last thing that I would want.
 
 439
 00:12:57,676 --> 00:12:58,477
->> Katie: Are you saying
+Are you saying
 
 440
 00:12:58,544 --> 00:12:59,545
@@ -1760,7 +1760,7 @@ you want her to back off?
 
 441
 00:12:59,612 --> 00:13:00,579
->> Claire: I wouldn't put it
+I wouldn't put it
 
 442
 00:13:00,646 --> 00:13:01,881
@@ -1772,7 +1772,7 @@ I love having her around.
 
 444
 00:13:03,816 --> 00:13:04,750
->> Katie: Yeah,
+Yeah,
 
 445
 00:13:04,817 --> 00:13:06,118
@@ -1780,7 +1780,7 @@ she could be all right.
 
 446
 00:13:06,185 --> 00:13:10,122
->> Claire: But I do feel like
+But I do feel like
 
 447
 00:13:10,189 --> 00:13:11,724
@@ -2392,7 +2392,7 @@ available to me.
 
 599
 00:18:13,559 --> 00:18:16,028
->> Sharon: Usually, no.
+Usually, no.
 
 600
 00:18:16,094 --> 00:18:18,230
@@ -2428,7 +2428,7 @@ I, uh, stopped at
 
 608
 00:18:31,743 --> 00:18:33,178
->> Mariah: Uh, no.
+Uh, no.
 
 609
 00:18:33,245 --> 00:18:34,880
@@ -2436,7 +2436,7 @@ No, did you send one?
 
 610
 00:18:34,947 --> 00:18:36,348
->> Sharon: Yeah, I...
+Yeah, I...
 
 611
 00:18:36,415 --> 00:18:41,453
@@ -2460,7 +2460,7 @@ so preoccupied lately.
 
 616
 00:18:47,526 --> 00:18:48,794
->> Tessa: Well, Mariah said that
+Well, Mariah said that
 
 617
 00:18:48,861 --> 00:18:49,828
@@ -2476,7 +2476,7 @@ your medication.
 
 620
 00:18:51,430 --> 00:18:52,531
->> Sharon: Yeah,
+Yeah,
 
 621
 00:18:52,598 --> 00:18:54,032
@@ -2484,7 +2484,7 @@ that must be it.
 
 622
 00:18:54,099 --> 00:18:55,601
->> Nick: Be a good idea
+Be a good idea
 
 623
 00:18:55,667 --> 00:18:56,535
@@ -2496,7 +2496,7 @@ how you're feeling.
 
 625
 00:18:57,436 --> 00:18:58,904
->> Sharon: Oh, I did.
+Oh, I did.
 
 626
 00:18:58,971 --> 00:19:00,572
@@ -2520,7 +2520,7 @@ It comes with the territory.
 
 631
 00:19:10,048 --> 00:19:11,083
->> Nick: Well, as long
+Well, as long
 
 632
 00:19:11,149 --> 00:19:12,150
@@ -2528,11 +2528,11 @@ as you're on top of it.
 
 633
 00:19:12,217 --> 00:19:13,952
->> Sharon: Oh, yeah.
+Oh, yeah.
 
 634
 00:19:17,089 --> 00:19:18,524
->> Katie: So, yeah, Mom will
+So, yeah, Mom will
 
 635
 00:19:18,590 --> 00:19:20,225
@@ -2548,7 +2548,7 @@ she'll do everything for you.
 
 638
 00:19:22,794 --> 00:19:23,729
->> Claire: But she won't
+But she won't
 
 639
 00:19:23,795 --> 00:19:24,830
@@ -2556,7 +2556,7 @@ mean it?
 
 640
 00:19:24,897 --> 00:19:25,731
->> Katie: No,
+No,
 
 641
 00:19:25,797 --> 00:19:27,032
@@ -2580,7 +2580,7 @@ and I'm fine.
 
 646
 00:19:32,004 --> 00:19:33,038
->> Claire: And that won't
+And that won't
 
 647
 00:19:33,105 --> 00:19:33,839
@@ -2588,7 +2588,7 @@ upset her?
 
 648
 00:19:33,906 --> 00:19:34,973
->> Katie: Not at all.
+Not at all.
 
 649
 00:19:35,040 --> 00:19:36,575
@@ -2792,7 +2792,7 @@ I mean, sometimes maybe I'm too
 
 699
 00:20:55,887 --> 00:20:58,256
->> Claire: Scary is probably
+Scary is probably
 
 700
 00:20:58,323 --> 00:20:59,591
@@ -2828,7 +2828,7 @@ who I could talk to.
 
 708
 00:21:12,170 --> 00:21:13,739
->> Katie: How awful.
+How awful.
 
 709
 00:21:13,805 --> 00:21:14,940
@@ -2840,7 +2840,7 @@ that she was like that?
 
 711
 00:21:16,341 --> 00:21:17,175
->> Claire: I didn't really
+I didn't really
 
 712
 00:21:17,242 --> 00:21:18,010
@@ -2848,11 +2848,11 @@ have any friends.
 
 713
 00:21:18,076 --> 00:21:19,444
->> Katie: Ever?
+Ever?
 
 714
 00:21:19,511 --> 00:21:20,879
->> Claire: I made some when
+I made some when
 
 715
 00:21:20,946 --> 00:21:22,047
@@ -2876,7 +2876,7 @@ to trust anyone.
 
 720
 00:21:29,921 --> 00:21:31,056
->> Katie: I can't imagine living
+I can't imagine living
 
 721
 00:21:31,123 --> 00:21:32,057
@@ -2892,7 +2892,7 @@ about it.
 
 724
 00:21:34,660 --> 00:21:35,560
->> Claire: It was lonely,
+It was lonely,
 
 725
 00:21:35,627 --> 00:21:37,629
@@ -2900,7 +2900,7 @@ I'm not gonna lie.
 
 726
 00:21:37,696 --> 00:21:38,830
->> Katie: I guess it's good
+I guess it's good
 
 727
 00:21:38,897 --> 00:21:39,865
@@ -2908,7 +2908,7 @@ you can talk about it now.
 
 728
 00:21:39,931 --> 00:21:41,633
->> Claire: It is.
+It is.
 
 729
 00:21:41,700 --> 00:21:42,968
@@ -2932,7 +2932,7 @@ a sister like you?
 
 734
 00:21:57,349 --> 00:21:58,817
->> Kyle: The last thing
+The last thing
 
 735
 00:21:58,884 --> 00:21:59,785
@@ -2968,7 +2968,7 @@ takes advantage of her.
 
 743
 00:22:10,862 --> 00:22:11,797
->> Victor: I'll hold you
+I'll hold you
 
 744
 00:22:11,863 --> 00:22:12,664
@@ -2976,7 +2976,7 @@ to that.
 
 745
 00:22:12,731 --> 00:22:13,899
->> Kyle: I'm literally in
+I'm literally in
 
 746
 00:22:13,965 --> 00:22:15,300
@@ -3200,11 +3200,11 @@ it's an inspiration.
 
 801
 00:23:49,327 --> 00:23:50,829
->> Kyle: You tell me.
+You tell me.
 
 802
 00:23:50,896 --> 00:23:51,830
->> Victor: Kyle, you've said
+Kyle, you've said
 
 803
 00:23:51,897 --> 00:23:52,898
@@ -3228,7 +3228,7 @@ that I made the right choice.
 
 808
 00:24:00,305 --> 00:24:01,406
->> Kyle: Okay, so you don't
+Okay, so you don't
 
 809
 00:24:01,473 --> 00:24:02,407
@@ -3244,7 +3244,7 @@ my friendship with Claire?
 
 812
 00:24:05,010 --> 00:24:07,078
->> Victor: I like the fact
+I like the fact
 
 813
 00:24:07,145 --> 00:24:08,146
@@ -3260,11 +3260,11 @@ I really like it.
 
 816
 00:24:10,448 --> 00:24:11,516
->> Kyle: Mm.
+Mm.
 
 817
 00:24:11,583 --> 00:24:12,517
->> Victor: Now, there's one
+Now, there's one
 
 818
 00:24:12,584 --> 00:24:13,385
@@ -3272,11 +3272,11 @@ other point.
 
 819
 00:24:13,451 --> 00:24:14,553
->> Kyle: Another caution?
+Another caution?
 
 820
 00:24:14,619 --> 00:24:15,687
->> Victor: You're on the verge
+You're on the verge
 
 821
 00:24:15,754 --> 00:24:19,224
@@ -3296,11 +3296,11 @@ very messy.
 
 825
 00:24:23,862 --> 00:24:25,330
->> Kyle: I'm prepared for that.
+I'm prepared for that.
 
 826
 00:24:25,397 --> 00:24:26,464
->> Victor: And I don't want
+And I don't want
 
 827
 00:24:26,531 --> 00:24:27,766
@@ -3316,7 +3316,7 @@ the middle of all this.
 
 830
 00:24:29,835 --> 00:24:30,836
->> Kyle: I won't
+I won't
 
 831
 00:24:30,902 --> 00:24:31,536
@@ -3324,7 +3324,7 @@ let that happen.
 
 832
 00:24:31,603 --> 00:24:33,371
->> Victor: Good.
+Good.
 
 833
 00:24:33,438 --> 00:24:35,841
@@ -3344,7 +3344,7 @@ the Abbotts.
 
 837
 00:24:45,016 --> 00:24:46,218
->> Sharon: Goodness,
+Goodness,
 
 838
 00:24:46,284 --> 00:24:48,386
@@ -3352,11 +3352,11 @@ look at all this food.
 
 839
 00:24:48,453 --> 00:24:49,888
->> Mariah: Is it too much?
+Is it too much?
 
 840
 00:24:49,955 --> 00:24:50,889
->> Tessa: Well, it's everything
+Well, it's everything
 
 841
 00:24:50,956 --> 00:24:51,857
@@ -3364,7 +3364,7 @@ you asked for, babe.
 
 842
 00:24:51,923 --> 00:24:53,859
->> Mariah: I know, but I was
+I know, but I was
 
 843
 00:24:53,925 --> 00:24:55,060
@@ -3376,7 +3376,7 @@ the orders, so--
 
 845
 00:24:56,127 --> 00:24:57,128
->> Nick: There can never be
+There can never be
 
 846
 00:24:57,195 --> 00:24:57,963
@@ -3392,7 +3392,7 @@ or something?
 
 849
 00:25:00,131 --> 00:25:01,132
->> Tessa: Well, you didn't say
+Well, you didn't say
 
 850
 00:25:01,199 --> 00:25:01,933
@@ -3408,7 +3408,7 @@ burger.
 
 853
 00:25:04,369 --> 00:25:05,937
->> Mariah: No, but we got
+No, but we got
 
 854
 00:25:06,004 --> 00:25:06,938
@@ -3420,11 +3420,11 @@ mushroom risotto, so.
 
 856
 00:25:08,540 --> 00:25:09,441
->> Nick: Right.
+Right.
 
 857
 00:25:09,507 --> 00:25:10,575
->> Sharon: No, that's
+No, that's
 
 858
 00:25:10,642 --> 00:25:13,011
@@ -3480,7 +3480,7 @@ and got to talking?
 
 871
 00:25:34,966 --> 00:25:36,268
->> Nick: How did I get blamed
+How did I get blamed
 
 872
 00:25:36,334 --> 00:25:37,102
@@ -3488,7 +3488,7 @@ for this?
 
 873
 00:25:37,168 --> 00:25:39,204
->> Sharon: Be honest, girls.
+Be honest, girls.
 
 874
 00:25:39,271 --> 00:25:42,140
@@ -3500,7 +3500,7 @@ you were worried about me.
 
 876
 00:25:48,179 --> 00:25:49,314
->> Johnny: So, what did you guys
+So, what did you guys
 
 877
 00:25:49,381 --> 00:25:49,981
@@ -3508,7 +3508,7 @@ talk about?
 
 878
 00:25:50,048 --> 00:25:50,849
->> Katie: Wouldn't you like
+Wouldn't you like
 
 879
 00:25:50,916 --> 00:25:51,650
@@ -3516,11 +3516,11 @@ to know?
 
 880
 00:25:51,716 --> 00:25:52,484
->> Billy: Come here.
+Come here.
 
 881
 00:25:52,550 --> 00:25:53,285
->> Victoria: Hey, Claire,
+Hey, Claire,
 
 882
 00:25:53,351 --> 00:25:54,352
@@ -3528,15 +3528,15 @@ come on, join us. I insist.
 
 883
 00:25:54,419 --> 00:25:55,120
->> Cole: Here, sweetheart.
+Here, sweetheart.
 
 884
 00:25:55,186 --> 00:25:55,987
->> Victoria: Yes, sit here.
+Yes, sit here.
 
 885
 00:25:56,054 --> 00:25:57,389
->> Cole: Have a seat. Can I grab
+Have a seat. Can I grab
 
 886
 00:25:57,455 --> 00:25:58,189
@@ -3544,7 +3544,7 @@ you a coffee?
 
 887
 00:25:58,256 --> 00:25:59,224
->> Claire: Thank you. Um, no,
+Thank you. Um, no,
 
 888
 00:25:59,291 --> 00:26:00,292
@@ -3552,7 +3552,7 @@ that's okay. I'm fine, thanks.
 
 889
 00:26:00,358 --> 00:26:01,159
->> Billy: People actually
+People actually
 
 890
 00:26:01,226 --> 00:26:01,927
@@ -3564,15 +3564,15 @@ in this world?
 
 892
 00:26:02,894 --> 00:26:03,895
->> Katie: I'll take a latte.
+I'll take a latte.
 
 893
 00:26:03,962 --> 00:26:06,131
->> Billy/Victoria: No.
+Billy/Victoria: No.
 
 894
 00:26:06,197 --> 00:26:07,165
->> Victoria: So,
+So,
 
 895
 00:26:07,232 --> 00:26:09,034
@@ -3580,7 +3580,7 @@ how did your visit go?
 
 896
 00:26:09,100 --> 00:26:11,336
->> Claire: Um, it was good,
+Um, it was good,
 
 897
 00:26:11,403 --> 00:26:12,837
@@ -3588,7 +3588,7 @@ I think, yeah.
 
 898
 00:26:12,904 --> 00:26:13,638
->> Johnny: Let's cut
+Let's cut
 
 899
 00:26:13,705 --> 00:26:15,106
@@ -3956,7 +3956,7 @@ or thumbs down?
 
 990
 00:28:55,066 --> 00:28:55,900
->> Billy:That's the plan,
+That's the plan,
 
 991
 00:28:55,967 --> 00:28:57,669
@@ -3976,11 +3976,11 @@ of trouble?
 
 995
 00:29:02,874 --> 00:29:03,842
->> Katie: No promises.
+No promises.
 
 996
 00:29:03,908 --> 00:29:05,310
->> Billy: That's my girl.
+That's my girl.
 
 997
 00:29:05,376 --> 00:29:06,611
@@ -3992,11 +3992,11 @@ for being cool to Claire.
 
 999
 00:29:08,146 --> 00:29:09,013
->> Katie: Thanks, Dad.
+Thanks, Dad.
 
 1000
 00:29:09,080 --> 00:29:10,615
->> Billy: All right. I love you.
+All right. I love you.
 
 1001
 00:29:10,682 --> 00:29:11,950
@@ -4412,7 +4412,7 @@ for being cool to Claire.
 
 1104
 00:32:22,440 --> 00:32:23,508
-סאמר: את יודעת מה?
+את יודעת מה?
 
 1105
 00:32:23,574 --> 00:32:25,043
@@ -4436,7 +4436,7 @@ for being cool to Claire.
 
 1110
 00:32:30,014 --> 00:32:31,482
-קייל: בסדר.
+בסדר.
 
 1111
 00:32:31,549 --> 00:32:33,051
@@ -4444,7 +4444,7 @@ for being cool to Claire.
 
 1112
 00:32:33,117 --> 00:32:33,951
-סאמר: כן, אני יודעת
+כן, אני יודעת
 
 1113
 00:32:34,018 --> 00:32:35,019
@@ -4476,7 +4476,7 @@ for being cool to Claire.
 
 1120
 00:32:57,141 --> 00:32:58,242
-ויקטור: אני חייב לומר לך
+אני חייב לומר לך
 
 1121
 00:32:58,309 --> 00:33:01,679
@@ -4504,7 +4504,7 @@ for being cool to Claire.
 
 1127
 00:33:11,189 --> 00:33:12,090
-בילי: ובכן,
+ובכן,
 
 1128
 00:33:12,156 --> 00:33:13,358
@@ -4536,7 +4536,7 @@ for being cool to Claire.
 
 1135
 00:33:23,000 --> 00:33:24,035
-ויקטור: רציתי גם
+רציתי גם
 
 1136
 00:33:24,102 --> 00:33:26,804
@@ -4552,7 +4552,7 @@ for being cool to Claire.
 
 1139
 00:33:31,809 --> 00:33:32,844
-בילי: אני מניח שאמא שלי
+אני מניח שאמא שלי
 
 1140
 00:33:32,910 --> 00:33:34,479
@@ -4572,7 +4572,7 @@ for being cool to Claire.
 
 1144
 00:33:40,852 --> 00:33:42,053
-ויקטור: אתה לא חושב קדימה
+אתה לא חושב קדימה
 
 1145
 00:33:42,120 --> 00:33:43,054
@@ -4608,11 +4608,11 @@ for being cool to Claire.
 
 1153
 00:33:56,200 --> 00:33:57,301
->> Victor: הא.
+הא.
 
 1154
 00:33:57,368 --> 00:33:58,236
->> Billy: אתה עדיין לא
+אתה עדיין לא
 
 1155
 00:33:58,302 --> 00:33:59,170
@@ -4624,7 +4624,7 @@ for being cool to Claire.
 
 1157
 00:34:02,039 --> 00:34:03,408
->> Victor: ובכן,
+ובכן,
 
 1158
 00:34:03,474 --> 00:34:06,344
@@ -4668,7 +4668,7 @@ for being cool to Claire.
 
 1168
 00:34:22,794 --> 00:34:23,661
->> Claire: אז, האריסון,
+אז, האריסון,
 
 1169
 00:34:23,728 --> 00:34:24,796
@@ -4704,7 +4704,7 @@ for being cool to Claire.
 
 1177
 00:35:20,218 --> 00:35:21,152
->> Cassie: אמא.
+אמא.
 
 1178
 00:35:41,205 --> 00:35:44,208
