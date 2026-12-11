@@ -1616,7 +1616,7 @@ have any courage, did you?
 
 405
 00:12:31,584 --> 00:12:33,752
-[>> Sally: No.] לא.
+[ Sally: No.] לא.
 
 406
 00:12:33,819 --> 00:12:35,821
@@ -1624,11 +1624,11 @@ have any courage, did you?
 
 407
 00:12:44,730 --> 00:12:47,299
-[>> Lucy: Faith?] פיית'?
+[ Lucy: Faith?] פיית'?
 
 408
 00:12:47,366 --> 00:12:49,034
-[>> Faith: It's okay.] זה בסדר.
+[ Faith: It's okay.] זה בסדר.
 
 409
 00:12:49,101 --> 00:12:51,270
@@ -1644,7 +1644,7 @@ have any courage, did you?
 
 412
 00:12:53,539 --> 00:12:54,440
-[>> Lucy: Your head,] הראש שלך,
+[ Lucy: Your head,] הראש שלך,
 
 413
 00:12:54,507 --> 00:12:55,374
@@ -1656,7 +1656,7 @@ have any courage, did you?
 
 415
 00:12:57,576 --> 00:12:58,811
-[>> Faith: I don't want to talk] אני לא רוצה לדבר
+[ Faith: I don't want to talk] אני לא רוצה לדבר
 
 416
 00:12:58,878 --> 00:13:00,880
@@ -1668,11 +1668,11 @@ have any courage, did you?
 
 418
 00:13:04,049 --> 00:13:06,218
-[>> Sharon: I agree with that.] אני מסכימה עם זה.
+[ Sharon: I agree with that.] אני מסכימה עם זה.
 
 419
 00:13:06,285 --> 00:13:07,753
-[>> Nick: Yeah. I'm going to go] כן. אני הולך
+[ Nick: Yeah. I'm going to go] כן. אני הולך
 
 420
 00:13:07,820 --> 00:13:08,754
@@ -1680,11 +1680,11 @@ have any courage, did you?
 
 421
 00:13:08,821 --> 00:13:10,823
-[>> Sharon: Please.] בבקשה.
+[ Sharon: Please.] בבקשה.
 
 422
 00:13:10,890 --> 00:13:11,891
-[>> Daniel: I'm going to have] אני הולך
+[ Daniel: I'm going to have] אני הולך
 
 423
 00:13:11,957 --> 00:13:13,759
@@ -1692,7 +1692,7 @@ have any courage, did you?
 
 424
 00:13:18,230 --> 00:13:19,331
-[>> Sharon: I need to speak] אני צריכה לדבר
+[ Sharon: I need to speak] אני צריכה לדבר
 
 425
 00:13:19,398 --> 00:13:20,633
@@ -1700,11 +1700,11 @@ have any courage, did you?
 
 426
 00:13:20,699 --> 00:13:24,770
-[>> Heather: Of course.] כמובן.
+[ Heather: Of course.] כמובן.
 
 427
 00:13:24,837 --> 00:13:27,206
-[>> Faith: I's sorry, Mom.] אני מצטערת, אמא.
+[ Faith: I's sorry, Mom.] אני מצטערת, אמא.
 
 428
 00:13:27,273 --> 00:13:28,741
@@ -1716,7 +1716,7 @@ have any courage, did you?
 
 430
 00:13:31,577 --> 00:13:32,611
-[>> Sharon: Don't apologize,] אל תתנצلي,
+[ Sharon: Don't apologize,] אל תתנצلي,
 
 431
 00:13:32,678 --> 00:13:34,013
@@ -1740,7 +1740,7 @@ have any courage, did you?
 
 436
 00:13:41,287 --> 00:13:43,956
-[>> Heather: Lucy.] לוסי.
+[ Heather: Lucy.] לוסי.
 
 437
 00:13:44,023 --> 00:13:45,324
@@ -1756,7 +1756,7 @@ have any courage, did you?
 
 440
 00:13:51,130 --> 00:13:54,600
-[>> Lucy: Um.] אמ...
+[ Lucy: Um.] אמ...
 
 441
 00:13:54,667 --> 00:13:59,004
@@ -1780,7 +1780,7 @@ have any courage, did you?
 
 446
 00:14:10,049 --> 00:14:11,784
-[>> Heather: Why?] למה?
+[ Heather: Why?] למה?
 
 447
 00:14:11,850 --> 00:14:12,918
@@ -1792,7 +1792,7 @@ have any courage, did you?
 
 449
 00:14:14,753 --> 00:14:15,621
-[>> Lucy: No, I didn't.] לא, לא רבנו.
+[ Lucy: No, I didn't.] לא, לא רבנו.
 
 450
 00:14:15,688 --> 00:14:17,323
@@ -1832,7 +1832,7 @@ have any courage, did you?
 
 459
 00:14:43,749 --> 00:14:44,650
-[>> Heather: Okay.] אוקיי.
+[ Heather: Okay.] אוקיי.
 
 460
 00:14:44,717 --> 00:14:47,353
@@ -1840,11 +1840,11 @@ have any courage, did you?
 
 461
 00:14:47,419 --> 00:14:49,989
-[>> Lucy: I's sorry, Mom.] אני מצטערת, אמא.
+[ Lucy: I's sorry, Mom.] אני מצטערת, אמא.
 
 462
 00:14:50,055 --> 00:14:52,191
-[>> Faith: You know, Lucy texted] את יודעת, לוסי שלחה הודעה
+[ Faith: You know, Lucy texted] את יודעת, לוסי שלחה הודעה
 
 463
 00:14:52,258 --> 00:14:54,326
@@ -1852,7 +1852,7 @@ have any courage, did you?
 
 464
 00:14:54,393 --> 00:14:55,694
-[>> Sharon: And I urged you] ואני הפצרתי בך
+[ Sharon: And I urged you] ואני הפצרתי בך
 
 465
 00:14:55,761 --> 00:14:58,097
@@ -1860,7 +1860,7 @@ have any courage, did you?
 
 466
 00:14:58,163 --> 00:15:00,232
-[>> Faith: When I found her,] כשאמצאתי אותה,
+[ Faith: When I found her,] כשאמצאתי אותה,
 
 467
 00:15:00,299 --> 00:15:03,102
@@ -1868,7 +1868,7 @@ have any courage, did you?
 
 468
 00:15:03,168 --> 00:15:04,570
-[>> Sharon: Where did the alcohol] מאיפה האלכוהול
+[ Sharon: Where did the alcohol] מאיפה האלכוהול
 
 469
 00:15:04,637 --> 00:15:07,373
@@ -1876,7 +1876,7 @@ have any courage, did you?
 
 470
 00:15:07,439 --> 00:15:09,875
-[>> Faith: I guess she stole] אני מניחה שהיא גנבה
+[ Faith: I guess she stole] אני מניחה שהיא גנבה
 
 471
 00:15:09,942 --> 00:15:12,911
@@ -1900,7 +1900,7 @@ have any courage, did you?
 
 476
 00:15:26,525 --> 00:15:28,394
-[>> Sharon: You weren't drinking] את לא שתית
+[ Sharon: You weren't drinking] את לא שתית
 
 477
 00:15:28,460 --> 00:15:29,595
@@ -1908,7 +1908,7 @@ have any courage, did you?
 
 478
 00:15:29,662 --> 00:15:31,063
-[>> Faith: No.] לא.
+[ Faith: No.] לא.
 
 479
 00:15:31,130 --> 00:15:33,832
@@ -1916,7 +1916,7 @@ have any courage, did you?
 
 480
 00:15:33,899 --> 00:15:34,933
-[>> Sharon: Okay.] אוקיי.
+[ Sharon: Okay.] אוקיי.
 
 481
 00:15:35,000 --> 00:15:36,635
@@ -1928,7 +1928,7 @@ have any courage, did you?
 
 483
 00:15:38,837 --> 00:15:40,973
-[>> Faith: Lucy was terrified] לוסי הייתה מבועתת
+[ Faith: Lucy was terrified] לוסי הייתה מבועתת
 
 484
 00:15:41,040 --> 00:15:41,807
@@ -1944,7 +1944,7 @@ have any courage, did you?
 
 487
 00:15:47,146 --> 00:15:50,549
-[>> Lucy: Faith, she really came] פיית', היא ממש באה
+[ Lucy: Faith, she really came] פיית', היא ממש באה
 
 488
 00:15:50,616 --> 00:15:52,918
@@ -1960,7 +1960,7 @@ have any courage, did you?
 
 491
 00:15:55,521 --> 00:15:56,555
-[>> Heather: So you were] אז הייתן
+[ Heather: So you were] אז הייתן
 
 492
 00:15:56,622 --> 00:15:58,424
@@ -1968,7 +1968,7 @@ have any courage, did you?
 
 493
 00:15:58,490 --> 00:15:59,391
-[>> Lucy: Everything was fine] הכל היה בסדר
+[ Lucy: Everything was fine] הכל היה בסדר
 
 494
 00:15:59,458 --> 00:16:02,928
@@ -1996,7 +1996,7 @@ have any courage, did you?
 
 500
 00:16:14,373 --> 00:16:15,341
-[>> Faith: So Lucy could] כדי שלוסי תוכל
+[ Faith: So Lucy could] כדי שלוסי תוכל
 
 501
 00:16:15,407 --> 00:16:18,410
