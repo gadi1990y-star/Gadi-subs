@@ -1,236 +1,236 @@
 1
 00:00:06,506 --> 00:00:09,308
-<font face="sans-serif" size="71">{\an8}[שניהם צוחקים]</font>
+‫‏<font face="sans-serif" size="71">{\an8}[שניהם צוחקים]</font>‏‬
 
 2
 00:00:09,309 --> 00:00:10,943
-<font face="sans-serif" size="71">{\an8}רגע אחד.</font>
+‫‏<font face="sans-serif" size="71">{\an8}רגע אחד.</font>‏‬
 
 3
 00:00:10,944 --> 00:00:12,978
-<font face="sans-serif" size="71">{\an8}חשבתי שלוסי
-בחרה את הסרט.</font>
+‫‏<font face="sans-serif" size="71">{\an8}חשבתי שלוסי‏‬
+‫‏בחרה את הסרט.</font>‏‬
 
 4
 00:00:12,979 --> 00:00:14,780
-<font face="sans-serif" size="71">{\an8}- ממ-מם. לא.
-- לא?</font>
+‫‏<font face="sans-serif" size="71">{\an8}- ממ-מם. לא.‏‬
+‫‏- לא?</font>‏‬
 
 5
 00:00:14,781 --> 00:00:17,383
-<font face="sans-serif" size="71">{\an8}היא רצתה לראות איזה סרט
-אמנותי בלי שום עלילה.</font>
+‫‏<font face="sans-serif" size="71">{\an8}היא רצתה לראות איזה סרט‏‬
+‫‏אמנותי בלי שום עלילה.</font>‏‬
 
 6
 00:00:17,384 --> 00:00:19,385
-<font face="sans-serif" size="71">{\an8}אה, לא, לא, אני לא אוהב כאלה.
-לא.</font>
+‫‏<font face="sans-serif" size="71">{\an8}אה, לא, לא, אני לא אוהב כאלה.‏‬
+‫‏לא.</font>‏‬
 
 7
 00:00:19,386 --> 00:00:22,722
-<font face="sans-serif" size="71">{\an8}אוקיי, אז "קונג פו פנדה" –
-זה היה רעיון שלך?</font>
+‫‏<font face="sans-serif" size="71">{\an8}אוקיי, אז "קונג פו פנדה" –‏‬
+‫‏זה היה רעיון שלך?</font>‏‬
 
 8
 00:00:23,723 --> 00:00:25,724
-<font face="sans-serif" size="71">{\an8}מה אני יכול להגיד?
-אני פשוט ילד גדול בנשמה.</font>
+‫‏<font face="sans-serif" size="71">{\an8}מה אני יכול להגיד?‏‬
+‫‏אני פשוט ילד גדול בנשמה.</font>‏‬
 
 9
 00:00:25,725 --> 00:00:28,228
-<font face="sans-serif" size="71">{\an8}היי, גם אני. [צוחקת]</font>
+‫‏<font face="sans-serif" size="71">{\an8}היי, גם אני. [צוחקת]</font>‏‬
 
 10
 00:00:30,597 --> 00:00:32,798
-<font face="sans-serif" size="71">{\an8}הייתי צריך לגרום לוּסי
-לאכול איתנו ארוחת ערב.</font>
+‫‏<font face="sans-serif" size="71">{\an8}הייתי צריך לגרום לוּסי‏‬
+‫‏לאכול איתנו ארוחת ערב.</font>‏‬
 
 11
 00:00:32,799 --> 00:00:35,701
-<font face="sans-serif" size="71">{\an8}אה, לא, לא, נו.
-היו לה תוכניות עם חברים.</font>
+‫‏<font face="sans-serif" size="71">{\an8}אה, לא, לא, נו.‏‬
+‫‏היו לה תוכניות עם חברים.</font>‏‬
 
 12
 00:00:35,702 --> 00:00:37,603
-<font face="sans-serif" size="71">{\an8}- ממ.
-- יהיה לנו המון זמן</font>
+‫‏<font face="sans-serif" size="71">{\an8}- ממ.‏‬
+‫‏- יהיה לנו המון זמן</font>‏‬
 
 13
 00:00:37,604 --> 00:00:39,405
-<font face="sans-serif" size="71">{\an8}- להשלים פערים.
-- היא ממש השתפרה</font>
+‫‏<font face="sans-serif" size="71">{\an8}- להשלים פערים.‏‬
+‫‏- היא ממש השתפרה</font>‏‬
 
 14
 00:00:39,406 --> 00:00:40,939
-<font face="sans-serif" size="71">{\an8}בלמצוא חברים חדשים.</font>
+‫‏<font face="sans-serif" size="71">{\an8}בלמצוא חברים חדשים.</font>‏‬
 
 15
 00:00:40,940 --> 00:00:44,343
-<font face="sans-serif" size="71">{\an8}היא, אהמ, היא סוף סוף מצאה</font>
+‫‏<font face="sans-serif" size="71">{\an8}היא, אהמ, היא סוף סוף מצאה</font>‏‬
 
 16
 00:00:44,344 --> 00:00:46,812
-<font face="sans-serif" size="71">{\an8}את מה שת'ר הייתה
-מכנה "האנשים שלה".</font>
+‫‏<font face="sans-serif" size="71">{\an8}את מה שת'ר הייתה‏‬
+‫‏מכנה "האנשים שלה".</font>‏‬
 
 17
 00:00:46,813 --> 00:00:48,247
-<font face="sans-serif" size="71">{\an8}הממ.</font>
+‫‏<font face="sans-serif" size="71">{\an8}הממ.</font>‏‬
 
 18
 00:00:48,248 --> 00:00:52,851
-<font face="sans-serif" size="71">{\an8}ובכן, אני יודעת שממש
-דאגת בקשר לזה, אתה יודע?</font>
+‫‏<font face="sans-serif" size="71">{\an8}ובכן, אני יודעת שממש‏‬
+‫‏דאגת בקשר לזה, אתה יודע?</font>‏‬
 
 19
 00:00:52,852 --> 00:00:56,322
-<font face="sans-serif" size="71">{\an8}אבל... [נושף] תן לילדים
-מספיק זמן ומרחב...</font>
+‫‏<font face="sans-serif" size="71">{\an8}אבל... [נושף] תן לילדים‏‬
+‫‏מספיק זמן ומרחב...</font>‏‬
 
 20
 00:00:57,323 --> 00:01:00,226
-<font face="sans-serif" size="71">{\an8}הם איכשהו מבינים את זה לבד.
-אפילו הילד שלי.</font>
+‫‏<font face="sans-serif" size="71">{\an8}הם איכשהו מבינים את זה לבד.‏‬
+‫‏אפילו הילד שלי.</font>‏‬
 
 21
 00:01:01,761 --> 00:01:03,496
-<font face="sans-serif" size="71">{\an8}אני משתדל.</font>
+‫‏<font face="sans-serif" size="71">{\an8}אני משתדל.</font>‏‬
 
 22
 00:01:04,531 --> 00:01:07,132
-<font face="sans-serif" size="71">{\an8}אני יודעת שכן.
-ממש שמחתי לשמוע</font>
+‫‏<font face="sans-serif" size="71">{\an8}אני יודעת שכן.‏‬
+‫‏ממש שמחתי לשמוע</font>‏‬
 
 23
 00:01:07,133 --> 00:01:10,002
-<font face="sans-serif" size="71">{\an8}שאתה מתמודד עם הכאב שלך</font>
+‫‏<font face="sans-serif" size="71">{\an8}שאתה מתמודד עם הכאב שלך</font>‏‬
 
 24
 00:01:10,003 --> 00:01:13,505
-<font face="sans-serif" size="71">{\an8}דרך מוזיקה, ולומד
-לנגן בגיטרה.</font>
+‫‏<font face="sans-serif" size="71">{\an8}דרך מוזיקה, ולומד‏‬
+‫‏לנגן בגיטרה.</font>‏‬
 
 25
 00:01:13,506 --> 00:01:16,675
-<font face="sans-serif" size="71">{\an8}טוב, אולי אני קצת משוחד,
-אבל לדעתי זה ממש מגניב.</font>
+‫‏<font face="sans-serif" size="71">{\an8}טוב, אולי אני קצת משוחד,‏‬
+‫‏אבל לדעתי זה ממש מגניב.</font>‏‬
 
 26
 00:01:16,676 --> 00:01:18,644
-<font face="sans-serif" size="71">{\an8}ממ-המם. אני אגיד לך –</font>
+‫‏<font face="sans-serif" size="71">{\an8}ממ-המם. אני אגיד לך –</font>‏‬
 
 27
 00:01:18,645 --> 00:01:21,280
-<font face="sans-serif" size="71">{\an8}הרעיון הזה די
-נחת עלי משום מקום.</font>
+‫‏<font face="sans-serif" size="71">{\an8}הרעיון הזה די‏‬
+‫‏נחת עלי משום מקום.</font>‏‬
 
 28
 00:01:21,281 --> 00:01:23,482
-<font face="sans-serif" size="71">{\an8}דיברתי עם טסה והיא הסבירה</font>
+‫‏<font face="sans-serif" size="71">{\an8}דיברתי עם טסה והיא הסבירה</font>‏‬
 
 29
 00:01:23,483 --> 00:01:25,551
-<font face="sans-serif" size="71">{\an8}איך היה לה חסם כתיבה קשה</font>
+‫‏<font face="sans-serif" size="71">{\an8}איך היה לה חסם כתיבה קשה</font>‏‬
 
 30
 00:01:25,552 --> 00:01:27,553
-<font face="sans-serif" size="71">{\an8}והדרך שבה היא התגברה על זה</font>
+‫‏<font face="sans-serif" size="71">{\an8}והדרך שבה היא התגברה על זה</font>‏‬
 
 31
 00:01:27,554 --> 00:01:30,722
-<font face="sans-serif" size="71">{\an8}הייתה בכך שלימדה את עצמה
-לנגן במפוחית פה.</font>
+‫‏<font face="sans-serif" size="71">{\an8}הייתה בכך שלימדה את עצמה‏‬
+‫‏לנגן במפוחית פה.</font>‏‬
 
 32
 00:01:30,723 --> 00:01:32,224
-<font face="sans-serif" size="71">{\an8}אתה יודע, יש המון כלי נגינה</font>
+‫‏<font face="sans-serif" size="71">{\an8}אתה יודע, יש המון כלי נגינה</font>‏‬
 
 33
 00:01:32,225 --> 00:01:34,159
-<font face="sans-serif" size="71">{\an8}ששיחקתי איתם והרמתי בדרך,</font>
+‫‏<font face="sans-serif" size="71">{\an8}ששיחקתי איתם והרמתי בדרך,</font>‏‬
 
 34
 00:01:34,160 --> 00:01:36,361
-<font face="sans-serif" size="71">{\an8}אבל מפוחית בלוז היא בהחלט לא אחד מהם.</font>
+‫‏<font face="sans-serif" size="71">{\an8}אבל מפוחית בלוז היא בהחלט לא אחד מהם.</font>‏‬
 
 35
 00:01:36,362 --> 00:01:39,131
-<font face="sans-serif" size="71">{\an8}טוב, זה כנראה בגלל
-שהיית חייב להפסיק לדבר</font>
+‫‏<font face="sans-serif" size="71">{\an8}טוב, זה כנראה בגלל‏‬
+‫‏שהיית חייב להפסיק לדבר</font>‏‬
 
 36
 00:01:39,132 --> 00:01:40,532
-<font face="sans-serif" size="71">{\an8}- כדי לעשות את זה.
-- היי, אתה יודע, אם העסק הזה</font>
+‫‏<font face="sans-serif" size="71">{\an8}- כדי לעשות את זה.‏‬
+‫‏- היי, אתה יודע, אם העסק הזה</font>‏‬
 
 37
 00:01:40,533 --> 00:01:42,634
-<font face="sans-serif" size="71">{\an8}של הגיטרה לא יעבוד,
-אתה יכול לנסות סטנדאפ.</font>
+‫‏<font face="sans-serif" size="71">{\an8}של הגיטרה לא יעבוד,‏‬
+‫‏אתה יכול לנסות סטנדאפ.</font>‏‬
 
 38
 00:01:42,635 --> 00:01:44,002
-<font face="sans-serif" size="71">אולי אני אעשה את זה.</font>
+‫‏<font face="sans-serif" size="71">אולי אני אעשה את זה.</font>‏‬
 
 39
 00:01:44,003 --> 00:01:45,704
-<font face="sans-serif" size="71">כדאי לך.</font>
+‫‏<font face="sans-serif" size="71">כדאי לך.</font>‏‬
 
 40
 00:01:45,705 --> 00:01:48,441
-<font face="sans-serif" size="71">[דני מצחקק]</font>
+‫‏<font face="sans-serif" size="71">[דני מצחקק]</font>‏‬
 
 41
 00:01:49,409 --> 00:01:53,278
-<font face="sans-serif" size="71">היי, אהמ, אני לא מתכוון
-להקל ראש ב...</font>
+‫‏<font face="sans-serif" size="71">היי, אהמ, אני לא מתכוון‏‬
+‫‏להקל ראש ב...</font>‏‬
 
 42
 00:01:53,279 --> 00:01:56,082
-<font face="sans-serif" size="71">בכל מה שאתה עובר עכשיו.</font>
+‫‏<font face="sans-serif" size="71">בכל מה שאתה עובר עכשיו.</font>‏‬
 
 43
 00:01:57,217 --> 00:01:59,184
-<font face="sans-serif" size="71">- [מזלג נופל ברעש]
-- זה בסדר.</font>
+‫‏<font face="sans-serif" size="71">- [מזלג נופל ברעש]‏‬
+‫‏- זה בסדר.</font>‏‬
 
 44
 00:01:59,185 --> 00:02:02,120
-<font face="sans-serif" size="71">באמת. תראה, אני יודע...</font>
+‫‏<font face="sans-serif" size="71">באמת. תראה, אני יודע...</font>‏‬
 
 45
 00:02:02,121 --> 00:02:06,358
-<font face="sans-serif" size="71">עניין הגיטרה הזה הוא קצת
-לא שגרתי, אבל...</font>
+‫‏<font face="sans-serif" size="71">עניין הגיטרה הזה הוא קצת‏‬
+‫‏לא שגרתי, אבל...</font>‏‬
 
 46
 00:02:06,359 --> 00:02:09,461
-<font face="sans-serif" size="71">אני באמת מרגיש שזה עוזר לי למצוא את הדרך שלי.</font>
+‫‏<font face="sans-serif" size="71">אני באמת מרגיש שזה עוזר לי למצוא את הדרך שלי.</font>‏‬
 
 47
 00:02:09,462 --> 00:02:12,765
-<font face="sans-serif" size="71">ממ. עד כמה אתה אבוד?</font>
+‫‏<font face="sans-serif" size="71">ממ. עד כמה אתה אבוד?</font>‏‬
 
 48
 00:02:20,740 --> 00:02:23,810
-<font face="sans-serif" size="71">[שניהם מצחקקים]</font>
+‫‏<font face="sans-serif" size="71">[שניהם מצחקקים]</font>‏‬
 
 49
 00:02:25,345 --> 00:02:28,081
-<font face="sans-serif" size="71"><i>- אה, לחיים.
-- לחיים.</i></font>
+‫‏<font face="sans-serif" size="71"><i>- אה, לחיים.‏‬
+‫‏- לחיים.</i></font>‏‬
 
 50
 00:02:36,089 --> 00:02:37,657
-<font face="sans-serif" size="71">[אנחה]</font>
+‫‏<font face="sans-serif" size="71">[אנחה]</font>‏‬
 
 51
 00:02:53,640 --> 00:02:56,008
-<font face="sans-serif" size="71">אני ממש חייבת לראות אותך – עכשיו.</font>
+‫‏<font face="sans-serif" size="71">אני ממש חייבת לראות אותך – עכשיו.</font>‏‬
 
 52
 00:02:56,009 --> 00:02:58,611
-<font face="sans-serif" size="71">אתה חושב שאתה יכול לפגוש אותי?</font>
+‫‏<font face="sans-serif" size="71">אתה חושב שאתה יכול לפגוש אותי?</font>‏‬
 
 53
 00:03:00,480 --> 00:03:03,483
@@ -238,2868 +238,2868 @@
 
 54
 00:03:34,347 --> 00:03:37,215
-<font face="sans-serif" size="71">היי. מה עיכב אותך?</font>
+‫‏<font face="sans-serif" size="71">היי. מה עיכב אותך?</font>‏‬
 
 55
 00:03:37,216 --> 00:03:38,750
-<font face="sans-serif" size="71">- אהמ...
-- חשבתי שרק נקפוץ</font>
+‫‏<font face="sans-serif" size="71">- אהמ...‏‬
+‫‏- חשבתי שרק נקפוץ</font>‏‬
 
 56
 00:03:38,751 --> 00:03:41,086
-<font face="sans-serif" size="71">למשרדים שלנו לדקה ואז ניסע הביתה.</font>
+‫‏<font face="sans-serif" size="71">למשרדים שלנו לדקה ואז ניסע הביתה.</font>‏‬
 
 57
 00:03:41,087 --> 00:03:43,589
-<font face="sans-serif" size="71">הייתי צריך לשלוח כמה
-אימיילים מהירים.</font>
+‫‏<font face="sans-serif" size="71">הייתי צריך לשלוח כמה‏‬
+‫‏אימיילים מהירים.</font>‏‬
 
 58
 00:03:43,590 --> 00:03:45,358
-<font face="sans-serif" size="71">הכול טוב.</font>
+‫‏<font face="sans-serif" size="71">הכול טוב.</font>‏‬
 
 59
 00:03:46,826 --> 00:03:49,095
-<font face="sans-serif" size="71">- רגע אחד.
-- הממ?</font>
+‫‏<font face="sans-serif" size="71">- רגע אחד.‏‬
+‫‏- הממ?</font>‏‬
 
 60
 00:03:50,196 --> 00:03:52,931
-<font face="sans-serif" size="71">- מה יש?
-- אדם,</font>
+‫‏<font face="sans-serif" size="71">- מה יש?‏‬
+‫‏- אדם,</font>‏‬
 
 61
 00:03:52,932 --> 00:03:56,603
-<font face="sans-serif" size="71">אתה רוצה להגיד לי מה
-זה שאתה מסתיר ממני?</font>
+‫‏<font face="sans-serif" size="71">אתה רוצה להגיד לי מה‏‬
+‫‏זה שאתה מסתיר ממני?</font>‏‬
 
 62
 00:04:02,008 --> 00:04:04,876
-<font face="sans-serif" size="71">[שניהם צוחקים]</font>
+‫‏<font face="sans-serif" size="71">[שניהם צוחקים]</font>‏‬
 
 63
 00:04:04,877 --> 00:04:07,146
-<font face="sans-serif" size="71"><i>או אלוהים!</i></font>
+‫‏<font face="sans-serif" size="71"><i>או אלוהים!</i></font>‏‬
 
 64
 00:04:11,050 --> 00:04:13,152
-<font face="sans-serif" size="71"><i>אתה--</i> [צוחקת]</font>
+‫‏<font face="sans-serif" size="71"><i>אתה--</i> [צוחקת]</font>‏‬
 
 65
 00:04:26,766 --> 00:04:28,267
-<font face="sans-serif" size="71">[מריה מושכת באפה]</font>
+‫‏<font face="sans-serif" size="71">[מריה מושכת באפה]</font>‏‬
 
 66
 00:04:37,143 --> 00:04:40,612
-<font face="sans-serif" size="71">צ'לסי, אני לא מסתיר ממך כלום.</font>
+‫‏<font face="sans-serif" size="71">צ'לסי, אני לא מסתיר ממך כלום.</font>‏‬
 
 67
 00:04:40,613 --> 00:04:42,681
-<font face="sans-serif" size="71">אין בינינו סודות, זוכרת?</font>
+‫‏<font face="sans-serif" size="71">אין בינינו סודות, זוכרת?</font>‏‬
 
 68
 00:04:42,682 --> 00:04:46,652
-<font face="sans-serif" size="71">אני פשוט די ממוקד
-במזכר העסקה הזה ו...</font>
+‫‏<font face="sans-serif" size="71">אני פשוט די ממוקד‏‬
+‫‏במזכר העסקה הזה ו...</font>‏‬
 
 69
 00:04:46,653 --> 00:04:48,520
-<font face="sans-serif" size="71">קצת הופתעתי
-כשנכנסת.</font>
+‫‏<font face="sans-serif" size="71">קצת הופתעתי‏‬
+‫‏כשנכנסת.</font>‏‬
 
 70
 00:04:48,521 --> 00:04:52,190
-<font face="sans-serif" size="71">- את מוכנה ללכת?
-- אה, בעצם אין מה למהר.</font>
+‫‏<font face="sans-serif" size="71">- את מוכנה ללכת?‏‬
+‫‏- אה, בעצם אין מה למהר.</font>‏‬
 
 71
 00:04:52,191 --> 00:04:54,626
-<font face="sans-serif" size="71">דיברתי עם קונור.
-הוא עסוק במשחקי וידאו</font>
+‫‏<font face="sans-serif" size="71">דיברתי עם קונור.‏‬
+‫‏הוא עסוק במשחקי וידאו</font>‏‬
 
 72
 00:04:54,627 --> 00:04:55,927
-<font face="sans-serif" size="71">עם ג'וני...</font>
+‫‏<font face="sans-serif" size="71">עם ג'וני...</font>‏‬
 
 73
 00:04:55,928 --> 00:04:58,831
-<font face="sans-serif" size="71">מצילים את העולם מפני זומבים.</font>
+‫‏<font face="sans-serif" size="71">מצילים את העולם מפני זומבים.</font>‏‬
 
 74
 00:05:00,400 --> 00:05:02,200
-<font face="sans-serif" size="71">ובכן, מישהו צריך לעשות את זה, נכון?</font>
+‫‏<font face="sans-serif" size="71">ובכן, מישהו צריך לעשות את זה, נכון?</font>‏‬
 
 75
 00:05:02,201 --> 00:05:05,137
-<font face="sans-serif" size="71">אז מה עשית במחשב
-כשנכנסתי לכאן?</font>
+‫‏<font face="sans-serif" size="71">אז מה עשית במחשב‏‬
+‫‏כשנכנסתי לכאן?</font>‏‬
 
 76
 00:05:05,138 --> 00:05:07,005
-<font face="sans-serif" size="71">ברור מהתגובה שלך
-שהיה נראה כאילו</font>
+‫‏<font face="sans-serif" size="71">ברור מהתגובה שלך‏‬
+‫‏שהיה נראה כאילו</font>‏‬
 
 77
 00:05:07,006 --> 00:05:09,207
-<font face="sans-serif" size="71">אתה לא רוצה שאדע.</font>
+‫‏<font face="sans-serif" size="71">אתה לא רוצה שאדע.</font>‏‬
 
 78
 00:05:09,208 --> 00:05:11,209
-<font face="sans-serif" size="71">לא עבדת על קמפיין ההכפשה של ויקטור
+‫‏<font face="sans-serif" size="71">לא עבדת על קמפיין ההכפשה של ויקטור‏‬
 </font>
 
 79
 00:05:11,210 --> 00:05:13,445
-<font face="sans-serif" size="71">נגד בילי, נכון?</font>
+‫‏<font face="sans-serif" size="71">נגד בילי, נכון?</font>‏‬
 
 80
 00:05:13,446 --> 00:05:16,314
-<font face="sans-serif" size="71">אדם, אמרת לי
-שלא תעשה את זה.</font>
+‫‏<font face="sans-serif" size="71">אדם, אמרת לי‏‬
+‫‏שלא תעשה את זה.</font>‏‬
 
 81
 00:05:16,315 --> 00:05:18,351
-<font face="sans-serif" size="71">האם ויקטור מבין
-שפספסת את המועד האחרון?</font>
+‫‏<font face="sans-serif" size="71">האם ויקטור מבין‏‬
+‫‏שפספסת את המועד האחרון?</font>‏‬
 
 82
 00:05:20,053 --> 00:05:22,922
-<font face="sans-serif" size="71">הפרת את ההבטחה שלך אלי
-כבר עכשיו?</font>
+‫‏<font face="sans-serif" size="71">הפרת את ההבטחה שלך אלי‏‬
+‫‏כבר עכשיו?</font>‏‬
 
 83
 00:05:24,991 --> 00:05:26,925
-<font face="sans-serif" size="71">אתה יודע, אתה יכול...</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, אתה יכול...</font>‏‬
 
 84
 00:05:26,926 --> 00:05:28,828
-<font face="sans-serif" size="71">להגיד לי הכול.</font>
+‫‏<font face="sans-serif" size="71">להגיד לי הכול.</font>‏‬
 
 85
 00:05:29,796 --> 00:05:31,830
-<font face="sans-serif" size="71">אני יודע.</font>
+‫‏<font face="sans-serif" size="71">אני יודע.</font>‏‬
 
 86
 00:05:31,831 --> 00:05:34,433
-<font face="sans-serif" size="71">אני פשוט מרגיש שיש
-חלל ריק כזה בחיים שלי.</font>
+‫‏<font face="sans-serif" size="71">אני פשוט מרגיש שיש‏‬
+‫‏חלל ריק כזה בחיים שלי.</font>‏‬
 
 87
 00:05:34,434 --> 00:05:37,637
-<font face="sans-serif" size="71">ובכן, כן, ברור שיש.</font>
+‫‏<font face="sans-serif" size="71">ובכן, כן, ברור שיש.</font>‏‬
 
 88
 00:05:38,738 --> 00:05:40,807
-<font face="sans-serif" size="71">אתה יודע, אני רואה את זה
-בכל מקום שאני מסתכל.</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, אני רואה את זה‏‬
+‫‏בכל מקום שאני מסתכל.</font>‏‬
 
 89
 00:05:42,108 --> 00:05:44,242
-<font face="sans-serif" size="71">כמו במטבח, איפה שספלי
+‫‏<font face="sans-serif" size="71">כמו במטבח, איפה שספלי‏‬
 </font>
 
 90
 00:05:44,243 --> 00:05:47,113
-<font face="sans-serif" size="71">הקפה שלנו היו תלויים על הקיר. אה...</font>
+‫‏<font face="sans-serif" size="71">הקפה שלנו היו תלויים על הקיר. אה...</font>‏‬
 
 91
 00:05:48,481 --> 00:05:52,918
-<font face="sans-serif" size="71">שלי ושל לוסי עדיין שם, ברור, אבל...</font>
+‫‏<font face="sans-serif" size="71">שלי ושל לוסי עדיין שם, ברור, אבל...</font>‏‬
 
 92
 00:05:52,919 --> 00:05:54,587
-<font face="sans-serif" size="71">{\an8}של הת'ר פשוט איננו.</font>
+‫‏<font face="sans-serif" size="71">{\an8}של הת'ר פשוט איננו.</font>‏‬
 
 93
 00:05:56,155 --> 00:05:58,090
-<font face="sans-serif" size="71">אני אפילו לא יודע איפה הוא.</font>
+‫‏<font face="sans-serif" size="71">אני אפילו לא יודע איפה הוא.</font>‏‬
 
 94
 00:05:58,091 --> 00:06:00,625
-<font face="sans-serif" size="71">או בחדר האמבטיה...</font>
+‫‏<font face="sans-serif" size="71">או בחדר האמבטיה...</font>‏‬
 
 95
 00:06:00,626 --> 00:06:02,694
-<font face="sans-serif" size="71">אתה יודע, יש לך מעמד
-למברשות שיניים</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, יש לך מעמד‏‬
+‫‏למברשות שיניים</font>‏‬
 
 96
 00:06:02,695 --> 00:06:05,198
-<font face="sans-serif" size="71">ויש בו מקום לשניים, אבל...</font>
+‫‏<font face="sans-serif" size="71">ויש בו מקום לשניים, אבל...</font>‏‬
 
 97
 00:06:07,033 --> 00:06:08,601
-<font face="sans-serif" size="71">עכשיו יש שם רק אחד.</font>
+‫‏<font face="sans-serif" size="71">עכשיו יש שם רק אחד.</font>‏‬
 
 98
 00:06:10,436 --> 00:06:14,940
-<font face="sans-serif" size="71">אתה יודע, לפעמים בלילות
-אני-אני...</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, לפעמים בלילות‏‬
+‫‏אני-אני...</font>‏‬
 
 99
 00:06:14,941 --> 00:06:19,077
-<font face="sans-serif" size="71">מוצא את עצמי מושיט יד אליה
-תוך כדי שינה...</font>
+‫‏<font face="sans-serif" size="71">מוצא את עצמי מושיט יד אליה‏‬
+‫‏תוך כדי שינה...</font>‏‬
 
 100
 00:06:19,078 --> 00:06:22,748
-<font face="sans-serif" size="71">שזה, אתה יודע, אני מתעורר,
-והיא איננה.</font>
+‫‏<font face="sans-serif" size="71">שזה, אתה יודע, אני מתעורר,‏‬
+‫‏והיא איננה.</font>‏‬
 
 101
 00:06:22,749 --> 00:06:24,750
-<font face="sans-serif" size="71">והיד שלי פשוט, אתה יודע,</font>
+‫‏<font face="sans-serif" size="71">והיד שלי פשוט, אתה יודע,</font>‏‬
 
 102
 00:06:24,751 --> 00:06:27,686
-<font face="sans-serif" size="71">נחה בצד הריק שלה במיטה על--</font>
+‫‏<font face="sans-serif" size="71">נחה בצד הריק שלה במיטה על--</font>‏‬
 
 103
 00:06:27,687 --> 00:06:30,455
-<font face="sans-serif" size="71">על הסדינים.</font>
+‫‏<font face="sans-serif" size="71">על הסדינים.</font>‏‬
 
 104
 00:06:30,456 --> 00:06:33,859
-<font face="sans-serif" size="71">אז החללים הריקים האלה, אה,
-הם...</font>
+‫‏<font face="sans-serif" size="71">אז החללים הריקים האלה, אה,‏‬
+‫‏הם...</font>‏‬
 
 105
 00:06:33,860 --> 00:06:35,628
-<font face="sans-serif" size="71">הם פשוטו כמשמעו, אז.</font>
+‫‏<font face="sans-serif" size="71">הם פשוטו כמשמעו, אז.</font>‏‬
 
 106
 00:06:37,096 --> 00:06:39,297
-<font face="sans-serif" size="71">כן.</font>
+‫‏<font face="sans-serif" size="71">כן.</font>‏‬
 
 107
 00:06:39,298 --> 00:06:41,767
-<font face="sans-serif" size="71">אחד גם בלב שלי, אז בואו
-לא נשכח גם את זה.</font>
+‫‏<font face="sans-serif" size="71">אחד גם בלב שלי, אז בואו‏‬
+‫‏לא נשכח גם את זה.</font>‏‬
 
 108
 00:06:41,768 --> 00:06:44,570
-<font face="sans-serif" size="71">- זה חלל גדול.
-- ברור. ברור. כן.</font>
+‫‏<font face="sans-serif" size="71">- זה חלל גדול.‏‬
+‫‏- ברור. ברור. כן.</font>‏‬
 
 109
 00:06:46,372 --> 00:06:48,840
-<font face="sans-serif" size="71">איבדת מישהי שאהבת.</font>
+‫‏<font face="sans-serif" size="71">איבדת מישהי שאהבת.</font>‏‬
 
 110
 00:06:48,841 --> 00:06:50,742
-<font face="sans-serif" size="71">{\an8}הת'ר הייתה "מהאנשים שלך".</font>
+‫‏<font face="sans-serif" size="71">{\an8}הת'ר הייתה "מהאנשים שלך".</font>‏‬
 
 111
 00:06:50,743 --> 00:06:53,012
-<font face="sans-serif" size="71">[נאנח] לא.</font>
+‫‏<font face="sans-serif" size="71">[נאנח] לא.</font>‏‬
 
 112
 00:06:54,413 --> 00:06:56,281
-<font face="sans-serif" size="71">היא הייתה האדם שלי.</font>
+‫‏<font face="sans-serif" size="71">היא הייתה האדם שלי.</font>‏‬
 
 113
 00:06:56,282 --> 00:06:58,984
-<font face="sans-serif" size="71">לא הייתי צריך, כאילו,
-לנסות ו...</font>
+‫‏<font face="sans-serif" size="71">לא הייתי צריך, כאילו,‏‬
+‫‏לנסות ו...</font>‏‬
 
 114
 00:06:58,985 --> 00:07:01,921
-<font face="sans-serif" size="71">למצוא מילים כדי להגיד לה
-מה אני מרגיש.</font>
+‫‏<font face="sans-serif" size="71">למצוא מילים כדי להגיד לה‏‬
+‫‏מה אני מרגיש.</font>‏‬
 
 115
 00:07:03,756 --> 00:07:06,024
-<font face="sans-serif" size="71">היא יכולה פשוט להסתכל עלי
-והיא הייתה רואה את זה בעיניים שלי.</font>
+‫‏<font face="sans-serif" size="71">היא יכולה פשוט להסתכל עלי‏‬
+‫‏והיא הייתה רואה את זה בעיניים שלי.</font>‏‬
 
 116
 00:07:06,025 --> 00:07:08,093
-<font face="sans-serif" size="71">כלומר, לפעמים
-היא הייתה יודעת אפילו לפני</font>
+‫‏<font face="sans-serif" size="71">כלומר, לפעמים‏‬
+‫‏היא הייתה יודעת אפילו לפני</font>‏‬
 
 117
 00:07:08,094 --> 00:07:10,429
-<font face="sans-serif" size="71">שבכלל ידעתי מה אני מרגיש, ו...</font>
+‫‏<font face="sans-serif" size="71">שבכלל ידעתי מה אני מרגיש, ו...</font>‏‬
 
 118
 00:07:14,066 --> 00:07:16,569
-<font face="sans-serif" size="71">אני מניח שבלעדיה,
-זה פשוט...</font>
+‫‏<font face="sans-serif" size="71">אני מניח שבלעדיה,‏‬
+‫‏זה פשוט...</font>‏‬
 
 119
 00:07:18,437 --> 00:07:20,573
-<font face="sans-serif" size="71">אני פשוט בודד, אתה יודע?</font>
+‫‏<font face="sans-serif" size="71">אני פשוט בודד, אתה יודע?</font>‏‬
 
 120
 00:07:22,909 --> 00:07:25,410
-<font face="sans-serif" size="71">תראה, אני יודע שיש לי את לוסי, אה...</font>
+‫‏<font face="sans-serif" size="71">תראה, אני יודע שיש לי את לוסי, אה...</font>‏‬
 
 121
 00:07:25,411 --> 00:07:27,612
-<font face="sans-serif" size="71">- והיא נהדרת.
-- כן.</font>
+‫‏<font face="sans-serif" size="71">- והיא נהדרת.‏‬
+‫‏- כן.</font>‏‬
 
 122
 00:07:27,613 --> 00:07:29,247
-<font face="sans-serif" size="71">אתה יודע, היא חכמה.</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, היא חכמה.</font>‏‬
 
 123
 00:07:29,248 --> 00:07:32,050
-<font face="sans-serif" size="71">היא מאוד עקשנית,
-עקשנית בכל מה שהיא עושה,</font>
+‫‏<font face="sans-serif" size="71">היא מאוד עקשנית,‏‬
+‫‏עקשנית בכל מה שהיא עושה,</font>‏‬
 
 124
 00:07:32,051 --> 00:07:34,219
-<font face="sans-serif" size="71">אפילו באיך שהיא אוהבת אותי.</font>
+‫‏<font face="sans-serif" size="71">אפילו באיך שהיא אוהבת אותי.</font>‏‬
 
 125
 00:07:34,220 --> 00:07:37,322
-<font face="sans-serif" size="71">היא מניפולטיבית שיש לה גם אותך.</font>
+‫‏<font face="sans-serif" size="71">היא מניפולטיבית שיש לה גם אותך.</font>‏‬
 
 126
 00:07:37,323 --> 00:07:39,624
-<font face="sans-serif" size="71">אני מנסה להיות שם בשבילה, אבא.</font>
+‫‏<font face="sans-serif" size="71">אני מנסה להיות שם בשבילה, אבא.</font>‏‬
 
 127
 00:07:39,625 --> 00:07:43,829
-<font face="sans-serif" size="71">אתה יודע, אשקר
-אם אגיד שזה לא קשה.</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, אשקר‏‬
+‫‏אם אגיד שזה לא קשה.</font>‏‬
 
 128
 00:07:43,830 --> 00:07:46,364
-<font face="sans-serif" size="71">זה פשוט--אני מרגיש ש...</font>
+‫‏<font face="sans-serif" size="71">זה פשוט--אני מרגיש ש...</font>‏‬
 
 129
 00:07:46,365 --> 00:07:49,935
-<font face="sans-serif" size="71">אתה יודע, הזיכרון של האת'ר
-די רדוף אותי, ו...</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, הזיכרון של האת'ר‏‬
+‫‏די רדוף אותי, ו...</font>‏‬
 
 130
 00:07:49,936 --> 00:07:52,337
-<font face="sans-serif" size="71">אני לא יודע--לפעמים
-אני מרגיש שאני בעצמי הרוח הרפאים.</font>
+‫‏<font face="sans-serif" size="71">אני לא יודע--לפעמים‏‬
+‫‏אני מרגיש שאני בעצמי הרוח הרפאים.</font>‏‬
 
 131
 00:07:52,338 --> 00:07:54,439
-<font face="sans-serif" size="71">אתה יודע, כאילו אני כאן</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, כאילו אני כאן</font>‏‬
 
 132
 00:07:54,440 --> 00:07:56,975
-<font face="sans-serif" size="71">אבל בעצם אני לא כאן.</font>
+‫‏<font face="sans-serif" size="71">אבל בעצם אני לא כאן.</font>‏‬
 
 133
 00:07:56,976 --> 00:07:58,844
-<font face="sans-serif" size="71">אני יודע שהמערכת יחסים שלנו
-לא הייתה מושלמת,</font>
+‫‏<font face="sans-serif" size="71">אני יודע שהמערכת יחסים שלנו‏‬
+‫‏לא הייתה מושלמת,</font>‏‬
 
 134
 00:07:58,845 --> 00:08:01,179
-<font face="sans-serif" size="71">אבל עשיתי כל מה יכולתי,
-עשיתי את המיטב.</font>
+‫‏<font face="sans-serif" size="71">אבל עשיתי כל מה יכולתי,‏‬
+‫‏עשיתי את המיטב.</font>‏‬
 
 135
 00:08:01,180 --> 00:08:02,781
-<font face="sans-serif" size="71">והת'ר יבאה את זה.</font>
+‫‏<font face="sans-serif" size="71">והת'ר יבאה את זה.</font>‏‬
 
 136
 00:08:02,782 --> 00:08:05,050
-<font face="sans-serif" size="71">היא אכן יבאה?</font>
+‫‏<font face="sans-serif" size="71">היא אכן יבאה?</font>‏‬
 
 137
 00:08:05,051 --> 00:08:08,286
-<font face="sans-serif" size="71">כלומר, אתה חושב שאמרתי לה
-שאני אוהב אותה מספיק?</font>
+‫‏<font face="sans-serif" size="71">כלומר, אתה חושב שאמרתי לה‏‬
+‫‏שאני אוהב אותה מספיק?</font>‏‬
 
 138
 00:08:08,287 --> 00:08:11,891
-<font face="sans-serif" size="71">אפשר אי פעם להגיד את זה
-מספיק? אני--</font>
+‫‏<font face="sans-serif" size="71">אפשר אי פעם להגיד את זה‏‬
+‫‏מספיק? אני--</font>‏‬
 
 139
 00:08:12,758 --> 00:08:15,327
-<font face="sans-serif" size="71">לאבד אותה היה אכזרי
-ולא הוגן, בני.</font>
+‫‏<font face="sans-serif" size="71">לאבד אותה היה אכזרי‏‬
+‫‏ולא הוגן, בני.</font>‏‬
 
 140
 00:08:15,328 --> 00:08:16,928
-<font face="sans-serif" size="71">באמת שכן.</font>
+‫‏<font face="sans-serif" size="71">באמת שכן.</font>‏‬
 
 141
 00:08:16,929 --> 00:08:19,965
-<font face="sans-serif" size="71">אבל אני כל כך גאה בך.</font>
+‫‏<font face="sans-serif" size="71">אבל אני כל כך גאה בך.</font>‏‬
 
 142
 00:08:19,966 --> 00:08:22,801
-<font face="sans-serif" size="71">אתה עושה כל מה שאתה יכול
-כדי להמשיך הלאה,</font>
+‫‏<font face="sans-serif" size="71">אתה עושה כל מה שאתה יכול‏‬
+‫‏כדי להמשיך הלאה,</font>‏‬
 
 143
 00:08:22,802 --> 00:08:26,305
-<font face="sans-serif" size="71">ואני מאמין – באמת מאמין –
-שאתה משתפר.</font>
+‫‏<font face="sans-serif" size="71">ואני מאמין – באמת מאמין –‏‬
+‫‏שאתה משתפר.</font>‏‬
 
 144
 00:08:28,074 --> 00:08:29,975
-<font face="sans-serif" size="71">- אני משתפר.
-- כן.</font>
+‫‏<font face="sans-serif" size="71">- אני משתפר.‏‬
+‫‏- כן.</font>‏‬
 
 145
 00:08:29,976 --> 00:08:31,877
-<font face="sans-serif" size="71">אני יודע שכן.</font>
+‫‏<font face="sans-serif" size="71">אני יודע שכן.</font>‏‬
 
 146
 00:08:31,878 --> 00:08:33,979
-<font face="sans-serif" size="71">אני יודע שפשוט צריך
-להמשיך לעשות את זה, אתה יודע,</font>
+‫‏<font face="sans-serif" size="71">אני יודע שפשוט צריך‏‬
+‫‏להמשיך לעשות את זה, אתה יודע,</font>‏‬
 
 147
 00:08:33,980 --> 00:08:35,680
-<font face="sans-serif" size="71">אני חייב... [שאיפה עמוקה]</font>
+‫‏<font face="sans-serif" size="71">אני חייב... [שאיפה עמוקה]</font>‏‬
 
 148
 00:08:35,681 --> 00:08:37,816
-<font face="sans-serif" size="71">להמשיך להגיד לעצמי
-שזה בסדר</font>
+‫‏<font face="sans-serif" size="71">להמשיך להגיד לעצמי‏‬
+‫‏שזה בסדר</font>‏‬
 
 149
 00:08:37,817 --> 00:08:40,886
-<font face="sans-serif" size="71">לשחרר קצת
-מהכאב בלב.</font>
+‫‏<font face="sans-serif" size="71">לשחרר קצת‏‬
+‫‏מהכאב בלב.</font>‏‬
 
 150
 00:08:40,887 --> 00:08:43,889
-<font face="sans-serif" size="71">אני פשוט מרגיש, אתה יודע,
-שגם כשאני מנגן מוזיקה</font>
+‫‏<font face="sans-serif" size="71">אני פשוט מרגיש, אתה יודע,‏‬
+‫‏שגם כשאני מנגן מוזיקה</font>‏‬
 
 151
 00:08:43,890 --> 00:08:45,857
-<font face="sans-serif" size="71">בגיטרה, מה שזה גורם לי להרגיש,</font>
+‫‏<font face="sans-serif" size="71">בגיטרה, מה שזה גורם לי להרגיש,</font>‏‬
 
 152
 00:08:45,858 --> 00:08:47,994
-<font face="sans-serif" size="71">אני כמעט שלם שוב.</font>
+‫‏<font face="sans-serif" size="71">אני כמעט שלם שוב.</font>‏‬
 
 153
 00:08:49,362 --> 00:08:51,329
-<font face="sans-serif" size="71">זה כמו הפעימות...</font>
+‫‏<font face="sans-serif" size="71">זה כמו הפעימות...</font>‏‬
 
 154
 00:08:51,330 --> 00:08:54,866
-<font face="sans-serif" size="71">האלו של מנוחה בין התווים.</font>
+‫‏<font face="sans-serif" size="71">האלו של מנוחה בין התווים.</font>‏‬
 
 155
 00:08:54,867 --> 00:08:56,768
-<font face="sans-serif" size="71">דאני: [ברכות] כן.</font>
+‫‏<font face="sans-serif" size="71">דאני: [ברכות] כן.</font>‏‬
 
 156
 00:08:56,769 --> 00:09:00,273
-<font face="sans-serif" size="71">אני עדיין מתגעגע אליה שם
-בתוך החללים הריקים האלה.</font>
+‫‏<font face="sans-serif" size="71">אני עדיין מתגעגע אליה שם‏‬
+‫‏בתוך החללים הריקים האלה.</font>‏‬
 
 157
 00:09:01,607 --> 00:09:05,210
-<font face="sans-serif" size="71">שמחתי כל כך שהתקשרת
-וביקשת שניפגש.</font>
+‫‏<font face="sans-serif" size="71">שמחתי כל כך שהתקשרת‏‬
+‫‏וביקשת שניפגש.</font>‏‬
 
 158
 00:09:05,211 --> 00:09:06,978
-<font face="sans-serif" size="71">אמ, אריה...</font>
+‫‏<font face="sans-serif" size="71">אמ, אריה...</font>‏‬
 
 159
 00:09:06,979 --> 00:09:10,016
-<font face="sans-serif" size="71">עם הבייביסיטרית. היא גם ככה ישנה.</font>
+‫‏<font face="sans-serif" size="71">עם הבייביסיטרית. היא גם ככה ישנה.</font>‏‬
 
 160
 00:09:10,983 --> 00:09:12,951
-<font face="sans-serif" size="71">קראתי לה את הסיפור
-שהבאת לה,</font>
+‫‏<font face="sans-serif" size="71">קראתי לה את הסיפור‏‬
+‫‏שהבאת לה,</font>‏‬
 
 161
 00:09:12,952 --> 00:09:14,819
-<font face="sans-serif" size="71">זה עם הצבים.</font>
+‫‏<font face="sans-serif" size="71">זה עם הצבים.</font>‏‬
 
 162
 00:09:14,820 --> 00:09:18,390
-<font face="sans-serif" size="71">הא. היא, אמ, היא מתה
-על הסיפור הזה.</font>
+‫‏<font face="sans-serif" size="71">הא. היא, אמ, היא מתה‏‬
+‫‏על הסיפור הזה.</font>‏‬
 
 163
 00:09:18,391 --> 00:09:21,393
-<font face="sans-serif" size="71">לא. היא מתה על הדרך
-שבה את קוראת אותו</font>
+‫‏<font face="sans-serif" size="71">לא. היא מתה על הדרך‏‬
+‫‏שבה את קוראת אותו</font>‏‬
 
 164
 00:09:21,394 --> 00:09:24,964
-<font face="sans-serif" size="71">עם כל הקולות שאת עושה
-שגורמים לה לצחוק.</font>
+‫‏<font face="sans-serif" size="71">עם כל הקולות שאת עושה‏‬
+‫‏שגורמים לה לצחוק.</font>‏‬
 
 165
 00:09:29,735 --> 00:09:32,270
-<font face="sans-serif" size="71">את אפילו לא מסוגלת להסתכל עלי,
-נכון?</font>
+‫‏<font face="sans-serif" size="71">את אפילו לא מסוגלת להסתכל עלי,‏‬
+‫‏נכון?</font>‏‬
 
 166
 00:09:32,271 --> 00:09:37,143
-<font face="sans-serif" size="71">אני מאוד פגועה, מריה,
-אבל אני מנסה להבין.</font>
+‫‏<font face="sans-serif" size="71">אני מאוד פגועה, מריה,‏‬
+‫‏אבל אני מנסה להבין.</font>‏‬
 
 167
 00:09:39,645 --> 00:09:41,080
-<font face="sans-serif" size="71">זה פשוט, אמ...</font>
+‫‏<font face="sans-serif" size="71">זה פשוט, אמ...</font>‏‬
 
 168
 00:09:43,049 --> 00:09:45,317
-<font face="sans-serif" size="71">זה ממש קשה
-להיות בבית כרגע,</font>
+‫‏<font face="sans-serif" size="71">זה ממש קשה‏‬
+‫‏להיות בבית כרגע,</font>‏‬
 
 169
 00:09:45,318 --> 00:09:47,419
-<font face="sans-serif" size="71">אמ...</font>
+‫‏<font face="sans-serif" size="71">אמ...</font>‏‬
 
 170
 00:09:47,420 --> 00:09:50,455
-<font face="sans-serif" size="71">איפה שבנינו את המשפחה שלנו
-יחד ו...</font>
+‫‏<font face="sans-serif" size="71">איפה שבנינו את המשפחה שלנו‏‬
+‫‏יחד ו...</font>‏‬
 
 171
 00:09:50,456 --> 00:09:54,593
-<font face="sans-serif" size="71">איפה שבנינו את החיים שלנו
-יחד.</font>
+‫‏<font face="sans-serif" size="71">איפה שבנינו את החיים שלנו‏‬
+‫‏יחד.</font>‏‬
 
 172
 00:09:56,162 --> 00:09:58,396
-<font face="sans-serif" size="71">אני פשוט מרגיש שאני לא מגיע לי,
-אתה יודע, אני לא מגיע לי אותך</font>
+‫‏<font face="sans-serif" size="71">אני פשוט מרגיש שאני לא מגיע לי,‏‬
+‫‏אתה יודע, אני לא מגיע לי אותך</font>‏‬
 
 173
 00:09:58,397 --> 00:10:02,768
-<font face="sans-serif" size="71">או את אריה או... שום דבר מזה.</font>
+‫‏<font face="sans-serif" size="71">או את אריה או... שום דבר מזה.</font>‏‬
 
 174
 00:10:03,769 --> 00:10:06,105
-<font face="sans-serif" size="71">ברור שכן.</font>
+‫‏<font face="sans-serif" size="71">ברור שכן.</font>‏‬
 
 175
 00:10:08,107 --> 00:10:09,808
-<font face="sans-serif" size="71">תשמעי, תודה שיצרת קשר.</font>
+‫‏<font face="sans-serif" size="71">תשמעי, תודה שיצרת קשר.</font>‏‬
 
 176
 00:10:09,809 --> 00:10:13,011
-<font face="sans-serif" size="71">אני יכולה להרגיש כמה זה קשה לך.</font>
+‫‏<font face="sans-serif" size="71">אני יכולה להרגיש כמה זה קשה לך.</font>‏‬
 
 177
 00:10:13,012 --> 00:10:15,947
-<font face="sans-serif" size="71">אפילו עכשיו, אני מבועתת
-שאתה הולך להסתובב</font>
+‫‏<font face="sans-serif" size="71">אפילו עכשיו, אני מבועתת‏‬
+‫‏שאתה הולך להסתובב</font>‏‬
 
 178
 00:10:15,948 --> 00:10:18,818
-<font face="sans-serif" size="71">ולברח לפני שבכלל נספיק לדבר.</font>
+‫‏<font face="sans-serif" size="71">ולברח לפני שבכלל נספיק לדבר.</font>‏‬
 
 179
 00:10:21,320 --> 00:10:24,723
-<font face="sans-serif" size="71">- אני אולי עוד אעשה את זה.
-- בבקשה אל.</font>
+‫‏<font face="sans-serif" size="71">- אני אולי עוד אעשה את זה.‏‬
+‫‏- בבקשה אל.</font>‏‬
 
 180
 00:10:24,724 --> 00:10:27,258
-<font face="sans-serif" size="71">אפילו עכשיו...</font>
+‫‏<font face="sans-serif" size="71">אפילו עכשיו...</font>‏‬
 
 181
 00:10:27,259 --> 00:10:30,261
-<font face="sans-serif" size="71">זה שאנחנו נאבקים למצוא
-את המילים להתחבר...</font>
+‫‏<font face="sans-serif" size="71">זה שאנחנו נאבקים למצוא‏‬
+‫‏את המילים להתחבר...</font>‏‬
 
 182
 00:10:30,262 --> 00:10:32,297
-<font face="sans-serif" size="71">זה כל כך הרבה יותר טוב
-מהשקט הנורא הזה</font>
+‫‏<font face="sans-serif" size="71">זה כל כך הרבה יותר טוב‏‬
+‫‏מהשקט הנורא הזה</font>‏‬
 
 183
 00:10:32,298 --> 00:10:34,633
-<font face="sans-serif" size="71">שהיה בינינו.</font>
+‫‏<font face="sans-serif" size="71">שהיה בינינו.</font>‏‬
 
 184
 00:10:38,704 --> 00:10:42,040
-<font face="sans-serif" size="71">אני לא חושבת...</font>
+‫‏<font face="sans-serif" size="71">אני לא חושבת...</font>‏‬
 
 185
 00:10:42,041 --> 00:10:45,243
-<font face="sans-serif" size="71">שהייתה פעם אחת בחיים שלי</font>
+‫‏<font face="sans-serif" size="71">שהייתה פעם אחת בחיים שלי</font>‏‬
 
 186
 00:10:45,244 --> 00:10:47,346
-<font face="sans-serif" size="71">שהרגישה קשה יותר
-מזאת.</font>
+‫‏<font face="sans-serif" size="71">שהרגישה קשה יותר‏‬
+‫‏מזאת.</font>‏‬
 
 187
 00:10:49,482 --> 00:10:52,550
-<font face="sans-serif" size="71">אני שונאת את עצמי...
-על זה שהרחקתי אותך.</font>
+‫‏<font face="sans-serif" size="71">אני שונאת את עצמי...‏‬
+‫‏על זה שהרחקתי אותך.</font>‏‬
 
 188
 00:10:52,551 --> 00:10:54,619
-<font face="sans-serif" size="71">אני שונאת את עצמי
-על זה שהרחקתי את אריה.</font>
+‫‏<font face="sans-serif" size="71">אני שונאת את עצמי‏‬
+‫‏על זה שהרחקתי את אריה.</font>‏‬
 
 189
 00:10:54,620 --> 00:10:57,489
-<font face="sans-serif" size="71">ואני יכולה לראות
-שהיא מרגישה את זה, אתה יודע.</font>
+‫‏<font face="sans-serif" size="71">ואני יכולה לראות‏‬
+‫‏שהיא מרגישה את זה, אתה יודע.</font>‏‬
 
 190
 00:10:57,490 --> 00:11:00,992
-<font face="sans-serif" size="71">היא מושיטה אלי יד ו...</font>
+‫‏<font face="sans-serif" size="71">היא מושיטה אלי יד ו...</font>‏‬
 
 191
 00:11:00,993 --> 00:11:04,162
-<font face="sans-serif" size="71">בדיוק כמוך, היא כל כך...</font>
+‫‏<font face="sans-serif" size="71">בדיוק כמוך, היא כל כך...</font>‏‬
 
 192
 00:11:04,163 --> 00:11:07,767
-<font face="sans-serif" size="71">מבולבלת ופגועה מזה שאני לא לוקחת אותה בחזרה.</font>
+‫‏<font face="sans-serif" size="71">מבולבלת ופגועה מזה שאני לא לוקחת אותה בחזרה.</font>‏‬
 
 193
 00:11:09,702 --> 00:11:11,503
-<font face="sans-serif" size="71">זה בסדר.</font>
+‫‏<font face="sans-serif" size="71">זה בסדר.</font>‏‬
 
 194
 00:11:11,504 --> 00:11:13,773
-<font face="sans-serif" size="71">לא, זה לא בסדר.</font>
+‫‏<font face="sans-serif" size="71">לא, זה לא בסדר.</font>‏‬
 
 195
 00:11:17,076 --> 00:11:19,778
-<font face="sans-serif" size="71">אני שונאת שעשיתי את זה ל...</font>
+‫‏<font face="sans-serif" size="71">אני שונאת שעשיתי את זה ל...</font>‏‬
 
 196
 00:11:19,779 --> 00:11:22,747
-<font face="sans-serif" size="71">המשפחה שלנו ולך.</font>
+‫‏<font face="sans-serif" size="71">המשפחה שלנו ולך.</font>‏‬
 
 197
 00:11:22,748 --> 00:11:25,751
-<font face="sans-serif" size="71">אבל אני לעולם לא אפסיק
-לנסות להגיע אליך.</font>
+‫‏<font face="sans-serif" size="71">אבל אני לעולם לא אפסיק‏‬
+‫‏לנסות להגיע אליך.</font>‏‬
 
 198
 00:11:27,853 --> 00:11:29,888
-<font face="sans-serif" size="71">את יודעת למה?</font>
+‫‏<font face="sans-serif" size="71">את יודעת למה?</font>‏‬
 
 199
 00:11:29,889 --> 00:11:31,723
-<font face="sans-serif" size="71">למה?</font>
+‫‏<font face="sans-serif" size="71">למה?</font>‏‬
 
 200
 00:11:31,724 --> 00:11:35,361
-<font face="sans-serif" size="71">כי את הכוכב שלי.</font>
+‫‏<font face="sans-serif" size="71">כי את הכוכב שלי.</font>‏‬
 
 201
 00:11:38,497 --> 00:11:41,699
-<font face="sans-serif" size="71">את יכולה לקחת את היד שלי עכשיו.</font>
+‫‏<font face="sans-serif" size="71">את יכולה לקחת את היד שלי עכשיו.</font>‏‬
 
 202
 00:11:41,700 --> 00:11:46,037
-<font face="sans-serif" size="71">את יכולה לקחת אותה ולהחזיק בה,
-ולהיאחז בה מכל הצלחת,</font>
+‫‏<font face="sans-serif" size="71">את יכולה לקחת אותה ולהחזיק בה,‏‬
+‫‏ולהיאחז בה מכל הצלחת,</font>‏‬
 
 203
 00:11:46,038 --> 00:11:48,908
-<font face="sans-serif" size="71">כי ביחד
-אנחנו יכולים לעבור את זה.</font>
+‫‏<font face="sans-serif" size="71">כי ביחד‏‬
+‫‏אנחנו יכולים לעבור את זה.</font>‏‬
 
 204
 00:11:52,178 --> 00:11:55,313
-<font face="sans-serif" size="71">[אנחה] אני לא יכולה...</font>
+‫‏<font face="sans-serif" size="71">[אנחה] אני לא יכולה...</font>‏‬
 
 205
 00:11:55,314 --> 00:11:58,984
-<font face="sans-serif" size="71">טסה, ואנחנו לא יכולים
-להמשיך לעשות את זה יותר.</font>
+‫‏<font face="sans-serif" size="71">טסה, ואנחנו לא יכולים‏‬
+‫‏להמשיך לעשות את זה יותר.</font>‏‬
 
 206
 00:12:06,625 --> 00:12:08,726
-<font face="sans-serif" size="71">צ'לסי: חשבנו שעשינו
-צעד ענק קדימה</font>
+‫‏<font face="sans-serif" size="71">צ'לסי: חשבנו שעשינו‏‬
+‫‏צעד ענק קדימה</font>‏‬
 
 207
 00:12:08,727 --> 00:12:10,762
-<font face="sans-serif" size="71">במערכת היחסים שלנו.</font>
+‫‏<font face="sans-serif" size="71">במערכת היחסים שלנו.</font>‏‬
 
 208
 00:12:10,763 --> 00:12:13,431
-<font face="sans-serif" size="71">לא בגלל ששחררת את כל העוינות הזו</font>
+‫‏<font face="sans-serif" size="71">לא בגלל ששחררת את כל העוינות הזו</font>‏‬
 
 209
 00:12:13,432 --> 00:12:15,633
-<font face="sans-serif" size="71">שיש לך כלפי בילי--
-אלוהים יודע שלא עשית את זה--</font>
+‫‏<font face="sans-serif" size="71">שיש לך כלפי בילי--‏‬
+‫‏אלוהים יודע שלא עשית את זה--</font>‏‬
 
 210
 00:12:15,634 --> 00:12:18,937
-<font face="sans-serif" size="71">אלא בגלל ששמת את הרגשות שלי
-ואת המשפחה שלנו במקום הראשון,</font>
+‫‏<font face="sans-serif" size="71">אלא בגלל ששמת את הרגשות שלי‏‬
+‫‏ואת המשפחה שלנו במקום הראשון,</font>‏‬
 
 211
 00:12:18,938 --> 00:12:21,306
-<font face="sans-serif" size="71">ולא את אבא שלך, לפעם אחת,
-בניסיון לעשות אותו מאושר.</font>
+‫‏<font face="sans-serif" size="71">ולא את אבא שלך, לפעם אחת,‏‬
+‫‏בניסיון לעשות אותו מאושר.</font>‏‬
 
 212
 00:12:21,307 --> 00:12:23,508
-<font face="sans-serif" size="71">צ'לסי, את מוכנה בבקשה
-לתת לי להסביר?</font>
+‫‏<font face="sans-serif" size="71">צ'לסי, את מוכנה בבקשה‏‬
+‫‏לתת לי להסביר?</font>‏‬
 
 213
 00:12:23,509 --> 00:12:25,343
-<font face="sans-serif" size="71">להסביר מה, אדם?
-ששיקרת לי?</font>
+‫‏<font face="sans-serif" size="71">להסביר מה, אדם?‏‬
+‫‏ששיקרת לי?</font>‏‬
 
 214
 00:12:25,344 --> 00:12:27,545
-<font face="sans-serif" size="71">שבגדת באמון שלי?
-שחזרת להיות</font>
+‫‏<font face="sans-serif" size="71">שבגדת באמון שלי?‏‬
+‫‏שחזרת להיות</font>‏‬
 
 215
 00:12:27,546 --> 00:12:30,915
-<font face="sans-serif" size="71">הבחור ההוא אחרי ששכנעת אותי
-שאתה אדם חדש?</font>
+‫‏<font face="sans-serif" size="71">הבחור ההוא אחרי ששכנעת אותי‏‬
+‫‏שאתה אדם חדש?</font>‏‬
 
 216
 00:12:30,916 --> 00:12:33,852
-<font face="sans-serif" size="71">אוקיי, את טועה לגבי זה.
-את טועה לגבי.</font>
+‫‏<font face="sans-serif" size="71">אוקיי, את טועה לגבי זה.‏‬
+‫‏את טועה לגבי.</font>‏‬
 
 217
 00:12:33,853 --> 00:12:35,787
-<font face="sans-serif" size="71">הפרת את המילה שלך
-כל כך מהר.</font>
+‫‏<font face="sans-serif" size="71">הפרת את המילה שלך‏‬
+‫‏כל כך מהר.</font>‏‬
 
 218
 00:12:35,788 --> 00:12:38,056
-<font face="sans-serif" size="71">הבטחת לי--
-פשוט הבטחת לי</font>
+‫‏<font face="sans-serif" size="71">הבטחת לי--‏‬
+‫‏פשוט הבטחת לי</font>‏‬
 
 219
 00:12:38,057 --> 00:12:40,024
-<font face="sans-serif" size="71">- שנהיה שותפים.
-- עשיתי את זה.</font>
+‫‏<font face="sans-serif" size="71">- שנהיה שותפים.‏‬
+‫‏- עשיתי את זה.</font>‏‬
 
 220
 00:12:40,025 --> 00:12:42,494
-<font face="sans-serif" size="71">עשית את זה--שותפים.
-לא רק בחברה הזו</font>
+‫‏<font face="sans-serif" size="71">עשית את זה--שותפים.‏‬
+‫‏לא רק בחברה הזו</font>‏‬
 
 221
 00:12:42,495 --> 00:12:44,663
-<font face="sans-serif" size="71">אלא שותפים
-במערכת היחסים שלנו.</font>
+‫‏<font face="sans-serif" size="71">אלא שותפים‏‬
+‫‏במערכת היחסים שלנו.</font>‏‬
 
 222
 00:12:46,632 --> 00:12:48,299
-<font face="sans-serif" size="71">עכשיו אני--אני לא יודעת, אני...</font>
+‫‏<font face="sans-serif" size="71">עכשיו אני--אני לא יודעת, אני...</font>‏‬
 
 223
 00:12:48,300 --> 00:12:49,934
-<font face="sans-serif" size="71">מפקפקת בהכל.</font>
+‫‏<font face="sans-serif" size="71">מפקפקת בהכל.</font>‏‬
 
 224
 00:12:49,935 --> 00:12:51,936
-<font face="sans-serif" size="71">צ'לסי, את מוכנה בבקשה
-לתת לי להגיד דבר אחד</font>
+‫‏<font face="sans-serif" size="71">צ'לסי, את מוכנה בבקשה‏‬
+‫‏לתת לי להגיד דבר אחד</font>‏‬
 
 225
 00:12:51,937 --> 00:12:54,005
-<font face="sans-serif" size="71">- לפני שאת נוטשת אותי?
-- מה כבר אתה יכול להגיד</font>
+‫‏<font face="sans-serif" size="71">- לפני שאת נוטשת אותי?‏‬
+‫‏- מה כבר אתה יכול להגיד</font>‏‬
 
 226
 00:12:54,006 --> 00:12:56,674
-<font face="sans-serif" size="71">שיגרום לי להרגיש טוב יותר
-בקשר לזה?</font>
+‫‏<font face="sans-serif" size="71">שיגרום לי להרגיש טוב יותר‏‬
+‫‏בקשר לזה?</font>‏‬
 
 227
 00:12:56,675 --> 00:12:59,912
-<font face="sans-serif" size="71">לא פרסמתי אפילו דבר אחד
-על בילי.</font>
+‫‏<font face="sans-serif" size="71">לא פרסמתי אפילו דבר אחד‏‬
+‫‏על בילי.</font>‏‬
 
 228
 00:13:00,813 --> 00:13:02,180
-<font face="sans-serif" size="71">מה?</font>
+‫‏<font face="sans-serif" size="71">מה?</font>‏‬
 
 229
 00:13:02,181 --> 00:13:05,884
-<font face="sans-serif" size="71">אפילו לא כתבה אחת.
-נכון? תבדקי את כל הפלטפורמות.</font>
+‫‏<font face="sans-serif" size="71">אפילו לא כתבה אחת.‏‬
+‫‏נכון? תבדקי את כל הפלטפורמות.</font>‏‬
 
 230
 00:13:05,885 --> 00:13:09,989
-<font face="sans-serif" size="71">את לא תמצאי מילה רעה אחת
-על בילי אבוט.</font>
+‫‏<font face="sans-serif" size="71">את לא תמצאי מילה רעה אחת‏‬
+‫‏על בילי אבוט.</font>‏‬
 
 231
 00:13:10,990 --> 00:13:13,659
-<font face="sans-serif" size="71">אז מה לעזאזל ראית
-במחשב שלך?</font>
+‫‏<font face="sans-serif" size="71">אז מה לעזאזל ראית‏‬
+‫‏במחשב שלך?</font>‏‬
 
 232
 00:13:20,099 --> 00:13:21,634
-<font face="sans-serif" size="71">את זה.</font>
+‫‏<font face="sans-serif" size="71">את זה.</font>‏‬
 
 233
 00:13:24,570 --> 00:13:26,171
-<font face="sans-serif" size="71">זומבים?</font>
+‫‏<font face="sans-serif" size="71">זומבים?</font>‏‬
 
 234
 00:13:26,172 --> 00:13:28,040
-<font face="sans-serif" size="71">זומבים.</font>
+‫‏<font face="sans-serif" size="71">זומבים.</font>‏‬
 
 235
 00:13:29,542 --> 00:13:32,076
-<font face="sans-serif" size="71">קונור וג'וני
-הזמינו אותי לקרב האפי שלהם</font>
+‫‏<font face="sans-serif" size="71">קונור וג'וני‏‬
+‫‏הזמינו אותי לקרב האפי שלהם</font>‏‬
 
 236
 00:13:32,077 --> 00:13:35,915
-<font face="sans-serif" size="71">כדי להציל את כדור הארץ
-מהמונים של מתים-חיים.</font>
+‫‏<font face="sans-serif" size="71">כדי להציל את כדור הארץ‏‬
+‫‏מהמונים של מתים-חיים.</font>‏‬
 
 237
 00:13:36,982 --> 00:13:39,218
-<font face="sans-serif" size="71">- [המחשב הנייד נטרק]
-- איך יכלתי לומר לזה לא?</font>
+‫‏<font face="sans-serif" size="71">- [המחשב הנייד נטרק]‏‬
+‫‏- איך יכלתי לומר לזה לא?</font>‏‬
 
 238
 00:13:42,221 --> 00:13:43,956
-<font face="sans-serif" size="71">אלוהים אדירים.</font>
+‫‏<font face="sans-serif" size="71">אלוהים אדירים.</font>‏‬
 
 239
 00:13:47,259 --> 00:13:49,227
-<font face="sans-serif" size="71">אני לא מאמינה
-שהאשמתי אותך</font>
+‫‏<font face="sans-serif" size="71">אני לא מאמינה‏‬
+‫‏שהאשמתי אותך</font>‏‬
 
 240
 00:13:49,228 --> 00:13:51,829
-<font face="sans-serif" size="71">בכל מה שהאשמתי אותך בו הרגע.</font>
+‫‏<font face="sans-serif" size="71">בכל מה שהאשמתי אותך בו הרגע.</font>‏‬
 
 241
 00:13:51,830 --> 00:13:53,998
-<font face="sans-serif" size="71">למען האמת,</font>
+‫‏<font face="sans-serif" size="71">למען האמת,</font>‏‬
 
 242
 00:13:53,999 --> 00:13:57,101
-<font face="sans-serif" size="71">גם אני לא.</font>
+‫‏<font face="sans-serif" size="71">גם אני לא.</font>‏‬
 
 243
 00:13:57,102 --> 00:14:01,507
-<font face="sans-serif" size="71">אני... כל כך מצטער
-שלא הייתי כאן בשבילך.</font>
+‫‏<font face="sans-serif" size="71">אני... כל כך מצטער‏‬
+‫‏שלא הייתי כאן בשבילך.</font>‏‬
 
 244
 00:14:02,908 --> 00:14:04,142
-<font face="sans-serif" size="71">על מה אתה מדבר?</font>
+‫‏<font face="sans-serif" size="71">על מה אתה מדבר?</font>‏‬
 
 245
 00:14:04,143 --> 00:14:06,044
-<font face="sans-serif" size="71">דיברנו בטלפון
-כמעט כל יום.</font>
+‫‏<font face="sans-serif" size="71">דיברנו בטלפון‏‬
+‫‏כמעט כל יום.</font>‏‬
 
 246
 00:14:06,045 --> 00:14:07,947
-<font face="sans-serif" size="71">לא, זה לא אותו הדבר.</font>
+‫‏<font face="sans-serif" size="71">לא, זה לא אותו הדבר.</font>‏‬
 
 247
 00:14:09,248 --> 00:14:11,783
-<font face="sans-serif" size="71">- אני יודע שאמא שלך התגייסה לעניין.
-- [נושף]</font>
+‫‏<font face="sans-serif" size="71">- אני יודע שאמא שלך התגייסה לעניין.‏‬
+‫‏- [נושף]</font>‏‬
 
 248
 00:14:11,784 --> 00:14:13,785
-<font face="sans-serif" size="71">כן, אני אומר לך, היא דחפה אותי
-שאעבוד איתה</font>
+‫‏<font face="sans-serif" size="71">כן, אני אומר לך, היא דחפה אותי‏‬
+‫‏שאעבוד איתה</font>‏‬
 
 249
 00:14:13,786 --> 00:14:15,853
-<font face="sans-serif" size="71">בחברת התקשורת אבוט
-בצורה כל כך אגרסיבית</font>
+‫‏<font face="sans-serif" size="71">בחברת התקשורת אבוט‏‬
+‫‏בצורה כל כך אגרסיבית</font>‏‬
 
 250
 00:14:15,854 --> 00:14:17,956
-<font face="sans-serif" size="71">שבסופו של דבר הסכמתי, אבל...</font>
+‫‏<font face="sans-serif" size="71">שבסופו של דבר הסכמתי, אבל...</font>‏‬
 
 251
 00:14:17,957 --> 00:14:20,058
-<font face="sans-serif" size="71">ככל שחשבתי על זה יותר,
-הבנתי ש...</font>
+‫‏<font face="sans-serif" size="71">ככל שחשבתי על זה יותר,‏‬
+‫‏הבנתי ש...</font>‏‬
 
 252
 00:14:20,059 --> 00:14:22,427
-<font face="sans-serif" size="71">קיבלתי את ההחלטה הזו
-בשבילה, מבין?</font>
+‫‏<font face="sans-serif" size="71">קיבלתי את ההחלטה הזו‏‬
+‫‏בשבילה, מבין?</font>‏‬
 
 253
 00:14:22,428 --> 00:14:24,195
-<font face="sans-serif" size="71">זה לא היה בשבילי.</font>
+‫‏<font face="sans-serif" size="71">זה לא היה בשבילי.</font>‏‬
 
 254
 00:14:24,196 --> 00:14:25,663
-<font face="sans-serif" size="71">בגלל זה נסוגתי.</font>
+‫‏<font face="sans-serif" size="71">בגלל זה נסוגתי.</font>‏‬
 
 255
 00:14:25,664 --> 00:14:28,333
-<font face="sans-serif" size="71">לא, אני בטוחה שהיא אהבה
-את ההחלטה הזו, הא?</font>
+‫‏<font face="sans-serif" size="71">לא, אני בטוחה שהיא אהבה‏‬
+‫‏את ההחלטה הזו, הא?</font>‏‬
 
 256
 00:14:28,334 --> 00:14:31,736
-<font face="sans-serif" size="71">היא הייתה חסרת רחמים בניסיון
-לגרום לי לשנות את דעתי.</font>
+‫‏<font face="sans-serif" size="71">היא הייתה חסרת רחמים בניסיון‏‬
+‫‏לגרום לי לשנות את דעתי.</font>‏‬
 
 257
 00:14:31,737 --> 00:14:33,204
-<font face="sans-serif" size="71">לא! פיליס שלנו?</font>
+‫‏<font face="sans-serif" size="71">לא! פיליס שלנו?</font>‏‬
 
 258
 00:14:33,205 --> 00:14:35,306
-<font face="sans-serif" size="71">החתיכה הזו בדיוק, כן.</font>
+‫‏<font face="sans-serif" size="71">החתיכה הזו בדיוק, כן.</font>‏‬
 
 259
 00:14:35,307 --> 00:14:37,408
-<font face="sans-serif" size="71">- [צוחק]
-- אבל תראה, אתה יודע.</font>
+‫‏<font face="sans-serif" size="71">- [צוחק]‏‬
+‫‏- אבל תראה, אתה יודע.</font>‏‬
 
 260
 00:14:37,409 --> 00:14:39,344
-<font face="sans-serif" size="71">היא פשוט הייתה חייבת
-לשלוט בדברים.</font>
+‫‏<font face="sans-serif" size="71">היא פשוט הייתה חייבת‏‬
+‫‏לשלוט בדברים.</font>‏‬
 
 261
 00:14:39,345 --> 00:14:41,379
-<font face="sans-serif" size="71">כדי שהיא תוכל להתגבר
-על הטראומה של עצמה.</font>
+‫‏<font face="sans-serif" size="71">כדי שהיא תוכל להתגבר‏‬
+‫‏על הטראומה של עצמה.</font>‏‬
 
 262
 00:14:41,380 --> 00:14:43,581
-<font face="sans-serif" size="71">היא רצתה שאצטרף למסע הזה--
-אני מבין.</font>
+‫‏<font face="sans-serif" size="71">היא רצתה שאצטרף למסע הזה--‏‬
+‫‏אני מבין.</font>‏‬
 
 263
 00:14:43,582 --> 00:14:45,683
-<font face="sans-serif" size="71">כן. היא פשוט ממשיכה הלאה,
-אתה יודע?</font>
+‫‏<font face="sans-serif" size="71">כן. היא פשוט ממשיכה הלאה,‏‬
+‫‏אתה יודע?</font>‏‬
 
 264
 00:14:45,684 --> 00:14:47,051
-<font face="sans-serif" size="71">- כמו כריש.
-- אה!</font>
+‫‏<font face="sans-serif" size="71">- כמו כריש.‏‬
+‫‏- אה!</font>‏‬
 
 265
 00:14:47,052 --> 00:14:49,487
-<font face="sans-serif" size="71">- לשחות או למות.
-- [ צוחק ]</font>
+‫‏<font face="sans-serif" size="71">- לשחות או למות.‏‬
+‫‏- [ צוחק ]</font>‏‬
 
 266
 00:14:49,488 --> 00:14:53,958
-<font face="sans-serif" size="71">חבר שלי, אל תקרא לה כריש
-בפנים שלה -- תאמין לי.</font>
+‫‏<font face="sans-serif" size="71">חבר שלי, אל תקרא לה כריש‏‬
+‫‏בפנים שלה -- תאמין לי.</font>‏‬
 
 267
 00:14:53,959 --> 00:14:56,060
-<font face="sans-serif" size="71">- אה. בסדר.
-- ממ.</font>
+‫‏<font face="sans-serif" size="71">- אה. בסדר.‏‬
+‫‏- ממ.</font>‏‬
 
 268
 00:14:56,061 --> 00:14:59,163
-<font face="sans-serif" size="71">עכשיו היא נוסעת לצרפת,
-אתה יודע.</font>
+‫‏<font face="sans-serif" size="71">עכשיו היא נוסעת לצרפת,‏‬
+‫‏אתה יודע.</font>‏‬
 
 269
 00:14:59,164 --> 00:15:01,432
-<font face="sans-serif" size="71">היא מנסה לתפוס
-את הדג הגדול הזה.</font>
+‫‏<font face="sans-serif" size="71">היא מנסה לתפוס‏‬
+‫‏את הדג הגדול הזה.</font>‏‬
 
 270
 00:15:01,433 --> 00:15:04,102
-<font face="sans-serif" size="71">אבל... אני לא יודע.</font>
+‫‏<font face="sans-serif" size="71">אבל... אני לא יודע.</font>‏‬
 
 271
 00:15:04,103 --> 00:15:06,437
-<font face="sans-serif" size="71">אני יודע שהיא נעולה
-על לגרום</font>
+‫‏<font face="sans-serif" size="71">אני יודע שהיא נעולה‏‬
+‫‏על לגרום</font>‏‬
 
 272
 00:15:06,438 --> 00:15:09,808
-<font face="sans-serif" size="71">לאריסטו דומה לגבות
-את מה שלא יהיה שהיא עושה.</font>
+‫‏<font face="sans-serif" size="71">לאריסטו דומה לגבות‏‬
+‫‏את מה שלא יהיה שהיא עושה.</font>‏‬
 
 273
 00:15:11,143 --> 00:15:12,777
-<font face="sans-serif" size="71">אני רק מקווה שהיא לא תעשה
-משהו</font>
+‫‏<font face="sans-serif" size="71">אני רק מקווה שהיא לא תעשה‏‬
+‫‏משהו</font>‏‬
 
 274
 00:15:12,778 --> 00:15:15,581
-<font face="sans-serif" size="71">שבסוף היא תתחרט עליו.</font>
+‫‏<font face="sans-serif" size="71">שבסוף היא תתחרט עליו.</font>‏‬
 
 275
 00:15:18,183 --> 00:15:22,053
-<font face="sans-serif" size="71">את לא יכולה להמשיך להסתיר
-את מה שפוגע בך.</font>
+‫‏<font face="sans-serif" size="71">את לא יכולה להמשיך להסתיר‏‬
+‫‏את מה שפוגע בך.</font>‏‬
 
 276
 00:15:22,054 --> 00:15:23,988
-<font face="sans-serif" size="71">לא, זה...</font>
+‫‏<font face="sans-serif" size="71">לא, זה...</font>‏‬
 
 277
 00:15:23,989 --> 00:15:25,857
-<font face="sans-serif" size="71">זה לא מה שהתכוונתי, טסה.</font>
+‫‏<font face="sans-serif" size="71">זה לא מה שהתכוונתי, טסה.</font>‏‬
 
 278
 00:15:25,858 --> 00:15:29,060
-<font face="sans-serif" size="71">אני... אני לעולם לא אעז
-לספר לך מה עשיתי.</font>
+‫‏<font face="sans-serif" size="71">אני... אני לעולם לא אעז‏‬
+‫‏לספר לך מה עשיתי.</font>‏‬
 
 279
 00:15:29,061 --> 00:15:31,930
-<font face="sans-serif" size="71">אז את מתכננת לשמור
-את הסוד הזה לנצח.</font>
+‫‏<font face="sans-serif" size="71">אז את מתכננת לשמור‏‬
+‫‏את הסוד הזה לנצח.</font>‏‬
 
 280
 00:15:33,165 --> 00:15:35,800
-<font face="sans-serif" size="71">אני יודעת שתמיד היינו
-כנות אחת עם השנייה,</font>
+‫‏<font face="sans-serif" size="71">אני יודעת שתמיד היינו‏‬
+‫‏כנות אחת עם השנייה,</font>‏‬
 
 281
 00:15:35,801 --> 00:15:38,337
-<font face="sans-serif" size="71">אבל לגבי זה, אני לא יכולה.</font>
+‫‏<font face="sans-serif" size="71">אבל לגבי זה, אני לא יכולה.</font>‏‬
 
 282
 00:15:39,571 --> 00:15:41,873
-<font face="sans-serif" size="71">תשמעי, אני מצטערת, מריה.
-הייתי כל כך סבלנית.</font>
+‫‏<font face="sans-serif" size="71">תשמעי, אני מצטערת, מריה.‏‬
+‫‏הייתי כל כך סבלנית.</font>‏‬
 
 283
 00:15:41,874 --> 00:15:44,976
-<font face="sans-serif" size="71">- אני יודעת שהיית.
-- ואני אתן לך...</font>
+‫‏<font face="sans-serif" size="71">- אני יודעת שהיית.‏‬
+‫‏- ואני אתן לך...</font>‏‬
 
 284
 00:15:44,977 --> 00:15:47,312
-<font face="sans-serif" size="71">את כל הזמן שאת מרגישה
-שאת צריכה,</font>
+‫‏<font face="sans-serif" size="71">את כל הזמן שאת מרגישה‏‬
+‫‏שאת צריכה,</font>‏‬
 
 285
 00:15:47,313 --> 00:15:50,315
-<font face="sans-serif" size="71">אבל לשמור את זה בפנים--
-זה לא בריא.</font>
+‫‏<font face="sans-serif" size="71">אבל לשמור את זה בפנים--‏‬
+‫‏זה לא בריא.</font>‏‬
 
 286
 00:15:50,316 --> 00:15:52,684
-<font face="sans-serif" size="71">לא בשבילך, לא בשבילנו.</font>
+‫‏<font face="sans-serif" size="71">לא בשבילך, לא בשבילנו.</font>‏‬
 
 287
 00:15:52,685 --> 00:15:54,853
-<font face="sans-serif" size="71">אני מתכוונת, את חייבת
-לדבר עם מישהו.</font>
+‫‏<font face="sans-serif" size="71">אני מתכוונת, את חייבת‏‬
+‫‏לדבר עם מישהו.</font>‏‬
 
 288
 00:15:56,055 --> 00:15:58,923
-<font face="sans-serif" size="71">- מה עם אמא שלך?
-- אני לא יכולה לספר לשרון.</font>
+‫‏<font face="sans-serif" size="71">- מה עם אמא שלך?‏‬
+‫‏- אני לא יכולה לספר לשרון.</font>‏‬
 
 289
 00:15:58,924 --> 00:16:00,725
-<font face="sans-serif" size="71">אני לא יכולה לספר לאף אחד.</font>
+‫‏<font face="sans-serif" size="71">אני לא יכולה לספר לאף אחד.</font>‏‬
 
 290
 00:16:00,726 --> 00:16:02,293
-<font face="sans-serif" size="71">כלומר, אני יודעת שאת מרגישה
-ככה עכשיו --</font>
+‫‏<font face="sans-serif" size="71">כלומר, אני יודעת שאת מרגישה‏‬
+‫‏ככה עכשיו --</font>‏‬
 
 291
 00:16:02,294 --> 00:16:04,330
-<font face="sans-serif" size="71">לא, זה לא מה שאני מרגישה.
-אני יודעת.</font>
+‫‏<font face="sans-serif" size="71">לא, זה לא מה שאני מרגישה.‏‬
+‫‏אני יודעת.</font>‏‬
 
 292
 00:16:06,365 --> 00:16:10,468
-<font face="sans-serif" size="71">אני לעולם לא אוכל לספר לאף אחד
-מה שעשיתי.</font>
+‫‏<font face="sans-serif" size="71">אני לעולם לא אוכל לספר לאף אחד‏‬
+‫‏מה שעשיתי.</font>‏‬
 
 293
 00:16:10,469 --> 00:16:12,437
-<font face="sans-serif" size="71">אני מצטערת, אני פשוט --
-אני לא יכולה לעמוד מהצד</font>
+‫‏<font face="sans-serif" size="71">אני מצטערת, אני פשוט --‏‬
+‫‏אני לא יכולה לעמוד מהצד</font>‏‬
 
 294
 00:16:12,438 --> 00:16:14,072
-<font face="sans-serif" size="71">ולראות אותך מענישה את עצמך.</font>
+‫‏<font face="sans-serif" size="71">ולראות אותך מענישה את עצמך.</font>‏‬
 
 295
 00:16:14,073 --> 00:16:16,808
-<font face="sans-serif" size="71">אני מבטיחה שמה שלא יהיה,
-אני אסלח לך.</font>
+‫‏<font face="sans-serif" size="71">אני מבטיחה שמה שלא יהיה,‏‬
+‫‏אני אסלח לך.</font>‏‬
 
 296
 00:16:16,809 --> 00:16:19,610
-<font face="sans-serif" size="71">אבל אני לא הולכת
-לסלוח לעצמי.</font>
+‫‏<font face="sans-serif" size="71">אבל אני לא הולכת‏‬
+‫‏לסלוח לעצמי.</font>‏‬
 
 297
 00:16:19,611 --> 00:16:21,046
-<font face="sans-serif" size="71">לעולם.</font>
+‫‏<font face="sans-serif" size="71">לעולם.</font>‏‬
 
 298
 00:16:23,849 --> 00:16:25,651
-<font face="sans-serif" size="71">אני עשיתי את זה.</font>
+‫‏<font face="sans-serif" size="71">אני עשיתי את זה.</font>‏‬
 
 299
 00:16:27,453 --> 00:16:30,089
-<font face="sans-serif" size="71">ואני צריכה להבין
-איך לחיות עם זה.</font>
+‫‏<font face="sans-serif" size="71">ואני צריכה להבין‏‬
+‫‏איך לחיות עם זה.</font>‏‬
 
 300
 00:16:32,491 --> 00:16:36,528
-<font face="sans-serif" size="71">אבל זה לא משהו שאני הולכת
-להפיל עלייך ועל אריה.</font>
+‫‏<font face="sans-serif" size="71">אבל זה לא משהו שאני הולכת‏‬
+‫‏להפיל עלייך ועל אריה.</font>‏‬
 
 301
 00:16:38,297 --> 00:16:39,965
-<font face="sans-serif" size="71">רגע. מה את אומרת?</font>
+‫‏<font face="sans-serif" size="71">רגע. מה את אומרת?</font>‏‬
 
 302
 00:16:48,006 --> 00:16:52,377
-<font face="sans-serif" size="71">אני אומרת שאני חושבת
-שזה לטובת כולנו</font>
+‫‏<font face="sans-serif" size="71">אני אומרת שאני חושבת‏‬
+‫‏שזה לטובת כולנו</font>‏‬
 
 303
 00:16:52,378 --> 00:16:56,415
-<font face="sans-serif" size="71">שאת ואני ניפרד.</font>
+‫‏<font face="sans-serif" size="71">שאת ואני ניפרד.</font>‏‬
 
 304
 00:17:03,956 --> 00:17:06,657
-<font face="sans-serif" size="71">היי, אני מקווה שאמא שלך
-לא תבוא חזק מדי</font>
+‫‏<font face="sans-serif" size="71">היי, אני מקווה שאמא שלך‏‬
+‫‏לא תבוא חזק מדי</font>‏‬
 
 305
 00:17:06,658 --> 00:17:08,860
-<font face="sans-serif" size="71">- עם טיפוס הדומה הזה.
-- המף!</font>
+‫‏<font face="sans-serif" size="71">- עם טיפוס הדומה הזה.‏‬
+‫‏- המף!</font>‏‬
 
 306
 00:17:08,861 --> 00:17:10,829
-<font face="sans-serif" size="71">אני חושב שזה ברור מאליו.</font>
+‫‏<font face="sans-serif" size="71">אני חושב שזה ברור מאליו.</font>‏‬
 
 307
 00:17:11,964 --> 00:17:13,698
-<font face="sans-serif" size="71">את יודעת,</font>
+‫‏<font face="sans-serif" size="71">את יודעת,</font>‏‬
 
 308
 00:17:13,699 --> 00:17:15,933
-<font face="sans-serif" size="71">פיליס בסדר?</font>
+‫‏<font face="sans-serif" size="71">פיליס בסדר?</font>‏‬
 
 309
 00:17:15,934 --> 00:17:18,369
-<font face="sans-serif" size="71">כי, את יודעת, בכמה פעמים האחרונות
-שדיברתי איתה,</font>
+‫‏<font face="sans-serif" size="71">כי, את יודעת, בכמה פעמים האחרונות‏‬
+‫‏שדיברתי איתה,</font>‏‬
 
 310
 00:17:18,370 --> 00:17:20,338
-<font face="sans-serif" size="71">היא בקושי הזכירה
-את מה שהמטורף ההוא</font>
+‫‏<font face="sans-serif" size="71">היא בקושי הזכירה‏‬
+‫‏את מה שהמטורף ההוא</font>‏‬
 
 311
 00:17:20,339 --> 00:17:22,240
-<font face="sans-serif" size="71">העביר אותה ואת שרון.</font>
+‫‏<font face="sans-serif" size="71">העביר אותה ואת שרון.</font>‏‬
 
 312
 00:17:22,241 --> 00:17:24,709
-<font face="sans-serif" size="71">כן, ובכן, אני לא חושב שהיא הולכת לתת
-לאף אחד</font>
+‫‏<font face="sans-serif" size="71">כן, ובכן, אני לא חושב שהיא הולכת לתת‏‬
+‫‏לאף אחד</font>‏‬
 
 313
 00:17:24,710 --> 00:17:27,044
-<font face="sans-serif" size="71">את הסיפוק לראות איך זה
-באמת גרם לה להרגיש.</font>
+‫‏<font face="sans-serif" size="71">את הסיפוק לראות איך זה‏‬
+‫‏באמת גרם לה להרגיש.</font>‏‬
 
 314
 00:17:27,045 --> 00:17:29,080
-<font face="sans-serif" size="71">כן. שתינו יודעות
-שהיא לא קשוחה כמו שהיא נראית.</font>
+‫‏<font face="sans-serif" size="71">כן. שתינו יודעות‏‬
+‫‏שהיא לא קשוחה כמו שהיא נראית.</font>‏‬
 
 315
 00:17:29,081 --> 00:17:32,116
-<font face="sans-serif" size="71">תשמעי, כרגע אני פשוט
-מנסה להתמקד בהחלמה שלי.</font>
+‫‏<font face="sans-serif" size="71">תשמעי, כרגע אני פשוט‏‬
+‫‏מנסה להתמקד בהחלמה שלי.</font>‏‬
 
 316
 00:17:32,117 --> 00:17:34,519
-<font face="sans-serif" size="71">כן. לא, את צודקת.
-את צודקת.</font>
+‫‏<font face="sans-serif" size="71">כן. לא, את צודקת.‏‬
+‫‏את צודקת.</font>‏‬
 
 317
 00:17:34,520 --> 00:17:37,955
-<font face="sans-serif" size="71">אמא שלך דחפה אותך, אז...</font>
+‫‏<font face="sans-serif" size="71">אמא שלך דחפה אותך, אז...</font>‏‬
 
 318
 00:17:37,956 --> 00:17:39,991
-<font face="sans-serif" size="71">אני אפילו לא אתחיל להתבדח</font>
+‫‏<font face="sans-serif" size="71">אני אפילו לא אתחיל להתבדח</font>‏‬
 
 319
 00:17:39,992 --> 00:17:42,160
-<font face="sans-serif" size="71">על הגיחה החדשה שלך למוזיקה</font>
+‫‏<font face="sans-serif" size="71">על הגיחה החדשה שלך למוזיקה</font>‏‬
 
 320
 00:17:42,161 --> 00:17:45,363
-<font face="sans-serif" size="71">שבטח, אתה יודע, אולי פשוט
-זה, אה...</font>
+‫‏<font face="sans-serif" size="71">שבטח, אתה יודע, אולי פשוט‏‬
+‫‏זה, אה...</font>‏‬
 
 321
 00:17:45,364 --> 00:17:48,866
-<font face="sans-serif" size="71">אני לא יודע -- ההתחלה של
-ללכת בעקבותיי?</font>
+‫‏<font face="sans-serif" size="71">אני לא יודע -- ההתחלה של‏‬
+‫‏ללכת בעקבותיי?</font>‏‬
 
 322
 00:17:48,867 --> 00:17:50,735
-<font face="sans-serif" size="71">[ שניהם צוחקים ]</font>
+‫‏<font face="sans-serif" size="71">[ שניהם צוחקים ]</font>‏‬
 
 323
 00:17:50,736 --> 00:17:52,270
-<font face="sans-serif" size="71">לא.</font>
+‫‏<font face="sans-serif" size="71">לא.</font>‏‬
 
 324
 00:17:52,271 --> 00:17:55,573
-<font face="sans-serif" size="71">לא, <i>את</i> אגדת הרוק.</font>
+‫‏<font face="sans-serif" size="71">לא, <i>את</i> אגדת הרוק.</font>‏‬
 
 325
 00:17:55,574 --> 00:17:57,942
-<font face="sans-serif" size="71">זאת דרך אחרת
-להגיד שאני זקן?</font>
+‫‏<font face="sans-serif" size="71">זאת דרך אחרת‏‬
+‫‏להגיד שאני זקן?</font>‏‬
 
 326
 00:17:57,943 --> 00:17:59,610
-<font face="sans-serif" size="71">- ממ...
-- [ צוחק ]</font>
+‫‏<font face="sans-serif" size="71">- ממ...‏‬
+‫‏- [ צוחק ]</font>‏‬
 
 327
 00:17:59,611 --> 00:18:02,213
-<font face="sans-serif" size="71">תשמעו, שני ההורים שלי</font>
+‫‏<font face="sans-serif" size="71">תשמעו, שני ההורים שלי</font>‏‬
 
 328
 00:18:02,214 --> 00:18:04,715
-<font face="sans-serif" size="71">הם מאוד חכמים
-ומאוד יצירתיים,</font>
+‫‏<font face="sans-serif" size="71">הם מאוד חכמים‏‬
+‫‏ומאוד יצירתיים,</font>‏‬
 
 329
 00:18:04,716 --> 00:18:07,018
-<font face="sans-serif" size="71">ולשניכם יש
-אנרגיה בלתי נדלית.</font>
+‫‏<font face="sans-serif" size="71">ולשניכם יש‏‬
+‫‏אנרגיה בלתי נדלית.</font>‏‬
 
 330
 00:18:07,019 --> 00:18:08,821
-<font face="sans-serif" size="71">- תודה.
-- ממ-הם.</font>
+‫‏<font face="sans-serif" size="71">- תודה.‏‬
+‫‏- ממ-הם.</font>‏‬
 
 331
 00:18:10,689 --> 00:18:12,190
-<font face="sans-serif" size="71">אתה הולך לעבור את זה,
-אתה יודע.</font>
+‫‏<font face="sans-serif" size="71">אתה הולך לעבור את זה,‏‬
+‫‏אתה יודע.</font>‏‬
 
 332
 00:18:12,191 --> 00:18:16,060
-<font face="sans-serif" size="71">כן. אני רק אסיר תודה ש...</font>
+‫‏<font face="sans-serif" size="71">כן. אני רק אסיר תודה ש...</font>‏‬
 
 333
 00:18:16,061 --> 00:18:18,763
-<font face="sans-serif" size="71">טסה הייתה שם
-כדי לעזור לי לעשות את זה, אתה יודע?</font>
+‫‏<font face="sans-serif" size="71">טסה הייתה שם‏‬
+‫‏כדי לעזור לי לעשות את זה, אתה יודע?</font>‏‬
 
 334
 00:18:18,764 --> 00:18:20,665
-<font face="sans-serif" size="71">כן, היא מוזיקאית די רצינית.</font>
+‫‏<font face="sans-serif" size="71">כן, היא מוזיקאית די רצינית.</font>‏‬
 
 335
 00:18:20,666 --> 00:18:23,434
-<font face="sans-serif" size="71">אה, אתה חושב ככה?
-אני אדאג ליידע אותה.</font>
+‫‏<font face="sans-serif" size="71">אה, אתה חושב ככה?‏‬
+‫‏אני אדאג ליידע אותה.</font>‏‬
 
 336
 00:18:23,435 --> 00:18:25,503
-<font face="sans-serif" size="71">זו מחמאה גדולה
-בהתחשב באדם שאומר אותה.</font>
+‫‏<font face="sans-serif" size="71">זו מחמאה גדולה‏‬
+‫‏בהתחשב באדם שאומר אותה.</font>‏‬
 
 337
 00:18:25,504 --> 00:18:27,638
-<font face="sans-serif" size="71">בקיצור, אני אומר לך,
-אני פשוט ממש אסיר תודה</font>
+‫‏<font face="sans-serif" size="71">בקיצור, אני אומר לך,‏‬
+‫‏אני פשוט ממש אסיר תודה</font>‏‬
 
 338
 00:18:27,639 --> 00:18:30,608
-<font face="sans-serif" size="71">שמצאת חברה
-כשזקוקה לכך.</font>
+‫‏<font face="sans-serif" size="71">שמצאת חברה‏‬
+‫‏כשזקוקה לכך.</font>‏‬
 
 339
 00:18:30,609 --> 00:18:33,077
-<font face="sans-serif" size="71">נראה כאילו אתם – אני לא יודע –</font>
+‫‏<font face="sans-serif" size="71">נראה כאילו אתם – אני לא יודע –</font>‏‬
 
 340
 00:18:33,078 --> 00:18:35,214
-<font face="sans-serif" size="71">יש ביניכם חיבור?</font>
+‫‏<font face="sans-serif" size="71">יש ביניכם חיבור?</font>‏‬
 
 341
 00:18:36,281 --> 00:18:38,884
-<font face="sans-serif" size="71">אתם בסך הכל חברים, נכון?</font>
+‫‏<font face="sans-serif" size="71">אתם בסך הכל חברים, נכון?</font>‏‬
 
 342
 00:18:41,820 --> 00:18:44,056
-<font face="sans-serif" size="71">את רוצה להיפרד?</font>
+‫‏<font face="sans-serif" size="71">את רוצה להיפרד?</font>‏‬
 
 343
 00:18:45,891 --> 00:18:50,462
-<font face="sans-serif" size="71">אני יודע שזה כנראה לא
-מה שציפית שאגיד.</font>
+‫‏<font face="sans-serif" size="71">אני יודע שזה כנראה לא‏‬
+‫‏מה שציפית שאגיד.</font>‏‬
 
 344
 00:18:52,297 --> 00:18:54,765
-<font face="sans-serif" size="71">ואני מבטיח לך,
-אם היתה דרך כלשהי</font>
+‫‏<font face="sans-serif" size="71">ואני מבטיח לך,‏‬
+‫‏אם היתה דרך כלשהי</font>‏‬
 
 345
 00:18:54,766 --> 00:18:58,737
-<font face="sans-serif" size="71">שיכולתי להכין אותך,
-הייתי עושה זאת.</font>
+‫‏<font face="sans-serif" size="71">שיכולתי להכין אותך,‏‬
+‫‏הייתי עושה זאת.</font>‏‬
 
 346
 00:19:00,105 --> 00:19:03,007
-<font face="sans-serif" size="71">כלומר, קשה לי
-להבין למה את רוצה את זה</font>
+‫‏<font face="sans-serif" size="71">כלומר, קשה לי‏‬
+‫‏להבין למה את רוצה את זה</font>‏‬
 
 347
 00:19:03,008 --> 00:19:05,142
-<font face="sans-serif" size="71">כלומר, אני אפילו לא יודע
-מה עובר עלייך.</font>
+‫‏<font face="sans-serif" size="71">כלומר, אני אפילו לא יודע‏‬
+‫‏מה עובר עלייך.</font>‏‬
 
 348
 00:19:05,143 --> 00:19:07,512
-<font face="sans-serif" size="71">זו לא החלטה
-שקיבלתי בקלות ראש.</font>
+‫‏<font face="sans-serif" size="71">זו לא החלטה‏‬
+‫‏שקיבלתי בקלות ראש.</font>‏‬
 
 349
 00:19:07,513 --> 00:19:10,314
-<font face="sans-serif" size="71">את ואריה הן כל העולם שלי.</font>
+‫‏<font face="sans-serif" size="71">את ואריה הן כל העולם שלי.</font>‏‬
 
 350
 00:19:10,315 --> 00:19:12,517
-<font face="sans-serif" size="71">ובכל זאת את רוצה להיפרד.</font>
+‫‏<font face="sans-serif" size="71">ובכל זאת את רוצה להיפרד.</font>‏‬
 
 351
 00:19:12,518 --> 00:19:14,318
-<font face="sans-serif" size="71">[ מושכת את האף ]</font>
+‫‏<font face="sans-serif" size="71">[ מושכת את האף ]</font>‏‬
 
 352
 00:19:14,319 --> 00:19:17,589
-<font face="sans-serif" size="71">זה מרגיש כמו סוף העולם מבחינתי, טסה.</font>
+‫‏<font face="sans-serif" size="71">זה מרגיש כמו סוף העולם מבחינתי, טסה.</font>‏‬
 
 353
 00:19:18,824 --> 00:19:21,192
-<font face="sans-serif" size="71">והמבט על הפנים
-היפות שלך כרגע –</font>
+‫‏<font face="sans-serif" size="71">והמבט על הפנים‏‬
+‫‏היפות שלך כרגע –</font>‏‬
 
 354
 00:19:21,193 --> 00:19:23,594
-<font face="sans-serif" size="71">אל תעשי את זה! אל תגידי לי
-שאת חושבת שאני יפה</font>
+‫‏<font face="sans-serif" size="71">אל תעשי את זה! אל תגידי לי‏‬
+‫‏שאת חושבת שאני יפה</font>‏‬
 
 355
 00:19:23,595 --> 00:19:25,930
-<font face="sans-serif" size="71">ובאותה נשימה תגידי לי
-שאת לא רוצה להיות איתי</font>
+‫‏<font face="sans-serif" size="71">ובאותה נשימה תגידי לי‏‬
+‫‏שאת לא רוצה להיות איתי</font>‏‬
 
 356
 00:19:25,931 --> 00:19:28,100
-<font face="sans-serif" size="71">יותר, טוב?
-זה כואב יותר מדי.</font>
+‫‏<font face="sans-serif" size="71">יותר, טוב?‏‬
+‫‏זה כואב יותר מדי.</font>‏‬
 
 357
 00:19:28,800 --> 00:19:31,302
-<font face="sans-serif" size="71">זה בדיוק למה
-אנחנו לא יכולים להמשיך ככה.</font>
+‫‏<font face="sans-serif" size="71">זה בדיוק למה‏‬
+‫‏אנחנו לא יכולים להמשיך ככה.</font>‏‬
 
 358
 00:19:31,303 --> 00:19:33,137
-<font face="sans-serif" size="71">אני לא יכולה להמשיך לפגוע בך ככה.</font>
+‫‏<font face="sans-serif" size="71">אני לא יכולה להמשיך לפגוע בך ככה.</font>‏‬
 
 359
 00:19:33,138 --> 00:19:35,706
-<font face="sans-serif" size="71">אז תפסיקי עם זה! תפסיקי לפגוע בי. תפסיקי לפגוע באריה</font>
+‫‏<font face="sans-serif" size="71">אז תפסיקי עם זה! תפסיקי לפגוע בי. תפסיקי לפגוע באריה</font>‏‬
 
 360
 00:19:35,707 --> 00:19:37,942
-<font face="sans-serif" size="71">ותפסיקי לפגוע בעצמך.</font>
+‫‏<font face="sans-serif" size="71">ותפסיקי לפגוע בעצמך.</font>‏‬
 
 361
 00:19:37,943 --> 00:19:40,745
-<font face="sans-serif" size="71">טסה, אנחנו צריכים קצת זמן בנפרד.</font>
+‫‏<font face="sans-serif" size="71">טסה, אנחנו צריכים קצת זמן בנפרד.</font>‏‬
 
 362
 00:19:40,746 --> 00:19:42,547
-<font face="sans-serif" size="71">ובכן, אני לא מסכימה.
-כלומר, היינו בנפרד.</font>
+‫‏<font face="sans-serif" size="71">ובכן, אני לא מסכימה.‏‬
+‫‏כלומר, היינו בנפרד.</font>‏‬
 
 363
 00:19:42,548 --> 00:19:44,549
-<font face="sans-serif" size="71">אני לא חושבת שאנחנו צריכים
-עוד מזה.</font>
+‫‏<font face="sans-serif" size="71">אני לא חושבת שאנחנו צריכים‏‬
+‫‏עוד מזה.</font>‏‬
 
 364
 00:19:44,550 --> 00:19:46,551
-<font face="sans-serif" size="71">אין לך ברירה.</font>
+‫‏<font face="sans-serif" size="71">אין לך ברירה.</font>‏‬
 
 365
 00:19:46,552 --> 00:19:50,121
-<font face="sans-serif" size="71">ברור. ברור שיש לי.
-אני יכולה לגרום לך לבטוח בי.</font>
+‫‏<font face="sans-serif" size="71">ברור. ברור שיש לי.‏‬
+‫‏אני יכולה לגרום לך לבטוח בי.</font>‏‬
 
 366
 00:19:50,122 --> 00:19:53,257
-<font face="sans-serif" size="71">אני יכולה לגרום לך לבטוח
-באהבה שלי אליך.</font>
+‫‏<font face="sans-serif" size="71">אני יכולה לגרום לך לבטוח‏‬
+‫‏באהבה שלי אליך.</font>‏‬
 
 367
 00:19:53,258 --> 00:19:55,527
-<font face="sans-serif" size="71">את יכולה פשוט לספר לי
-מה קורה.</font>
+‫‏<font face="sans-serif" size="71">את יכולה פשוט לספר לי‏‬
+‫‏מה קורה.</font>‏‬
 
 368
 00:19:57,296 --> 00:20:00,097
-<font face="sans-serif" size="71">את לא מחליטה על זה
-במקומינו.</font>
+‫‏<font face="sans-serif" size="71">את לא מחליטה על זה‏‬
+‫‏במקומינו.</font>‏‬
 
 369
 00:20:00,098 --> 00:20:02,466
-<font face="sans-serif" size="71">עשית בחירה
-שאת מצטערת עליה,</font>
+‫‏<font face="sans-serif" size="71">עשית בחירה‏‬
+‫‏שאת מצטערת עליה,</font>‏‬
 
 370
 00:20:02,467 --> 00:20:04,468
-<font face="sans-serif" size="71">וזה פוגע בכולנו.</font>
+‫‏<font face="sans-serif" size="71">וזה פוגע בכולנו.</font>‏‬
 
 371
 00:20:04,469 --> 00:20:07,271
-<font face="sans-serif" size="71">למה נראה לך
-שמותר לך לעשות עוד אחת?</font>
+‫‏<font face="sans-serif" size="71">למה נראה לך‏‬
+‫‏שמותר לך לעשות עוד אחת?</font>‏‬
 
 372
 00:20:07,272 --> 00:20:10,342
-<font face="sans-serif" size="71">אני לא איתן לך לעזוב אותי
-כשאתה הכי זקוק לי.</font>
+‫‏<font face="sans-serif" size="71">אני לא איתן לך לעזוב אותי‏‬
+‫‏כשאתה הכי זקוק לי.</font>‏‬
 
 373
 00:20:13,478 --> 00:20:16,047
-<font face="sans-serif" size="71">אני יודע שנתתי לך
-מספיק סיבות בעבר</font>
+‫‏<font face="sans-serif" size="71">אני יודע שנתתי לך‏‬
+‫‏מספיק סיבות בעבר</font>‏‬
 
 374
 00:20:16,048 --> 00:20:18,516
-<font face="sans-serif" size="71">להטיל ספק בי,
-לחשוב את הגרוע מכל עליי.</font>
+‫‏<font face="sans-serif" size="71">להטיל ספק בי,‏‬
+‫‏לחשוב את הגרוע מכל עליי.</font>‏‬
 
 375
 00:20:18,517 --> 00:20:20,851
-<font face="sans-serif" size="71">אבל חשבתי שאחרי כל מה
-שעברנו עם קונור,</font>
+‫‏<font face="sans-serif" size="71">אבל חשבתי שאחרי כל מה‏‬
+‫‏שעברנו עם קונור,</font>‏‬
 
 376
 00:20:20,852 --> 00:20:23,321
-<font face="sans-serif" size="71">ראית שגדלתי,</font>
+‫‏<font face="sans-serif" size="71">ראית שגדלתי,</font>‏‬
 
 377
 00:20:23,322 --> 00:20:25,456
-<font face="sans-serif" size="71">שאני אדם בפני עצמי.</font>
+‫‏<font face="sans-serif" size="71">שאני אדם בפני עצמי.</font>‏‬
 
 378
 00:20:25,457 --> 00:20:28,025
-<font face="sans-serif" size="71">אני כבר לא תקוע
-תחת השליטה של אבא שלי.</font>
+‫‏<font face="sans-serif" size="71">אני כבר לא תקוע‏‬
+‫‏תחת השליטה של אבא שלי.</font>‏‬
 
 379
 00:20:28,026 --> 00:20:31,596
-<font face="sans-serif" size="71">ושהאהבה שלי אלייך
-ולמשפחה שלנו</font>
+‫‏<font face="sans-serif" size="71">ושהאהבה שלי אלייך‏‬
+‫‏ולמשפחה שלנו</font>‏‬
 
 380
 00:20:31,597 --> 00:20:34,665
-<font face="sans-serif" size="71">ולמה שאנחנו בונים פה ובבית –</font>
+‫‏<font face="sans-serif" size="71">ולמה שאנחנו בונים פה ובבית –</font>‏‬
 
 381
 00:20:34,666 --> 00:20:37,001
-<font face="sans-serif" size="71">היא חזקה מהשנאה שלי
-לבילי אבוט.</font>
+‫‏<font face="sans-serif" size="71">היא חזקה מהשנאה שלי‏‬
+‫‏לבילי אבוט.</font>‏‬
 
 382
 00:20:37,002 --> 00:20:40,972
-<font face="sans-serif" size="71">כשאני מדבר על האינסטינקטים שלי, אני לא
-מדבר על לבטוח בך.</font>
+‫‏<font face="sans-serif" size="71">כשאני מדבר על האינסטינקטים שלי, אני לא‏‬
+‫‏מדבר על לבטוח בך.</font>‏‬
 
 383
 00:20:40,973 --> 00:20:43,007
-<font face="sans-serif" size="71">אני מדבר על לבטוח בעצמי.</font>
+‫‏<font face="sans-serif" size="71">אני מדבר על לבטוח בעצמי.</font>‏‬
 
 384
 00:20:43,008 --> 00:20:45,343
-<font face="sans-serif" size="71">אני לא בטוח שאני מבין.</font>
+‫‏<font face="sans-serif" size="71">אני לא בטוח שאני מבין.</font>‏‬
 
 385
 00:20:45,344 --> 00:20:47,878
-<font face="sans-serif" size="71">הפגנתי שיקול דעת לקוי בעבר.</font>
+‫‏<font face="sans-serif" size="71">הפגנתי שיקול דעת לקוי בעבר.</font>‏‬
 
 386
 00:20:47,879 --> 00:20:50,481
-<font face="sans-serif" size="71">קיבלתי את ההחלטות הלא נכונות
-לגבי אנשים.</font>
+‫‏<font face="sans-serif" size="71">קיבלתי את ההחלטות הלא נכונות‏‬
+‫‏לגבי אנשים.</font>‏‬
 
 387
 00:20:50,482 --> 00:20:52,483
-<font face="sans-serif" size="71">פספסתי נורות אזהרה רציניות,</font>
+‫‏<font face="sans-serif" size="71">פספסתי נורות אזהרה רציניות,</font>‏‬
 
 388
 00:20:52,484 --> 00:20:55,153
-<font face="sans-serif" size="71">ואני מניח שפשוט פחדתי
-שעשיתי את זה שוב.</font>
+‫‏<font face="sans-serif" size="71">ואני מניח שפשוט פחדתי‏‬
+‫‏שעשיתי את זה שוב.</font>‏‬
 
 389
 00:20:57,189 --> 00:21:00,324
-<font face="sans-serif" size="71">תשמעי, א-אני מבין
-שזה מפחיד,</font>
+‫‏<font face="sans-serif" size="71">תשמעי, א-אני מבין‏‬
+‫‏שזה מפחיד,</font>‏‬
 
 390
 00:21:00,325 --> 00:21:02,660
-<font face="sans-serif" size="71">ואני מבין שלמרות
-שכבר היינו זוג בעבר,</font>
+‫‏<font face="sans-serif" size="71">ואני מבין שלמרות‏‬
+‫‏שכבר היינו זוג בעבר,</font>‏‬
 
 391
 00:21:02,661 --> 00:21:04,495
-<font face="sans-serif" size="71">זה שונה.</font>
+‫‏<font face="sans-serif" size="71">זה שונה.</font>‏‬
 
 392
 00:21:04,496 --> 00:21:06,932
-<font face="sans-serif" size="71">זה משהו חדש.</font>
+‫‏<font face="sans-serif" size="71">זה משהו חדש.</font>‏‬
 
 393
 00:21:08,066 --> 00:21:09,900
-<font face="sans-serif" size="71">בעבר, כשהתאהבתי...</font>
+‫‏<font face="sans-serif" size="71">בעבר, כשהתאהבתי...</font>‏‬
 
 394
 00:21:09,901 --> 00:21:12,003
-<font face="sans-serif" size="71">במישהו,</font>
+‫‏<font face="sans-serif" size="71">במישהו,</font>‏‬
 
 395
 00:21:12,004 --> 00:21:14,805
-<font face="sans-serif" size="71">תמיד שמרתי לעצמי חלק
-מהלב שלי.</font>
+‫‏<font face="sans-serif" size="71">תמיד שמרתי לעצמי חלק‏‬
+‫‏מהלב שלי.</font>‏‬
 
 396
 00:21:14,806 --> 00:21:17,275
-<font face="sans-serif" size="71">זה פשוט הרגיש בטוח יותר ככה.</font>
+‫‏<font face="sans-serif" size="71">זה פשוט הרגיש בטוח יותר ככה.</font>‏‬
 
 397
 00:21:18,644 --> 00:21:22,346
-<font face="sans-serif" size="71">את אומרת שאת כל זה
-נתת לי?</font>
+‫‏<font face="sans-serif" size="71">את אומרת שאת כל זה‏‬
+‫‏נתת לי?</font>‏‬
 
 398
 00:21:22,347 --> 00:21:24,448
-<font face="sans-serif" size="71">לא השארת לי ברירה.</font>
+‫‏<font face="sans-serif" size="71">לא השארת לי ברירה.</font>‏‬
 
 399
 00:21:24,449 --> 00:21:26,550
-<font face="sans-serif" size="71">אדם, האבא שנהיית...</font>
+‫‏<font face="sans-serif" size="71">אדם, האבא שנהיית...</font>‏‬
 
 400
 00:21:26,551 --> 00:21:28,352
-<font face="sans-serif" size="71">לראות אותך עם קונור,</font>
+‫‏<font face="sans-serif" size="71">לראות אותך עם קונור,</font>‏‬
 
 401
 00:21:28,353 --> 00:21:30,521
-<font face="sans-serif" size="71">איך ששמת אותנו לפני
-הצרכים שלך --</font>
+‫‏<font face="sans-serif" size="71">איך ששמת אותנו לפני‏‬
+‫‏הצרכים שלך --</font>‏‬
 
 402
 00:21:30,522 --> 00:21:33,557
-<font face="sans-serif" size="71">ראיתי איזה אדם מדהים
-נהיית.</font>
+‫‏<font face="sans-serif" size="71">ראיתי איזה אדם מדהים‏‬
+‫‏נהיית.</font>‏‬
 
 403
 00:21:33,558 --> 00:21:37,428
-<font face="sans-serif" size="71">וזה גרם לי להצטרך לתת לך את כל הלב שלי.</font>
+‫‏<font face="sans-serif" size="71">וזה גרם לי להצטרך לתת לך את כל הלב שלי.</font>‏‬
 
 404
 00:21:37,429 --> 00:21:39,430
-<font face="sans-serif" size="71">ואני מניחה שזה למה
-כל כך התעצבנתי קודם,</font>
+‫‏<font face="sans-serif" size="71">ואני מניחה שזה למה‏‬
+‫‏כל כך התעצבנתי קודם,</font>‏‬
 
 405
 00:21:39,431 --> 00:21:42,934
-<font face="sans-serif" size="71">כשחשבתי שאתה...
-הפכת להיות הבחור ההוא.</font>
+‫‏<font face="sans-serif" size="71">כשחשבתי שאתה...‏‬
+‫‏הפכת להיות הבחור ההוא.</font>‏‬
 
 406
 00:21:44,403 --> 00:21:46,705
-<font face="sans-serif" size="71">לא, אני מבין.</font>
+‫‏<font face="sans-serif" size="71">לא, אני מבין.</font>‏‬
 
 407
 00:21:48,006 --> 00:21:49,708
-<font face="sans-serif" size="71">זה המון.</font>
+‫‏<font face="sans-serif" size="71">זה המון.</font>‏‬
 
 408
 00:21:51,209 --> 00:21:53,545
-<font face="sans-serif" size="71">- זה יותר מדי?
-- לא.</font>
+‫‏<font face="sans-serif" size="71">- זה יותר מדי?‏‬
+‫‏- לא.</font>‏‬
 
 409
 00:21:55,013 --> 00:21:56,681
-<font face="sans-serif" size="71">אני פשוט -- אני לא רוצה להיות
-הבן אדם</font>
+‫‏<font face="sans-serif" size="71">אני פשוט -- אני לא רוצה להיות‏‬
+‫‏הבן אדם</font>‏‬
 
 410
 00:21:56,682 --> 00:21:58,516
-<font face="sans-serif" size="71">ששובבר את החלק האחרון
-של הלב שלך.</font>
+‫‏<font face="sans-serif" size="71">ששובבר את החלק האחרון‏‬
+‫‏של הלב שלך.</font>‏‬
 
 411
 00:21:58,517 --> 00:22:01,886
-<font face="sans-serif" size="71">אתה תעשה טעויות. גם אני.</font>
+‫‏<font face="sans-serif" size="71">אתה תעשה טעויות. גם אני.</font>‏‬
 
 412
 00:22:01,887 --> 00:22:05,957
-<font face="sans-serif" size="71">אני רק צריכה שתהיה כנה
-איתי ועם עצמך.</font>
+‫‏<font face="sans-serif" size="71">אני רק צריכה שתהיה כנה‏‬
+‫‏איתי ועם עצמך.</font>‏‬
 
 413
 00:22:06,925 --> 00:22:10,795
-<font face="sans-serif" size="71">אני רק מקווה שתוכל לבטח בי מכאן והלאה.</font>
+‫‏<font face="sans-serif" size="71">אני רק מקווה שתוכל לבטח בי מכאן והלאה.</font>‏‬
 
 414
 00:22:10,796 --> 00:22:14,165
-<font face="sans-serif" size="71">כי התכוונתי לכל מה
-שאמרתי לך קודם הערב.</font>
+‫‏<font face="sans-serif" size="71">כי התכוונתי לכל מה‏‬
+‫‏שאמרתי לך קודם הערב.</font>‏‬
 
 415
 00:22:14,166 --> 00:22:17,669
-<font face="sans-serif" size="71">התאהבתי בך מחדש לגמרי, צ'לסי.</font>
+‫‏<font face="sans-serif" size="71">התאהבתי בך מחדש לגמרי, צ'לסי.</font>‏‬
 
 416
 00:22:19,404 --> 00:22:21,772
-<font face="sans-serif" size="71">עם כל הלב?</font>
+‫‏<font face="sans-serif" size="71">עם כל הלב?</font>‏‬
 
 417
 00:22:21,773 --> 00:22:24,476
-<font face="sans-serif" size="71">עם כל חלק שבור.</font>
+‫‏<font face="sans-serif" size="71">עם כל חלק שבור.</font>‏‬
 
 418
 00:22:25,510 --> 00:22:27,946
-<font face="sans-serif" size="71">את עושה אותי שלם גם, צ'לס.</font>
+‫‏<font face="sans-serif" size="71">את עושה אותי שלם גם, צ'לס.</font>‏‬
 
 419
 00:22:30,449 --> 00:22:32,583
-<font face="sans-serif" size="71">- סליחה שפקפקתי בך.
-- [אנחה] זה --</font>
+‫‏<font face="sans-serif" size="71">- סליחה שפקפקתי בך.‏‬
+‫‏- [אנחה] זה --</font>‏‬
 
 420
 00:22:32,584 --> 00:22:34,452
-<font face="sans-serif" size="71">אני לא אעשה את זה שוב.</font>
+‫‏<font face="sans-serif" size="71">אני לא אעשה את זה שוב.</font>‏‬
 
 421
 00:22:34,453 --> 00:22:37,456
-<font face="sans-serif" size="71">זה בסדר.
-אני אבין אם כן.</font>
+‫‏<font face="sans-serif" size="71">זה בסדר.‏‬
+‫‏אני אבין אם כן.</font>‏‬
 
 422
 00:22:38,523 --> 00:22:40,558
-<font face="sans-serif" size="71">כדי שנהיה הגרסאות
-הכי טובות של עצמנו,</font>
+‫‏<font face="sans-serif" size="71">כדי שנהיה הגרסאות‏‬
+‫‏הכי טובות של עצמנו,</font>‏‬
 
 423
 00:22:40,559 --> 00:22:42,626
-<font face="sans-serif" size="71">אני חייב להרפות מהעבר.</font>
+‫‏<font face="sans-serif" size="71">אני חייב להרפות מהעבר.</font>‏‬
 
 424
 00:22:42,627 --> 00:22:45,796
-<font face="sans-serif" size="71">[נושף] אוף... פשוט היה
-כזה הרבה לחץ, אתה יודע?</font>
+‫‏<font face="sans-serif" size="71">[נושף] אוף... פשוט היה‏‬
+‫‏כזה הרבה לחץ, אתה יודע?</font>‏‬
 
 425
 00:22:45,797 --> 00:22:47,431
-<font face="sans-serif" size="71">- ממ-הם.
-- עלינו כזוג,</font>
+‫‏<font face="sans-serif" size="71">- ממ-הם.‏‬
+‫‏- עלינו כזוג,</font>‏‬
 
 426
 00:22:47,432 --> 00:22:49,166
-<font face="sans-serif" size="71">בחברה הזו, כלומר...</font>
+‫‏<font face="sans-serif" size="71">בחברה הזו, כלומר...</font>‏‬
 
 427
 00:22:49,167 --> 00:22:52,170
-<font face="sans-serif" size="71">אני מרגיש את הצל של ויקטור
-בכל פעם שאני עובר דרך הדלת הזו.</font>
+‫‏<font face="sans-serif" size="71">אני מרגיש את הצל של ויקטור‏‬
+‫‏בכל פעם שאני עובר דרך הדלת הזו.</font>‏‬
 
 428
 00:22:53,605 --> 00:22:55,473
-<font face="sans-serif" size="71">כן, הלוואי...</font>
+‫‏<font face="sans-serif" size="71">כן, הלוואי...</font>‏‬
 
 429
 00:22:55,474 --> 00:22:58,342
-<font face="sans-serif" size="71">שלא היינו צריכים להתמודד
-עם הצל המאיים של אבא שלי,</font>
+‫‏<font face="sans-serif" size="71">שלא היינו צריכים להתמודד‏‬
+‫‏עם הצל המאיים של אבא שלי,</font>‏‬
 
 430
 00:22:58,343 --> 00:23:00,078
-<font face="sans-serif" size="71">אבל אנחנו כן.</font>
+‫‏<font face="sans-serif" size="71">אבל אנחנו כן.</font>‏‬
 
 431
 00:23:02,814 --> 00:23:05,550
-<font face="sans-serif" size="71">הוא לא הולך להיות שמח
-כשהוא יגלה ששיקרתי לו.</font>
+‫‏<font face="sans-serif" size="71">הוא לא הולך להיות שמח‏‬
+‫‏כשהוא יגלה ששיקרתי לו.</font>‏‬
 
 432
 00:23:07,652 --> 00:23:10,789
-<font face="sans-serif" size="71">ואין לי שום כוונה
-לציית להוראות שלו.</font>
+‫‏<font face="sans-serif" size="71">ואין לי שום כוונה‏‬
+‫‏לציית להוראות שלו.</font>‏‬
 
 433
 00:23:16,528 --> 00:23:19,497
-<font face="sans-serif" size="71">אתה יודע, אבא שלי
-לא הולך להיות בצרפת לנצח.</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, אבא שלי‏‬
+‫‏לא הולך להיות בצרפת לנצח.</font>‏‬
 
 434
 00:23:19,498 --> 00:23:22,166
-<font face="sans-serif" size="71">- כשהוא יחזור -- [אנחה].
-- מי יודע?</font>
+‫‏<font face="sans-serif" size="71">- כשהוא יחזור -- [אנחה].‏‬
+‫‏- מי יודע?</font>‏‬
 
 435
 00:23:22,167 --> 00:23:25,369
-<font face="sans-serif" size="71">מי יודע?
-אולי דומא המסתורי</font>
+‫‏<font face="sans-serif" size="71">מי יודע?‏‬
+‫‏אולי דומא המסתורי</font>‏‬
 
 436
 00:23:25,370 --> 00:23:27,004
-<font face="sans-serif" size="71">יהיה מארח כל כך מרתק,</font>
+‫‏<font face="sans-serif" size="71">יהיה מארח כל כך מרתק,</font>‏‬
 
 437
 00:23:27,005 --> 00:23:29,173
-<font face="sans-serif" size="71">ויקטור לא יוכל
-לנתק את עצמו.</font>
+‫‏<font face="sans-serif" size="71">ויקטור לא יוכל‏‬
+‫‏לנתק את עצמו.</font>‏‬
 
 438
 00:23:29,174 --> 00:23:31,142
-<font face="sans-serif" size="71">אולי הוא לעולם לא יחזור
-לג'נואה סיטי,</font>
+‫‏<font face="sans-serif" size="71">אולי הוא לעולם לא יחזור‏‬
+‫‏לג'נואה סיטי,</font>‏‬
 
 439
 00:23:31,143 --> 00:23:33,144
-<font face="sans-serif" size="71">ונוכל לנהל את החברה הזו
-כראות עינינו.</font>
+‫‏<font face="sans-serif" size="71">ונוכל לנהל את החברה הזו‏‬
+‫‏כראות עינינו.</font>‏‬
 
 440
 00:23:33,145 --> 00:23:36,981
-<font face="sans-serif" size="71">כן, זה נשמע טוב,
-וגם חזירים עשויים לעוף באוויר.</font>
+‫‏<font face="sans-serif" size="71">כן, זה נשמע טוב,‏‬
+‫‏וגם חזירים עשויים לעוף באוויר.</font>‏‬
 
 441
 00:23:36,982 --> 00:23:39,350
-<font face="sans-serif" size="71">אולי באמת תהיה
-אפוקליプסת זומבים.</font>
+‫‏<font face="sans-serif" size="71">אולי באמת תהיה‏‬
+‫‏אפוקליプסת זומבים.</font>‏‬
 
 442
 00:23:39,351 --> 00:23:41,685
-<font face="sans-serif" size="71">ואבא יתקע בבונקר תת-קרקעי</font>
+‫‏<font face="sans-serif" size="71">ואבא יתקע בבונקר תת-קרקעי</font>‏‬
 
 443
 00:23:41,686 --> 00:23:43,888
-<font face="sans-serif" size="71">בדרום צרפת.</font>
+‫‏<font face="sans-serif" size="71">בדרום צרפת.</font>‏‬
 
 444
 00:23:43,889 --> 00:23:46,323
-<font face="sans-serif" size="71">יקציב פטה ואסרגו...</font>
+‫‏<font face="sans-serif" size="71">יקציב פטה ואסרגו...</font>‏‬
 
 445
 00:23:46,324 --> 00:23:48,959
-<font face="sans-serif" size="71">יילחם בבילי, יילחם בג'ק,
-דיאן, הווינטרס</font>
+‫‏<font face="sans-serif" size="71">יילחם בבילי, יילחם בג'ק,‏‬
+‫‏דיאן, הווינטרס</font>‏‬
 
 446
 00:23:48,960 --> 00:23:51,629
-<font face="sans-serif" size="71">על איזה קרואסון יבש בשביל...</font>
+‫‏<font face="sans-serif" size="71">על איזה קרואסון יבש בשביל...</font>‏‬
 
 447
 00:23:51,630 --> 00:23:52,863
-<font face="sans-serif" size="71">המשפחה שלו.</font>
+‫‏<font face="sans-serif" size="71">המשפחה שלו.</font>‏‬
 
 448
 00:23:52,864 --> 00:23:54,465
-<font face="sans-serif" size="71">אל תישכחי את פיליס.</font>
+‫‏<font face="sans-serif" size="71">אל תישכחי את פיליס.</font>‏‬
 
 449
 00:23:54,466 --> 00:23:57,935
-<font face="sans-serif" size="71">טצ'. אוף. הכסף שלי
-הוא בוודאות על פיליס.</font>
+‫‏<font face="sans-serif" size="71">טצ'. אוף. הכסף שלי‏‬
+‫‏הוא בוודאות על פיליס.</font>‏‬
 
 450
 00:23:57,936 --> 00:23:59,303
-<font face="sans-serif" size="71">[אנחה]</font>
+‫‏<font face="sans-serif" size="71">[אנחה]</font>‏‬
 
 451
 00:23:59,304 --> 00:24:01,105
-<font face="sans-serif" size="71">עדיין אין שום מילה מויקטור,
-עם זאת, נכון?</font>
+‫‏<font face="sans-serif" size="71">עדיין אין שום מילה מויקטור,‏‬
+‫‏עם זאת, נכון?</font>‏‬
 
 452
 00:24:01,106 --> 00:24:03,808
-<font face="sans-serif" size="71">ממ-ממ. אפילו לא ציוץ.</font>
+‫‏<font face="sans-serif" size="71">ממ-ממ. אפילו לא ציוץ.</font>‏‬
 
 453
 00:24:03,809 --> 00:24:06,410
-<font face="sans-serif" size="71">אפילו לא מכתב פיטורים
-מצרפת.</font>
+‫‏<font face="sans-serif" size="71">אפילו לא מכתב פיטורים‏‬
+‫‏מצרפת.</font>‏‬
 
 454
 00:24:06,411 --> 00:24:08,512
-<font face="sans-serif" size="71">מה שאומר שאבא שלי
-כנראה עסוק מדי</font>
+‫‏<font face="sans-serif" size="71">מה שאומר שאבא שלי‏‬
+‫‏כנראה עסוק מדי</font>‏‬
 
 455
 00:24:08,513 --> 00:24:10,848
-<font face="sans-serif" size="71">באיזה משחקים
-שדומא משחק איתם.</font>
+‫‏<font face="sans-serif" size="71">באיזה משחקים‏‬
+‫‏שדומא משחק איתם.</font>‏‬
 
 456
 00:24:10,849 --> 00:24:13,317
-<font face="sans-serif" size="71">אתה יודע, לא אכפת לי
-עד כמה הטירה הזו גדולה.</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, לא אכפת לי‏‬
+‫‏עד כמה הטירה הזו גדולה.</font>‏‬
 
 457
 00:24:13,318 --> 00:24:16,187
-<font face="sans-serif" size="71">יש שם המון טיפוסים
-עם אופי חזק תחת קורת גג אחת.</font>
+‫‏<font face="sans-serif" size="71">יש שם המון טיפוסים‏‬
+‫‏עם אופי חזק תחת קורת גג אחת.</font>‏‬
 
 458
 00:24:16,188 --> 00:24:18,189
-<font face="sans-serif" size="71">כן.</font>
+‫‏<font face="sans-serif" size="71">כן.</font>‏‬
 
 459
 00:24:18,190 --> 00:24:20,191
-<font face="sans-serif" size="71">מה שאומר שכנראה אבא לא יהיה
-במצב רוח טוב במיוחד</font>
+‫‏<font face="sans-serif" size="71">מה שאומר שכנראה אבא לא יהיה‏‬
+‫‏במצב רוח טוב במיוחד</font>‏‬
 
 460
 00:24:20,192 --> 00:24:22,426
-<font face="sans-serif" size="71">כשהוא יחזור.</font>
+‫‏<font face="sans-serif" size="71">כשהוא יחזור.</font>‏‬
 
 461
 00:24:22,427 --> 00:24:24,962
-<font face="sans-serif" size="71">[אנחה] ובכן, מכיוון
-שאנחנו מנסים להישאר חיוביים,</font>
+‫‏<font face="sans-serif" size="71">[אנחה] ובכן, מכיוון‏‬
+‫‏שאנחנו מנסים להישאר חיוביים,</font>‏‬
 
 462
 00:24:24,963 --> 00:24:26,964
-<font face="sans-serif" size="71">לפחות זה טוב שהוא סמך עליך</font>
+‫‏<font face="sans-serif" size="71">לפחות זה טוב שהוא סמך עליך</font>‏‬
 
 463
 00:24:26,965 --> 00:24:29,767
-<font face="sans-serif" size="71">שניהל את האימפריה שלו
-בהיעדרו.</font>
+‫‏<font face="sans-serif" size="71">שניהל את האימפריה שלו‏‬
+‫‏בהיעדרו.</font>‏‬
 
 464
 00:24:29,768 --> 00:24:33,070
-<font face="sans-serif" size="71">כלומר, הוא באמת השאיר לי
-את המפתחות לממלכה.</font>
+‫‏<font face="sans-serif" size="71">כלומר, הוא באמת השאיר לי‏‬
+‫‏את המפתחות לממלכה.</font>‏‬
 
 465
 00:24:33,071 --> 00:24:36,140
-<font face="sans-serif" size="71">[שאיפת אוויר בהפתעה] אבל האם ניקי השאירה לך
-את המפתחות לפרארי החדשה?</font>
+‫‏<font face="sans-serif" size="71">[שאיפת אוויר בהפתעה] אבל האם ניקי השאירה לך‏‬
+‫‏את המפתחות לפרארי החדשה?</font>‏‬
 
 466
 00:24:36,141 --> 00:24:37,875
-<font face="sans-serif" size="71">בדקתי. היא לא.</font>
+‫‏<font face="sans-serif" size="71">בדקתי. היא לא.</font>‏‬
 
 467
 00:24:37,876 --> 00:24:39,476
-<font face="sans-serif" size="71">אוה!</font>
+‫‏<font face="sans-serif" size="71">אוה!</font>‏‬
 
 468
 00:24:39,477 --> 00:24:41,812
-<font face="sans-serif" size="71">זו עדיין שאלה פתוחה האם ויקטור
-יסמוך עלי</font>
+‫‏<font face="sans-serif" size="71">זו עדיין שאלה פתוחה האם ויקטור‏‬
+‫‏יסמוך עלי</font>‏‬
 
 469
 00:24:41,813 --> 00:24:45,883
-<font face="sans-serif" size="71">כשהוא יחזור ויגלה שיצאתי נגדו.</font>
+‫‏<font face="sans-serif" size="71">כשהוא יחזור ויגלה שיצאתי נגדו.</font>‏‬
 
 470
 00:24:45,884 --> 00:24:48,620
-<font face="sans-serif" size="71">יהיה כאן גיהנום.</font>
+‫‏<font face="sans-serif" size="71">יהיה כאן גיהנום.</font>‏‬
 
 471
 00:24:49,421 --> 00:24:51,722
-<font face="sans-serif" size="71">אתה בטוח
-שאתה מוכן לזה?</font>
+‫‏<font face="sans-serif" size="71">אתה בטוח‏‬
+‫‏שאתה מוכן לזה?</font>‏‬
 
 472
 00:24:51,723 --> 00:24:55,726
-<font face="sans-serif" size="71">אני מעדיף לעמוד יחד
-ולעמוד מול זעמו של ויקטור,</font>
+‫‏<font face="sans-serif" size="71">אני מעדיף לעמוד יחד‏‬
+‫‏ולעמוד מול זעמו של ויקטור,</font>‏‬
 
 473
 00:24:55,727 --> 00:24:59,164
-<font face="sans-serif" size="71">מאשר לעמוד בצד ולראות אותי
-מנצל אותך.</font>
+‫‏<font face="sans-serif" size="71">מאשר לעמוד בצד ולראות אותי‏‬
+‫‏מנצל אותך.</font>‏‬
 
 474
 00:25:01,533 --> 00:25:04,068
-<font face="sans-serif" size="71">כפי שהבטחתי לך
-פעמים רבות,</font>
+‫‏<font face="sans-serif" size="71">כפי שהבטחתי לך‏‬
+‫‏פעמים רבות,</font>‏‬
 
 475
 00:25:04,069 --> 00:25:06,204
-<font face="sans-serif" size="71">זה לעולם לא יקרה.</font>
+‫‏<font face="sans-serif" size="71">זה לעולם לא יקרה.</font>‏‬
 
 476
 00:25:36,101 --> 00:25:38,336
-<font face="sans-serif" size="71">אני כל כך מצטערת.</font>
+‫‏<font face="sans-serif" size="71">אני כל כך מצטערת.</font>‏‬
 
 477
 00:25:41,640 --> 00:25:44,074
-<font face="sans-serif" size="71">שום דבר ממה שתעשה או תגיד</font>
+‫‏<font face="sans-serif" size="71">שום דבר ממה שתעשה או תגיד</font>‏‬
 
 478
 00:25:44,075 --> 00:25:46,778
-<font face="sans-serif" size="71">לא הולך לשנות את דעתי
-בנושא הזה.</font>
+‫‏<font face="sans-serif" size="71">לא הולך לשנות את דעתי‏‬
+‫‏בנושא הזה.</font>‏‬
 
 479
 00:25:48,446 --> 00:25:50,614
-<font face="sans-serif" size="71">ואני יודעת שאתה חושב
-שאני חזקה מספיק</font>
+‫‏<font face="sans-serif" size="71">ואני יודעת שאתה חושב‏‬
+‫‏שאני חזקה מספיק</font>‏‬
 
 480
 00:25:50,615 --> 00:25:54,385
-<font face="sans-serif" size="71">כדי לעבור את זה, ואני יודעת שאתה חושב...</font>
+‫‏<font face="sans-serif" size="71">כדי לעבור את זה, ואני יודעת שאתה חושב...</font>‏‬
 
 481
 00:25:54,386 --> 00:25:57,388
-<font face="sans-serif" size="71">שהאהבה שלנו היא...</font>
+‫‏<font face="sans-serif" size="71">שהאהבה שלנו היא...</font>‏‬
 
 482
 00:25:57,389 --> 00:26:02,092
-<font face="sans-serif" size="71">היא מספיק כדי לעבור את הסיוט הזה
-שאני גרמתי לו,</font>
+‫‏<font face="sans-serif" size="71">היא מספיק כדי לעבור את הסיוט הזה‏‬
+‫‏שאני גרמתי לו,</font>‏‬
 
 483
 00:26:02,093 --> 00:26:03,495
-<font face="sans-serif" size="71">אבל...</font>
+‫‏<font face="sans-serif" size="71">אבל...</font>‏‬
 
 484
 00:26:05,897 --> 00:26:08,098
-<font face="sans-serif" size="71">אתה טועה.</font>
+‫‏<font face="sans-serif" size="71">אתה טועה.</font>‏‬
 
 485
 00:26:08,099 --> 00:26:11,201
-<font face="sans-serif" size="71">שום דבר לא יתקן את זה.</font>
+‫‏<font face="sans-serif" size="71">שום דבר לא יתקן את זה.</font>‏‬
 
 486
 00:26:11,202 --> 00:26:14,104
-<font face="sans-serif" size="71">לא וידוי ולא...</font>
+‫‏<font face="sans-serif" size="71">לא וידוי ולא...</font>‏‬
 
 487
 00:26:14,105 --> 00:26:17,141
-<font face="sans-serif" size="71">הנדרים שנדרנו זו לזה,
-לתמוך זה בזה</font>
+‫‏<font face="sans-serif" size="71">הנדרים שנדרנו זו לזה,‏‬
+‫‏לתמוך זה בזה</font>‏‬
 
 488
 00:26:17,142 --> 00:26:19,009
-<font face="sans-serif" size="71">כשהכאב
-יהיה בלתי נסבל.</font>
+‫‏<font face="sans-serif" size="71">כשהכאב‏‬
+‫‏יהיה בלתי נסבל.</font>‏‬
 
 489
 00:26:19,010 --> 00:26:20,511
-<font face="sans-serif" size="71">זה הולך להיות רק גרוע יותר.</font>
+‫‏<font face="sans-serif" size="71">זה הולך להיות רק גרוע יותר.</font>‏‬
 
 490
 00:26:20,512 --> 00:26:23,414
-<font face="sans-serif" size="71">- אתה לא יודע את זה.
-- אני כן, כי</font>
+‫‏<font face="sans-serif" size="71">- אתה לא יודע את זה.‏‬
+‫‏- אני כן, כי</font>‏‬
 
 491
 00:26:23,415 --> 00:26:27,384
-<font face="sans-serif" size="71">כל יום זה כך, וכל יום...</font>
+‫‏<font face="sans-serif" size="71">כל יום זה כך, וכל יום...</font>‏‬
 
 492
 00:26:27,385 --> 00:26:28,987
-<font face="sans-serif" size="71">זה יהיה.</font>
+‫‏<font face="sans-serif" size="71">זה יהיה.</font>‏‬
 
 493
 00:26:31,089 --> 00:26:34,025
-<font face="sans-serif" size="71">אני חייבת למצוא דרך
-לתקן את זה.</font>
+‫‏<font face="sans-serif" size="71">אני חייבת למצוא דרך‏‬
+‫‏לתקן את זה.</font>‏‬
 
 494
 00:26:37,262 --> 00:26:39,596
-<font face="sans-serif" size="71">אם אני בכלל יכולה.</font>
+‫‏<font face="sans-serif" size="71">אם אני בכלל יכולה.</font>‏‬
 
 495
 00:26:39,597 --> 00:26:42,067
-<font face="sans-serif" size="71">ולעשות את זה כשאתה
-ואריה שם...</font>
+‫‏<font face="sans-serif" size="71">ולעשות את זה כשאתה‏‬
+‫‏ואריה שם...</font>‏‬
 
 496
 00:26:43,568 --> 00:26:46,136
-<font face="sans-serif" size="71">זה פשוט יעביר אתכם גיהנום.</font>
+‫‏<font face="sans-serif" size="71">זה פשוט יעביר אתכם גיהנום.</font>‏‬
 
 497
 00:26:46,137 --> 00:26:49,841
-<font face="sans-serif" size="71">אז פשוט תלכי, ולא תראי
-אותי או את הבת שלנו?</font>
+‫‏<font face="sans-serif" size="71">אז פשוט תלכי, ולא תראי‏‬
+‫‏אותי או את הבת שלנו?</font>‏‬
 
 498
 00:26:50,675 --> 00:26:53,410
-<font face="sans-serif" size="71">אריה צעירה מכדי
-להבין שום דבר מזה.</font>
+‫‏<font face="sans-serif" size="71">אריה צעירה מכדי‏‬
+‫‏להבין שום דבר מזה.</font>‏‬
 
 499
 00:26:53,411 --> 00:26:55,145
-<font face="sans-serif" size="71">ובכן, גם אני לא מבינה את זה, אז...</font>
+‫‏<font face="sans-serif" size="71">ובכן, גם אני לא מבינה את זה, אז...</font>‏‬
 
 500
 00:26:55,146 --> 00:26:58,315
-<font face="sans-serif" size="71">יכול להיות, ו...</font>
+‫‏<font face="sans-serif" size="71">יכול להיות, ו...</font>‏‬
 
 501
 00:26:58,316 --> 00:27:02,219
-<font face="sans-serif" size="71">להעביר אותך את הכאב
-של חוסר הידיעה הוא פשוט...</font>
+‫‏<font face="sans-serif" size="71">להעביר אותך את הכאב‏‬
+‫‏של חוסר הידיעה הוא פשוט...</font>‏‬
 
 502
 00:27:02,220 --> 00:27:04,388
-<font face="sans-serif" size="71">עוד משהו... [אנחה]</font>
+‫‏<font face="sans-serif" size="71">עוד משהו... [אנחה]</font>‏‬
 
 503
 00:27:04,389 --> 00:27:07,091
-<font face="sans-serif" size="71">עוד משהו שאני
-אצטרך לחיות איתו.</font>
+‫‏<font face="sans-serif" size="71">עוד משהו שאני‏‬
+‫‏אצטרך לחיות איתו.</font>‏‬
 
 504
 00:27:07,092 --> 00:27:08,425
-<font face="sans-serif" size="71">מריה...</font>
+‫‏<font face="sans-serif" size="71">מריה...</font>‏‬
 
 505
 00:27:08,426 --> 00:27:10,929
-<font face="sans-serif" size="71">הכנתי... לוח זמנים...</font>
+‫‏<font face="sans-serif" size="71">הכנתי... לוח זמנים...</font>‏‬
 
 506
 00:27:12,397 --> 00:27:15,300
-<font face="sans-serif" size="71">כדי לבלות זמן עם אריה,
-ואני אשלח לך אותו.</font>
+‫‏<font face="sans-serif" size="71">כדי לבלות זמן עם אריה,‏‬
+‫‏ואני אשלח לך אותו.</font>‏‬
 
 507
 00:27:17,068 --> 00:27:19,536
-<font face="sans-serif" size="71">אז זהו.</font>
+‫‏<font face="sans-serif" size="71">אז זהו.</font>‏‬
 
 508
 00:27:19,537 --> 00:27:21,806
-<font face="sans-serif" size="71">את פשוט מחליטה
-שזה נגמר.</font>
+‫‏<font face="sans-serif" size="71">את פשוט מחליטה‏‬
+‫‏שזה נגמר.</font>‏‬
 
 509
 00:27:23,208 --> 00:27:26,243
-<font face="sans-serif" size="71">אני מתפללת שלא.</font>
+‫‏<font face="sans-serif" size="71">אני מתפללת שלא.</font>‏‬
 
 510
 00:27:26,244 --> 00:27:29,513
-<font face="sans-serif" size="71">ואני באמת מתפללת.
-אני מתפללת שאצליח למצוא</font>
+‫‏<font face="sans-serif" size="71">ואני באמת מתפללת.‏‬
+‫‏אני מתפללת שאצליח למצוא</font>‏‬
 
 511
 00:27:29,514 --> 00:27:31,515
-<font face="sans-serif" size="71">דרך חזרה אליך</font>
+‫‏<font face="sans-serif" size="71">דרך חזרה אליך</font>‏‬
 
 512
 00:27:31,516 --> 00:27:35,019
-<font face="sans-serif" size="71">וחזרה למשפחה שלנו,
-חזרה אל...</font>
+‫‏<font face="sans-serif" size="71">וחזרה למשפחה שלנו,‏‬
+‫‏חזרה אל...</font>‏‬
 
 513
 00:27:35,020 --> 00:27:36,920
-<font face="sans-serif" size="71">החיים שבנינו יחד.</font>
+‫‏<font face="sans-serif" size="71">החיים שבנינו יחד.</font>‏‬
 
 514
 00:27:36,921 --> 00:27:39,356
-<font face="sans-serif" size="71">אני רק צריכה... [מושכת בנחיריים]</font>
+‫‏<font face="sans-serif" size="71">אני רק צריכה... [מושכת בנחיריים]</font>‏‬
 
 515
 00:27:39,357 --> 00:27:43,495
-<font face="sans-serif" size="71">אני רק צריכה מרחב וזמן
-כדי להבין אם אני יכולה לעשות את זה.</font>
+‫‏<font face="sans-serif" size="71">אני רק צריכה מרחב וזמן‏‬
+‫‏כדי להבין אם אני יכולה לעשות את זה.</font>‏‬
 
 516
 00:27:44,329 --> 00:27:46,096
-<font face="sans-serif" size="71">מריה, בבקשה.</font>
+‫‏<font face="sans-serif" size="71">מריה, בבקשה.</font>‏‬
 
 517
 00:27:46,097 --> 00:27:48,832
-<font face="sans-serif" size="71">תשמעי, אני יודעת שאת לא
-הולכת לקבל שום דבר מזה.</font>
+‫‏<font face="sans-serif" size="71">תשמעי, אני יודעת שאת לא‏‬
+‫‏הולכת לקבל שום דבר מזה.</font>‏‬
 
 518
 00:27:48,833 --> 00:27:50,068
-<font face="sans-serif" size="71">אמ... [משיכת נחיריים]</font>
+‫‏<font face="sans-serif" size="71">אמ... [משיכת נחיריים]</font>‏‬
 
 519
 00:27:51,703 --> 00:27:54,505
-<font face="sans-serif" size="71">ואני יודעת שאת הולכת
-להשאיר אותי כאן להתווכח על זה.</font>
+‫‏<font face="sans-serif" size="71">ואני יודעת שאת הולכת‏‬
+‫‏להשאיר אותי כאן להתווכח על זה.</font>‏‬
 
 520
 00:27:54,506 --> 00:27:56,607
-<font face="sans-serif" size="71">כן, כי אולי זו הדרך היחידה
-שבה אוכל להחזיק בך בכלל.</font>
+‫‏<font face="sans-serif" size="71">כן, כי אולי זו הדרך היחידה‏‬
+‫‏שבה אוכל להחזיק בך בכלל.</font>‏‬
 
 521
 00:27:56,608 --> 00:27:58,842
-אז אני אלך עכשיו
+‫‏אז אני אלך עכשיו‏‬
 
 522
 00:27:58,843 --> 00:28:00,711
-<font face="sans-serif" size="71">לפני שאסב...</font>
+‫‏<font face="sans-serif" size="71">לפני שאסב...</font>‏‬
 
 523
 00:28:00,712 --> 00:28:02,379
-<font face="sans-serif" size="71">נזק נוסף.</font>
+‫‏<font face="sans-serif" size="71">נזק נוסף.</font>‏‬
 
 524
 00:28:02,380 --> 00:28:05,382
-<font face="sans-serif" size="71">לא, העזיבה שלך רק תעשה יותר נזק--
-רק תגידי לי בבקשה.</font>
+‫‏<font face="sans-serif" size="71">לא, העזיבה שלך רק תעשה יותר נזק--‏‬
+‫‏רק תגידי לי בבקשה.</font>‏‬
 
 525
 00:28:05,383 --> 00:28:07,484
-<font face="sans-serif" size="71">אני לא אעשה את זה!</font>
+‫‏<font face="sans-serif" size="71">אני לא אעשה את זה!</font>‏‬
 
 526
 00:28:07,485 --> 00:28:09,587
-<font face="sans-serif" size="71">אני לא יכולה.</font>
+‫‏<font face="sans-serif" size="71">אני לא יכולה.</font>‏‬
 
 527
 00:28:11,656 --> 00:28:14,024
-<font face="sans-serif" size="71">אני אוהבת אותך...</font>
+‫‏<font face="sans-serif" size="71">אני אוהבת אותך...</font>‏‬
 
 528
 00:28:14,025 --> 00:28:15,994
-<font face="sans-serif" size="71">כל כך, אבל אני--</font>
+‫‏<font face="sans-serif" size="71">כל כך, אבל אני--</font>‏‬
 
 529
 00:28:17,195 --> 00:28:20,731
-<font face="sans-serif" size="71">אני לא יכולה לעשות את זה</font>
+‫‏<font face="sans-serif" size="71">אני לא יכולה לעשות את זה</font>‏‬
 
 530
 00:28:20,732 --> 00:28:22,901
-<font face="sans-serif" size="71">איתך.</font>
+‫‏<font face="sans-serif" size="71">איתך.</font>‏‬
 
 531
 00:28:24,669 --> 00:28:27,338
-<font face="sans-serif" size="71">אז את פשוט חייבת לתת לי ללכת.</font>
+‫‏<font face="sans-serif" size="71">אז את פשוט חייבת לתת לי ללכת.</font>‏‬
 
 532
 00:28:28,840 --> 00:28:30,775
-<font face="sans-serif" size="71">בבקשה תני לי ללכת, טסה.</font>
+‫‏<font face="sans-serif" size="71">בבקשה תני לי ללכת, טסה.</font>‏‬
 
 533
 00:28:33,578 --> 00:28:35,512
-<font face="sans-serif" size="71">מריה!</font>
+‫‏<font face="sans-serif" size="71">מריה!</font>‏‬
 
 534
 00:28:35,513 --> 00:28:39,451
-<font face="sans-serif" size="71">את באמת חושבת שאני
-לא יודע מה עשית?</font>
+‫‏<font face="sans-serif" size="71">את באמת חושבת שאני‏‬
+‫‏לא יודע מה עשית?</font>‏‬
 
 535
 00:28:43,521 --> 00:28:47,191
-<font face="sans-serif" size="71">הקשר ביני לבין טסה הוא אפלטוני לחלוטין, בסדר?</font>
+‫‏<font face="sans-serif" size="71">הקשר ביני לבין טסה הוא אפלטוני לחלוטין, בסדר?</font>‏‬
 
 536
 00:28:47,192 --> 00:28:49,159
-<font face="sans-serif" size="71">היא הייתה חברה נהדרת.</font>
+‫‏<font face="sans-serif" size="71">היא הייתה חברה נהדרת.</font>‏‬
 
 537
 00:28:49,160 --> 00:28:51,428
-<font face="sans-serif" size="71">אוקיי. טוב לשמוע.</font>
+‫‏<font face="sans-serif" size="71">אוקיי. טוב לשמוע.</font>‏‬
 
 538
 00:28:51,429 --> 00:28:52,629
-<font face="sans-serif" size="71">דניאל: ממ-מם.</font>
+‫‏<font face="sans-serif" size="71">דניאל: ממ-מם.</font>‏‬
 
 539
 00:28:52,630 --> 00:28:55,299
-<font face="sans-serif" size="71">אני לא יודע,
-משהו בה...</font>
+‫‏<font face="sans-serif" size="71">אני לא יודע,‏‬
+‫‏משהו בה...</font>‏‬
 
 540
 00:28:55,300 --> 00:28:59,136
-<font face="sans-serif" size="71">היא גורמת לי להרגיש שאני יכול
-להיפתח, אתה יודע?</font>
+‫‏<font face="sans-serif" size="71">היא גורמת לי להרגיש שאני יכול‏‬
+‫‏להיפתח, אתה יודע?</font>‏‬
 
 541
 00:28:59,137 --> 00:29:02,172
-כשפגשנו זו את זו,
+‫‏כשפגשנו זו את זו,‏‬
 
 542
 00:29:02,173 --> 00:29:05,275
-<font face="sans-serif" size="71">והן פשוט זרמו בקלות.</font>
+‫‏<font face="sans-serif" size="71">והן פשוט זרמו בקלות.</font>‏‬
 
 543
 00:29:05,276 --> 00:29:07,644
-<font face="sans-serif" size="71">אתה יודע, אני לא יכולה להגיד לך
-כמה פעמים</font>
+‫‏<font face="sans-serif" size="71">אתה יודע, אני לא יכולה להגיד לך‏‬
+‫‏כמה פעמים</font>‏‬
 
 544
 00:29:07,645 --> 00:29:10,881
-<font face="sans-serif" size="71">מצאתי נחמה, אתה יודע,
-בלכתוב מוזיקה ומילים</font>
+‫‏<font face="sans-serif" size="71">מצאתי נחמה, אתה יודע,‏‬
+‫‏בלכתוב מוזיקה ומילים</font>‏‬
 
 545
 00:29:10,882 --> 00:29:13,284
-<font face="sans-serif" size="71">כש--כשדברים
-היו קשים עבורי.</font>
+‫‏<font face="sans-serif" size="71">כש--כשדברים‏‬
+‫‏היו קשים עבורי.</font>‏‬
 
 546
 00:29:14,152 --> 00:29:16,587
-<font face="sans-serif" size="71">אבל עכשיו הדברים טובים, נכון?</font>
+‫‏<font face="sans-serif" size="71">אבל עכשיו הדברים טובים, נכון?</font>‏‬
 
 547
 00:29:16,588 --> 00:29:18,856
-<font face="sans-serif" size="71">כלומר, אני יודע שנדמה לי
-שכל פעם שאנחנו מדברים,</font>
+‫‏<font face="sans-serif" size="71">כלומר, אני יודע שנדמה לי‏‬
+‫‏שכל פעם שאנחנו מדברים,</font>‏‬
 
 548
 00:29:18,857 --> 00:29:20,324
-<font face="sans-serif" size="71">זה רק עליי.</font>
+‫‏<font face="sans-serif" size="71">זה רק עליי.</font>‏‬
 
 549
 00:29:20,325 --> 00:29:22,493
-<font face="sans-serif" size="71">כן, נכון. טוב, ככה זה צריך להיות.</font>
+‫‏<font face="sans-serif" size="71">כן, נכון. טוב, ככה זה צריך להיות.</font>‏‬
 
 550
 00:29:22,494 --> 00:29:24,928
-<font face="sans-serif" size="71">אתה ולוסי הם שניים מהאנשים
-האהובים עלי בעולם.</font>
+‫‏<font face="sans-serif" size="71">אתה ולוסי הם שניים מהאנשים‏‬
+‫‏האהובים עלי בעולם.</font>‏‬
 
 551
 00:29:24,929 --> 00:29:27,965
-<font face="sans-serif" size="71">- [ דניאל צוחק ]
-- היי. אני מקווה שאני לא מציק לך</font>
+‫‏<font face="sans-serif" size="71">- [ דניאל צוחק ]‏‬
+‫‏- היי. אני מקווה שאני לא מציק לך</font>‏‬
 
 552
 00:29:27,966 --> 00:29:30,000
-<font face="sans-serif" size="71">כשאני כל הזמן
-מבקש דיווחים--</font>
+‫‏<font face="sans-serif" size="71">כשאני כל הזמן‏‬
+‫‏מבקש דיווחים--</font>‏‬
 
 553
 00:29:30,001 --> 00:29:31,435
-<font face="sans-serif" size="71">איך אתה מרגיש, מה אתה עושה?</font>
+‫‏<font face="sans-serif" size="71">איך אתה מרגיש, מה אתה עושה?</font>‏‬
 
 554
 00:29:31,436 --> 00:29:33,070
-<font face="sans-serif" size="71">ממש מציק לי,
-מנדנד לי.</font>
+‫‏<font face="sans-serif" size="71">ממש מציק לי,‏‬
+‫‏מנדנד לי.</font>‏‬
 
 555
 00:29:33,071 --> 00:29:35,706
-<font face="sans-serif" size="71">זה בדיוק מה שאני מרגיש.</font>
+‫‏<font face="sans-serif" size="71">זה בדיוק מה שאני מרגיש.</font>‏‬
 
 556
 00:29:35,707 --> 00:29:38,509
-<font face="sans-serif" size="71">לא, אבא, אני סתם--
-לא יודע, גרמת לי</font>
+‫‏<font face="sans-serif" size="71">לא, אבא, אני סתם--‏‬
+‫‏לא יודע, גרמת לי</font>‏‬
 
 557
 00:29:38,510 --> 00:29:40,377
-<font face="sans-serif" size="71">להרגיש קצת אשם כי נדמה לי</font>
+‫‏<font face="sans-serif" size="71">להרגיש קצת אשם כי נדמה לי</font>‏‬
 
 558
 00:29:40,378 --> 00:29:42,446
-<font face="sans-serif" size="71">שאני בן גרוע או משהו,
-כי אני מרגיש שאין לי מושג</font>
+‫‏<font face="sans-serif" size="71">שאני בן גרוע או משהו,‏‬
+‫‏כי אני מרגיש שאין לי מושג</font>‏‬
 
 559
 00:29:42,447 --> 00:29:45,150
-<font face="sans-serif" size="71">מה קורה איתך.</font>
+‫‏<font face="sans-serif" size="71">מה קורה איתך.</font>‏‬
 
 560
 00:29:46,151 --> 00:29:48,819
-<font face="sans-serif" size="71">אתה וכריסטין בסדר?</font>
+‫‏<font face="sans-serif" size="71">אתה וכריסטין בסדר?</font>‏‬
 
 561
 00:29:48,820 --> 00:29:51,655
-<font face="sans-serif" size="71">כן, אנחנו, אמ...</font>
+‫‏<font face="sans-serif" size="71">כן, אנחנו, אמ...</font>‏‬
 
 562
 00:29:51,656 --> 00:29:54,424
-<font face="sans-serif" size="71">אנחנו יותר ובסדר.</font>
+‫‏<font face="sans-serif" size="71">אנחנו יותר ובסדר.</font>‏‬
 
 563
 00:29:54,425 --> 00:29:56,393
-<font face="sans-serif" size="71">ובכן, אתה יודע, אנחנו...</font>
+‫‏<font face="sans-serif" size="71">ובכן, אתה יודע, אנחנו...</font>‏‬
 
 564
 00:29:56,394 --> 00:29:59,496
-<font face="sans-serif" size="71">בוגרים יותר וחכמים יותר
-ואני לא יודע,</font>
+‫‏<font face="sans-serif" size="71">בוגרים יותר וחכמים יותר‏‬
+‫‏ואני לא יודע,</font>‏‬
 
 565
 00:29:59,497 --> 00:30:02,065
-<font face="sans-serif" size="71">אני חושב שאנחנו, אה,</font>
+‫‏<font face="sans-serif" size="71">אני חושב שאנחנו, אה,</font>‏‬
 
 566
 00:30:02,066 --> 00:30:06,203
-<font face="sans-serif" size="71">אני חושב שהבנו את העניין
-הפעם. כן.</font>
+‫‏<font face="sans-serif" size="71">אני חושב שהבנו את העניין‏‬
+‫‏הפעם. כן.</font>‏‬
 
 567
 00:30:06,204 --> 00:30:07,538
-<font face="sans-serif" size="71">למעשה,</font>
+‫‏<font face="sans-serif" size="71">למעשה,</font>‏‬
 
 568
 00:30:07,539 --> 00:30:09,540
-<font face="sans-serif" size="71">הקשר שלי עם קריקט
-הוא אחת הסיבות</font>
+‫‏<font face="sans-serif" size="71">הקשר שלי עם קריקט‏‬
+‫‏הוא אחת הסיבות</font>‏‬
 
 569
 00:30:09,541 --> 00:30:11,842
-<font face="sans-serif" size="71">שבגללן רציתי להגיע לכאן
-כדי לדבר איתך.</font>
+‫‏<font face="sans-serif" size="71">שבגללן רציתי להגיע לכאן‏‬
+‫‏כדי לדבר איתך.</font>‏‬
 
 570
 00:30:11,843 --> 00:30:14,011
-<font face="sans-serif" size="71">ממ.</font>
+‫‏<font face="sans-serif" size="71">ממ.</font>‏‬
 
 571
 00:30:14,012 --> 00:30:18,016
-<font face="sans-serif" size="71">איך תרגיש אם אבקש ממנה להינשא לי?</font>
+‫‏<font face="sans-serif" size="71">איך תרגיש אם אבקש ממנה להינשא לי?</font>‏‬
 
 572
 00:30:25,957 --> 00:30:28,392
-<font face="sans-serif" size="71">אני מופתע שאתה חושב
-על לבקש מכריסטין</font>
+‫‏<font face="sans-serif" size="71">אני מופתע שאתה חושב‏‬
+‫‏על לבקש מכריסטין</font>‏‬
 
 573
 00:30:28,393 --> 00:30:30,327
-<font face="sans-serif" size="71">להינשא לך שוב.</font>
+‫‏<font face="sans-serif" size="71">להינשא לך שוב.</font>‏‬
 
 574
 00:30:30,328 --> 00:30:33,497
-<font face="sans-serif" size="71">זו לא פעם ראשונה, אבל אני מקווה שזו האחרונה.</font>
+‫‏<font face="sans-serif" size="71">זו לא פעם ראשונה, אבל אני מקווה שזו האחרונה.</font>‏‬
 
 575
 00:30:33,498 --> 00:30:35,799
-<font face="sans-serif" size="71">אתם לא ביחד כל כך הרבה זמן.</font>
+‫‏<font face="sans-serif" size="71">אתם לא ביחד כל כך הרבה זמן.</font>‏‬
 
 576
 00:30:35,800 --> 00:30:38,502
-<font face="sans-serif" size="71">מספיק זמן כדי לדעת שהיא האחת שלי.</font>
+‫‏<font face="sans-serif" size="71">מספיק זמן כדי לדעת שהיא האחת שלי.</font>‏‬
 
 577
 00:30:38,503 --> 00:30:39,903
-<font face="sans-serif" size="71">היי, אתה יודע,</font>
+‫‏<font face="sans-serif" size="71">היי, אתה יודע,</font>‏‬
 
 578
 00:30:39,904 --> 00:30:42,506
-<font face="sans-serif" size="71">אני חושב שככל שאתה מתבגר,
-לוקח פחות זמן</font>
+‫‏<font face="sans-serif" size="71">אני חושב שככל שאתה מתבגר,‏‬
+‫‏לוקח פחות זמן</font>‏‬
 
 579
 00:30:42,507 --> 00:30:44,875
-<font face="sans-serif" size="71">לדעת מתי זה הדבר הנכון, ו...</font>
+‫‏<font face="sans-serif" size="71">לדעת מתי זה הדבר הנכון, ו...</font>‏‬
 
 580
 00:30:44,876 --> 00:30:47,445
-מה שיש לקריקט ולביני, ובכן...
+‫‏מה שיש לקריקט ולביני, ובכן...‏‬
 
 581
 00:30:48,980 --> 00:30:50,547
-<font face="sans-serif" size="71">אין דבר נכון מזה.</font>
+‫‏<font face="sans-serif" size="71">אין דבר נכון מזה.</font>‏‬
 
 582
 00:30:50,548 --> 00:30:52,983
-<font face="sans-serif" size="71">טוב, אם אתה חושב
-שאני אגיד לך לחכות</font>
+‫‏<font face="sans-serif" size="71">טוב, אם אתה חושב‏‬
+‫‏שאני אגיד לך לחכות</font>‏‬
 
 583
 00:30:52,984 --> 00:30:56,553
-<font face="sans-serif" size="71">או לבזבז עוד שנייה אחת
-בנפרד מהאישה שאתה אוהב,</font>
+‫‏<font face="sans-serif" size="71">או לבזבז עוד שנייה אחת‏‬
+‫‏בנפרד מהאישה שאתה אוהב,</font>‏‬
 
 584
 00:30:56,554 --> 00:31:00,457
-<font face="sans-serif" size="71">אמ, אני הולך להשאיר
-את זה לאמא.</font>
+‫‏<font face="sans-serif" size="71">אמ, אני הולך להשאיר‏‬
+‫‏את זה לאמא.</font>‏‬
 
 585
 00:31:00,458 --> 00:31:02,693
-<font face="sans-serif" size="71">ובכן, קיוויתי שאתה תבשר לה את החדשות.</font>
+‫‏<font face="sans-serif" size="71">ובכן, קיוויתי שאתה תבשר לה את החדשות.</font>‏‬
 
 586
 00:31:02,694 --> 00:31:04,361
-<font face="sans-serif" size="71">[שניהם צוחקים]</font>
+‫‏<font face="sans-serif" size="71">[שניהם צוחקים]</font>‏‬
 
 587
 00:31:04,362 --> 00:31:06,831
-<font face="sans-serif" size="71">א-אני צוחקת. זו הייתה בדיחה.</font>
+‫‏<font face="sans-serif" size="71">א-אני צוחקת. זו הייתה בדיחה.</font>‏‬
 
 588
 00:31:08,399 --> 00:31:10,033
-<font face="sans-serif" size="71">- הנה.
-- כן.</font>
+‫‏<font face="sans-serif" size="71">- הנה.‏‬
+‫‏- כן.</font>‏‬
 
 589
 00:31:10,034 --> 00:31:11,702
-<font face="sans-serif" size="71">כן. [צוחקת]</font>
+‫‏<font face="sans-serif" size="71">כן. [צוחקת]</font>‏‬
 
 590
 00:31:11,703 --> 00:31:13,871
-<font face="sans-serif" size="71">בדיחה גרועה, ברור.</font>
+‫‏<font face="sans-serif" size="71">בדיחה גרועה, ברור.</font>‏‬
 
 591
 00:31:14,839 --> 00:31:17,341
-<font face="sans-serif" size="71">טוב, מה את--
-מה את חושבת שאת יודעת?</font>
+‫‏<font face="sans-serif" size="71">טוב, מה את--‏‬
+‫‏מה את חושבת שאת יודעת?</font>‏‬
 
 592
 00:31:17,342 --> 00:31:19,477
-<font face="sans-serif" size="71">לא כל כך קשה לנחש.</font>
+‫‏<font face="sans-serif" size="71">לא כל כך קשה לנחש.</font>‏‬
 
 593
 00:31:20,745 --> 00:31:23,780
-<font face="sans-serif" size="71">תראה, א-אני לא רציתי
-להגיד את זה בקול רם ו--ו--</font>
+‫‏<font face="sans-serif" size="71">תראה, א-אני לא רציתי‏‬
+‫‏להגיד את זה בקול רם ו--ו--</font>‏‬
 
 594
 00:31:23,781 --> 00:31:26,516
-<font face="sans-serif" size="71">ורציתי שיהיה לך את האומץ
-להסתכל לי בעיניים</font>
+‫‏<font face="sans-serif" size="71">ורציתי שיהיה לך את האומץ‏‬
+‫‏להסתכל לי בעיניים</font>‏‬
 
 595
 00:31:26,517 --> 00:31:29,119
-<font face="sans-serif" size="71">ולהגיד לי מה עשית.</font>
+‫‏<font face="sans-serif" size="71">ולהגיד לי מה עשית.</font>‏‬
 
 596
 00:31:29,120 --> 00:31:31,021
-אבל הבהרת לחלוטין
-שזה לא עומד לקרות,
+‫‏אבל הבהרת לחלוטין‏‬
+‫‏שזה לא עומד לקרות,‏‬
 
 597
 00:31:31,022 --> 00:31:34,224
-<font face="sans-serif" size="71">שזה הולך לקרות, אז
-אני אגיד את זה במקומך.</font>
+‫‏<font face="sans-serif" size="71">שזה הולך לקרות, אז‏‬
+‫‏אני אגיד את זה במקומך.</font>‏‬
 
 598
 00:31:34,225 --> 00:31:36,593
-שתית יותר מדי.
-התחלת לחשוב על
+‫‏שתית יותר מדי.‏‬
+‫‏התחלת לחשוב על‏‬
 
 599
 00:31:36,594 --> 00:31:38,328
-<font face="sans-serif" size="71">כל הכאב שאיאן וורד גרם לך</font>
+‫‏<font face="sans-serif" size="71">כל הכאב שאיאן וורד גרם לך</font>‏‬
 
 600
 00:31:38,329 --> 00:31:39,830
-<font face="sans-serif" size="71">ועל כל האנשים שאתה אוהב,</font>
+‫‏<font face="sans-serif" size="71">ועל כל האנשים שאתה אוהב,</font>‏‬
 
 601
 00:31:39,831 --> 00:31:42,000
-<font face="sans-serif" size="71">ועשית משהו
-שאתה מתחרט עליו.</font>
+‫‏<font face="sans-serif" size="71">ועשית משהו‏‬
+‫‏שאתה מתחרט עליו.</font>‏‬
 
 602
 00:31:43,301 --> 00:31:45,469
-<font face="sans-serif" size="71">שכבת עם מישהו אחר.</font>
+‫‏<font face="sans-serif" size="71">שכבת עם מישהו אחר.</font>‏‬
 
 603
 00:31:45,470 --> 00:31:47,872
-<font face="sans-serif" size="71">בגדת בי.</font>
+‫‏<font face="sans-serif" size="71">בגדת בי.</font>‏‬
 
 604
 00:31:48,940 --> 00:31:51,908
-<font face="sans-serif" size="71">אה, אפילו עכשיו, אתה לא הולך
-לתת לי אישור או הכחשה--</font>
+‫‏<font face="sans-serif" size="71">אה, אפילו עכשיו, אתה לא הולך‏‬
+‫‏לתת לי אישור או הכחשה--</font>‏‬
 
 605
 00:31:51,909 --> 00:31:54,244
-<font face="sans-serif" size="71">אתה פשוט הולך להמשיך
-לסנן אותי?</font>
+‫‏<font face="sans-serif" size="71">אתה פשוט הולך להמשיך‏‬
+‫‏לסנן אותי?</font>‏‬
 
 606
 00:31:54,245 --> 00:31:56,179
-<font face="sans-serif" size="71">אמרתי לך שאני לא מדבר על זה.</font>
+‫‏<font face="sans-serif" size="71">אמרתי לך שאני לא מדבר על זה.</font>‏‬
 
 607
 00:31:56,180 --> 00:31:58,215
-<font face="sans-serif" size="71">תשמע, אני יודעת שאתה מלא רגשי אשמה,</font>
+‫‏<font face="sans-serif" size="71">תשמע, אני יודעת שאתה מלא רגשי אשמה,</font>‏‬
 
 608
 00:31:58,216 --> 00:32:00,752
-<font face="sans-serif" size="71">ואני יודעת שאתה--
-אתה חושב שלא אצליח לסלוח לך.</font>
+‫‏<font face="sans-serif" size="71">ואני יודעת שאתה--‏‬
+‫‏אתה חושב שלא אצליח לסלוח לך.</font>‏‬
 
 609
 00:32:02,186 --> 00:32:03,553
-<font face="sans-serif" size="71">לא הייתי מבקש ממך.</font>
+‫‏<font face="sans-serif" size="71">לא הייתי מבקש ממך.</font>‏‬
 
 610
 00:32:03,554 --> 00:32:07,357
-<font face="sans-serif" size="71">אתה לא חייב, כי כבר עשיתי את זה.</font>
+‫‏<font face="sans-serif" size="71">אתה לא חייב, כי כבר עשיתי את זה.</font>‏‬
 
 611
 00:32:07,358 --> 00:32:09,227
-<font face="sans-serif" size="71">טסה, את פשוט לא--</font>
+‫‏<font face="sans-serif" size="71">טסה, את פשוט לא--</font>‏‬
 
 612
 00:32:10,695 --> 00:32:12,629
-<font face="sans-serif" size="71">- את לא יודעת--
-- טוב, כל מה שחשוב</font>
+‫‏<font face="sans-serif" size="71">- את לא יודעת--‏‬
+‫‏- טוב, כל מה שחשוב</font>‏‬
 
 613
 00:32:12,630 --> 00:32:14,131
-<font face="sans-serif" size="71">זה מה שאני יודעת,</font>
+‫‏<font face="sans-serif" size="71">זה מה שאני יודעת,</font>‏‬
 
 614
 00:32:14,132 --> 00:32:17,034
-<font face="sans-serif" size="71">ומה שיש בינינו גדול יותר</font>
+‫‏<font face="sans-serif" size="71">ומה שיש בינינו גדול יותר</font>‏‬
 
 615
 00:32:17,035 --> 00:32:19,803
-<font face="sans-serif" size="71">מכל פגיעה שיש בך,</font>
+‫‏<font face="sans-serif" size="71">מכל פגיעה שיש בך,</font>‏‬
 
 616
 00:32:19,804 --> 00:32:22,573
-<font face="sans-serif" size="71">מכל פגיעה שנמצאת בינינו.</font>
+‫‏<font face="sans-serif" size="71">מכל פגיעה שנמצאת בינינו.</font>‏‬
 
 617
 00:32:24,475 --> 00:32:26,810
-<font face="sans-serif" size="71">אתה לא חייב להגיד לי</font>
+‫‏<font face="sans-serif" size="71">אתה לא חייב להגיד לי</font>‏‬
 
 618
 00:32:26,811 --> 00:32:28,579
-<font face="sans-serif" size="71">מה עשית.</font>
+‫‏<font face="sans-serif" size="71">מה עשית.</font>‏‬
 
 619
 00:32:29,847 --> 00:32:33,418
-<font face="sans-serif" size="71">אתה אפילו לא חייב לדבר איתי, אבל...</font>
+‫‏<font face="sans-serif" size="71">אתה אפילו לא חייב לדבר איתי, אבל...</font>‏‬
 
 620
 00:32:34,419 --> 00:32:36,620
-<font face="sans-serif" size="71">אני רוצה שתסתכל עלי</font>
+‫‏<font face="sans-serif" size="71">אני רוצה שתסתכל עלי</font>‏‬
 
 621
 00:32:36,621 --> 00:32:38,288
-<font face="sans-serif" size="71">ותראה אותי מחדש.</font>
+‫‏<font face="sans-serif" size="71">ותראה אותי מחדש.</font>‏‬
 
 622
 00:32:38,289 --> 00:32:42,225
-<font face="sans-serif" size="71">כי שכחת מי אני.</font>
+‫‏<font face="sans-serif" size="71">כי שכחת מי אני.</font>‏‬
 
 623
 00:32:42,226 --> 00:32:44,562
-<font face="sans-serif" size="71">אני האישה שאוהבת אותך.</font>
+‫‏<font face="sans-serif" size="71">אני האישה שאוהבת אותך.</font>‏‬
 
 624
 00:32:45,963 --> 00:32:48,098
-<font face="sans-serif" size="71">וזה אומר שאני הולכת
-להיות כאן בשבילך</font>
+‫‏<font face="sans-serif" size="71">וזה אומר שאני הולכת‏‬
+‫‏להיות כאן בשבילך</font>‏‬
 
 625
 00:32:48,099 --> 00:32:49,700
-<font face="sans-serif" size="71">לא משנה מה.</font>
+‫‏<font face="sans-serif" size="71">לא משנה מה.</font>‏‬
 
 626
 00:32:49,701 --> 00:32:52,703
-<font face="sans-serif" size="71">ואני כאן בשבילך ממש עכשיו.</font>
+‫‏<font face="sans-serif" size="71">ואני כאן בשבילך ממש עכשיו.</font>‏‬
 
 627
 00:32:52,704 --> 00:32:54,137
-<font face="sans-serif" size="71">ואתה צודק בדבר אחד.</font>
+‫‏<font face="sans-serif" size="71">ואתה צודק בדבר אחד.</font>‏‬
 
 628
 00:32:54,138 --> 00:32:56,907
-<font face="sans-serif" size="71">יש רק דרך אחת לעשות את זה,</font>
+‫‏<font face="sans-serif" size="71">יש רק דרך אחת לעשות את זה,</font>‏‬
 
 629
 00:32:56,908 --> 00:33:00,712
-<font face="sans-serif" size="71">אבל אתה פשוט טועה
-לגבי איזו דרך זו.</font>
+‫‏<font face="sans-serif" size="71">אבל אתה פשוט טועה‏‬
+‫‏לגבי איזו דרך זו.</font>‏‬
 
 630
 00:33:02,980 --> 00:33:05,315
-<font face="sans-serif" size="71">אתה פשוט חייב...</font>
+‫‏<font face="sans-serif" size="71">אתה פשוט חייב...</font>‏‬
 
 631
 00:33:05,316 --> 00:33:06,850
-<font face="sans-serif" size="71">להסתכל עלי.</font>
+‫‏<font face="sans-serif" size="71">להסתכל עלי.</font>‏‬
 
 632
 00:33:06,851 --> 00:33:10,387
-<font face="sans-serif" size="71">להסתכל לי בעיניים, טוב?</font>
+‫‏<font face="sans-serif" size="71">להסתכל לי בעיניים, טוב?</font>‏‬
 
 633
 00:33:10,388 --> 00:33:13,023
-<font face="sans-serif" size="71">ולעבור דרך ומעבר לכל הכאב</font>
+‫‏<font face="sans-serif" size="71">ולעבור דרך ומעבר לכל הכאב</font>‏‬
 
 634
 00:33:13,024 --> 00:33:15,660
-<font face="sans-serif" size="71">והדמעות ורגשי האשמה.</font>
+‫‏<font face="sans-serif" size="71">והדמעות ורגשי האשמה.</font>‏‬
 
 635
 00:33:16,794 --> 00:33:19,864
-<font face="sans-serif" size="71">ולדעת שיש רק דרך אחת קדימה.</font>
+‫‏<font face="sans-serif" size="71">ולדעת שיש רק דרך אחת קדימה.</font>‏‬
 
 636
 00:33:20,698 --> 00:33:23,333
-<font face="sans-serif" size="71">יש רק דרך אחת לעבור את זה,</font>
+‫‏<font face="sans-serif" size="71">יש רק דרך אחת לעבור את זה,</font>‏‬
 
 637
 00:33:23,334 --> 00:33:26,904
-<font face="sans-serif" size="71">וזה איתי לצידך.</font>
+‫‏<font face="sans-serif" size="71">וזה איתי לצידך.</font>‏‬
 
 638
 00:33:28,573 --> 00:33:29,974
-<font face="sans-serif" size="71">טוב?</font>
+‫‏<font face="sans-serif" size="71">טוב?</font>‏‬
 
 639
 00:33:42,854 --> 00:33:44,888
-<font face="sans-serif" size="71">[שאיפת אוויר]</font>
+‫‏<font face="sans-serif" size="71">[שאיפת אוויר]</font>‏‬
 
 640
 00:33:44,889 --> 00:33:49,226
-<font face="sans-serif" size="71">הלוואי שיכולתי לעשות
-את זה איתך.</font>
+‫‏<font face="sans-serif" size="71">הלוואי שיכולתי לעשות‏‬
+‫‏את זה איתך.</font>‏‬
 
 641
 00:33:49,227 --> 00:33:51,028
-<font face="sans-serif" size="71">אני באמת, באמת רוצה.</font>
+‫‏<font face="sans-serif" size="71">אני באמת, באמת רוצה.</font>‏‬
 
 642
 00:33:52,430 --> 00:33:56,000
-<font face="sans-serif" size="71">זה פשוט שזה לא פשוט
-כמו סטוץ חד-פעמי.</font>
+‫‏<font face="sans-serif" size="71">זה פשוט שזה לא פשוט‏‬
+‫‏כמו סטוץ חד-פעמי.</font>‏‬
 
 643
 00:33:57,368 --> 00:33:58,869
-<font face="sans-serif" size="71">סלחת על זה פעם אחת.</font>
+‫‏<font face="sans-serif" size="71">סלחת על זה פעם אחת.</font>‏‬
 
 644
 00:33:58,870 --> 00:34:00,737
-<font face="sans-serif" size="71">והייתי סולחת על זה שוב.</font>
+‫‏<font face="sans-serif" size="71">והייתי סולחת על זה שוב.</font>‏‬
 
 645
 00:34:00,738 --> 00:34:03,608
-<font face="sans-serif" size="71">מה שעשיתי בלילה ההוא
-שנעדרתי, זה פשוט...</font>
+‫‏<font face="sans-serif" size="71">מה שעשיתי בלילה ההוא‏‬
+‫‏שנעדרתי, זה פשוט...</font>‏‬
 
 646
 00:34:05,042 --> 00:34:06,810
-<font face="sans-serif" size="71">זה כל כך הרבה יותר גרוע.</font>
+‫‏<font face="sans-serif" size="71">זה כל כך הרבה יותר גרוע.</font>‏‬
 
 647
 00:34:06,811 --> 00:34:08,412
-<font face="sans-serif" size="71">מריה.</font>
+‫‏<font face="sans-serif" size="71">מריה.</font>‏‬
 
 648
 00:34:08,413 --> 00:34:11,816
-<font face="sans-serif" size="71">אני מצטערת, אני מצטערת. זו הדרך שבה זה חייב להיות.</font>
+‫‏<font face="sans-serif" size="71">אני מצטערת, אני מצטערת. זו הדרך שבה זה חייב להיות.</font>‏‬
 
 649
 00:34:22,260 --> 00:34:24,061
-<font face="sans-serif" size="71">[שניהם מצחקקים]</font>
+‫‏<font face="sans-serif" size="71">[שניהם מצחקקים]</font>‏‬
 
 650
 00:34:25,897 --> 00:34:29,433
-<font face="sans-serif" size="71">זה מטורף.
-אני כמעט מרגיש אשמה.</font>
+‫‏<font face="sans-serif" size="71">זה מטורף.‏‬
+‫‏אני כמעט מרגיש אשמה.</font>‏‬
 
 651
 00:34:29,434 --> 00:34:31,234
-<font face="sans-serif" size="71">כן? בקשר למה?</font>
+‫‏<font face="sans-serif" size="71">כן? בקשר למה?</font>‏‬
 
 652
 00:34:31,235 --> 00:34:34,771
-<font face="sans-serif" size="71">הייתה סכנה
-למתקפת זומבים,</font>
+‫‏<font face="sans-serif" size="71">הייתה סכנה‏‬
+‫‏למתקפת זומבים,</font>‏‬
 
 653
 00:34:34,772 --> 00:34:37,107
-<font face="sans-serif" size="71">ולא ברחנו מכאן
-כדי להציל את קונור.</font>
+‫‏<font face="sans-serif" size="71">ולא ברחנו מכאן‏‬
+‫‏כדי להציל את קונור.</font>‏‬
 
 654
 00:34:37,108 --> 00:34:39,342
-<font face="sans-serif" size="71">טוב, אם היית רואה איך
-הבן שלנו נלחם במתים-חיים,</font>
+‫‏<font face="sans-serif" size="71">טוב, אם היית רואה איך‏‬
+‫‏הבן שלנו נלחם במתים-חיים,</font>‏‬
 
 655
 00:34:39,343 --> 00:34:41,011
-<font face="sans-serif" size="71">לא היית דואגת.</font>
+‫‏<font face="sans-serif" size="71">לא היית דואגת.</font>‏‬
 
 656
 00:34:41,012 --> 00:34:43,847
-<font face="sans-serif" size="71">- כן?
-- כן, בואי נגיד ככה</font>
+‫‏<font face="sans-serif" size="71">- כן?‏‬
+‫‏- כן, בואי נגיד ככה</font>‏‬
 
 657
 00:34:43,848 --> 00:34:45,615
-<font face="sans-serif" size="71">שהעולם בידיים בטוחות.</font>
+‫‏<font face="sans-serif" size="71">שהעולם בידיים בטוחות.</font>‏‬
 
 658
 00:34:45,616 --> 00:34:48,285
-<font face="sans-serif" size="71">טוב. אז... ממ.</font>
+‫‏<font face="sans-serif" size="71">טוב. אז... ממ.</font>‏‬
 
 659
 00:34:48,286 --> 00:34:50,854
-<font face="sans-serif" size="71">אני יכול לתת לך לחבק אותי
-עוד יותר חזק?</font>
+‫‏<font face="sans-serif" size="71">אני יכול לתת לך לחבק אותי‏‬
+‫‏עוד יותר חזק?</font>‏‬
 
 660
 00:34:50,855 --> 00:34:52,789
-<font face="sans-serif" size="71">- רק תנסי לברוח.
-- [ צוחקת ]</font>
+‫‏<font face="sans-serif" size="71">- רק תנסי לברוח.‏‬
+‫‏- [ צוחקת ]</font>‏‬
 
 661
 00:34:52,790 --> 00:34:55,193
-<font face="sans-serif" size="71">תנסי.</font>
+‫‏<font face="sans-serif" size="71">תנסי.</font>‏‬
 
 662
 00:34:59,130 --> 00:35:02,266
-<font face="sans-serif" size="71">קונור הולך להיות בסדר,
-נכון?</font>
+‫‏<font face="sans-serif" size="71">קונור הולך להיות בסדר,‏‬
+‫‏נכון?</font>‏‬
 
 663
 00:35:02,967 --> 00:35:04,701
-<font face="sans-serif" size="71">הוא יהיה.</font>
+‫‏<font face="sans-serif" size="71">הוא יהיה.</font>‏‬
 
 664
 00:35:04,702 --> 00:35:06,838
-<font face="sans-serif" size="71">וגם אנחנו.</font>
+‫‏<font face="sans-serif" size="71">וגם אנחנו.</font>‏‬
 
 665
 00:35:09,707 --> 00:35:12,275
-<font face="sans-serif" size="71">לא משנה מה יקרה
-עם ויקטור?</font>
+‫‏<font face="sans-serif" size="71">לא משנה מה יקרה‏‬
+‫‏עם ויקטור?</font>‏‬
 
 666
 00:35:12,276 --> 00:35:14,411
-<font face="sans-serif" size="71">אנחנו נסתדר.</font>
+‫‏<font face="sans-serif" size="71">אנחנו נסתדר.</font>‏‬
 
 667
 00:35:14,412 --> 00:35:16,481
-<font face="sans-serif" size="71">ביחד.</font>
+‫‏<font face="sans-serif" size="71">ביחד.</font>‏‬
 
 668
 00:35:27,125 --> 00:35:28,959
-<font face="sans-serif" size="71">היי, אמ,</font>
+‫‏<font face="sans-serif" size="71">היי, אמ,</font>‏‬
 
 669
 00:35:28,960 --> 00:35:31,094
-<font face="sans-serif" size="71">אני חושב שאני אגש
-לבדוק מה שלומה של טסה.</font>
+‫‏<font face="sans-serif" size="71">אני חושב שאני אגש‏‬
+‫‏לבדוק מה שלומה של טסה.</font>‏‬
 
 670
 00:35:31,095 --> 00:35:34,931
-<font face="sans-serif" size="71">כן, נראה שמישהי שם
-יכולה להשתמש בחבר.</font>
+‫‏<font face="sans-serif" size="71">כן, נראה שמישהי שם‏‬
+‫‏יכולה להשתמש בחבר.</font>‏‬
 
 671
 00:35:34,932 --> 00:35:36,366
-<font face="sans-serif" size="71">ממ.</font>
+‫‏<font face="sans-serif" size="71">ממ.</font>‏‬
 
 672
 00:35:36,367 --> 00:35:38,736
-<font face="sans-serif" size="71">- אמ, אבא...
-- כן?</font>
+‫‏<font face="sans-serif" size="71">- אמ, אבא...‏‬
+‫‏- כן?</font>‏‬
 
 673
 00:35:39,737 --> 00:35:41,439
-<font face="sans-serif" size="71">תודה שהקשבת.</font>
+‫‏<font face="sans-serif" size="71">תודה שהקשבת.</font>‏‬
 
 674
 00:35:42,340 --> 00:35:44,241
-<font face="sans-serif" size="71">בכל עת.</font>
+‫‏<font face="sans-serif" size="71">בכל עת.</font>‏‬
 
 675
 00:35:44,242 --> 00:35:46,309
-<font face="sans-serif" size="71">ומזל טוב
-על החדשות שלך.</font>
+‫‏<font face="sans-serif" size="71">ומזל טוב‏‬
+‫‏על החדשות שלך.</font>‏‬
 
 676
 00:35:46,310 --> 00:35:48,678
-<font face="sans-serif" size="71">אה, קריקט עוד לא
-אמרה כן.</font>
+‫‏<font face="sans-serif" size="71">אה, קריקט עוד לא‏‬
+‫‏אמרה כן.</font>‏‬
 
 677
 00:35:48,679 --> 00:35:51,748
-<font face="sans-serif" size="71">כן, טוב, נו. היא תגיד.
-אתה האיש שלה.</font>
+‫‏<font face="sans-serif" size="71">כן, טוב, נו. היא תגיד.‏‬
+‫‏אתה האיש שלה.</font>‏‬
 
 678
 00:35:51,749 --> 00:35:53,818
-<font face="sans-serif" size="71">- טוב. אוהב אותך.
-- ממ-הם.</font>
+‫‏<font face="sans-serif" size="71">- טוב. אוהב אותך.‏‬
+‫‏- ממ-הם.</font>‏‬
 
 679
 00:35:57,889 --> 00:36:00,925
-<font face="sans-serif" size="71">היי. את בסדר?</font>
+‫‏<font face="sans-serif" size="71">היי. את בסדר?</font>‏‬
 
 680
 00:36:06,397 --> 00:36:09,566
-<font face="sans-serif" size="71">אמ, את יודעת, אם את
-רוצה לדבר, אני כאן.</font>
+‫‏<font face="sans-serif" size="71">אמ, את יודעת, אם את‏‬
+‫‏רוצה לדבר, אני כאן.</font>‏‬
 
 681
 00:36:09,567 --> 00:36:11,768
-<font face="sans-serif" size="71">אני יכול להקשיב.</font>
+‫‏<font face="sans-serif" size="71">אני יכול להקשיב.</font>‏‬
 
 682
 00:36:11,769 --> 00:36:14,971
-<font face="sans-serif" size="71">אה, דניאל, אני, אה...</font>
+‫‏<font face="sans-serif" size="71">אה, דניאל, אני, אה...</font>‏‬
 
 683
 00:36:14,972 --> 00:36:18,542
-<font face="sans-serif" size="71">אני ממש לא חושבת שאני יכולה
-לדבר על זה כרגע.</font>
+‫‏<font face="sans-serif" size="71">אני ממש לא חושבת שאני יכולה‏‬
+‫‏לדבר על זה כרגע.</font>‏‬
 
 684
 00:36:18,543 --> 00:36:20,944
-<font face="sans-serif" size="71">את רוצה שאתן לך
-קצת מרחב?</font>
+‫‏<font face="sans-serif" size="71">את רוצה שאתן לך‏‬
+‫‏קצת מרחב?</font>‏‬
 
 685
 00:36:20,945 --> 00:36:23,380
-<font face="sans-serif" size="71">אה, רגע.</font>
+‫‏<font face="sans-serif" size="71">אה, רגע.</font>‏‬
 
 686
 00:36:23,381 --> 00:36:25,416
-<font face="sans-serif" size="71">דניאל: אה...</font>
+‫‏<font face="sans-serif" size="71">דניאל: אה...</font>‏‬
 
 687
 00:36:53,611 --> 00:36:56,346
-<font face="sans-serif" size="71">{\an8}כתוביות הופקו על ידי
-לוס אנג'לס דיסטריביושן
-אנד ברודקאסטינג, בע"מ.</font>
+‫‏<font face="sans-serif" size="71">{\an8}כתוביות הופקו על ידי‏‬
+‫‏לוס אנג'לס דיסטריביושן‏‬
+‫‏אנד ברודקאסטינג, בע"מ.</font>‏‬
 
 688
 00:36:56,347 --> 00:36:59,349
-<font face="sans-serif" size="71">{\an8}הכתוביות באדיבות
-בל דראמטיק סריאל קומפני,</font>
+‫‏<font face="sans-serif" size="71">{\an8}הכתוביות באדיבות‏‬
+‫‏בל דראמטיק סריאל קומפני,</font>‏‬
 
 689
 00:36:59,350 --> 00:37:02,352
-<font face="sans-serif" size="71">{\an8}סוני פיקצ'רס טלוויזיה
-וסי-בי-אס, בע"מ.</font>
+‫‏<font face="sans-serif" size="71">{\an8}סוני פיקצ'רס טלוויזיה‏‬
+‫‏וסי-בי-אס, בע"מ.</font>‏‬
 
 690
 00:37:02,353 --> 00:37:05,323
-<font face="sans-serif" size="71">{\an8}<i>הצטרפו אלינו שוב ל-"צעירים חסרי מנוח".</i></font>
+‫‏<font face="sans-serif" size="71">{\an8}<i>הצטרפו אלינו שוב ל-"צעירים חסרי מנוח".</i></font>‏‬
