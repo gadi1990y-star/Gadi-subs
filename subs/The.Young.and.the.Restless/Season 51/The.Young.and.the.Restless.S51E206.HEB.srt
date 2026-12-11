@@ -200,203 +200,203 @@
 
 51
 00:01:15,508 --> 00:01:17,210
-want to talk about?
+{'en': 'want to talk about?', 'he': 'רוצה לדבר על זה?'}
 
 52
 00:01:17,277 --> 00:01:18,344
->> Devon: All right.
+{'en': '>> Devon: All right.', 'he': '>> דבון: טוב מאוד.'}
 
 53
 00:01:18,411 --> 00:01:19,212
-I wanted to
+{'en': 'I wanted to', 'he': 'רציתי'}
 
 54
 00:01:19,279 --> 00:01:21,114
-talk to you about Abby.
+{'en': 'talk to you about Abby.', 'he': 'לדבר איתך על אבוני.'}
 
 55
 00:01:21,181 --> 00:01:22,248
->> Victor: She all right?
+{'en': '>> Victor: She all right?', 'he': '>> ויקטור: היא בסדר?'}
 
 56
 00:01:22,315 --> 00:01:23,316
->> Devon: She's fine.
+{'en': ">> Devon: She's fine.", 'he': '>> דבון: היא בסדר גמור.'}
 
 57
 00:01:23,383 --> 00:01:25,752
-She's, uh, she's more than fine.
+{'en': "She's, uh, she's more than fine.", 'he': 'היא, אה, היא יותר בסדר גמור.'}
 
 58
 00:01:25,819 --> 00:01:27,454
-I...
+{'en': 'I...', 'he': 'אני...'}
 
 59
 00:01:27,520 --> 00:01:29,489
-I kind of got a little ahead
+{'en': 'I kind of got a little ahead', 'he': 'קצת רצתי'}
 
 60
 00:01:29,556 --> 00:01:31,458
-of myself yesterday,
+{'en': 'of myself yesterday,', 'he': 'עצמי אתמול,'}
 
 61
 00:01:31,524 --> 00:01:33,927
-and I asked her to marry me,
+{'en': 'and I asked her to marry me,', 'he': 'והצעתי לה להתחתן איתי,'}
 
 62
 00:01:33,993 --> 00:01:36,095
-and she said yes.
+{'en': 'and she said yes.', 'he': 'והיא אמרה כן.'}
 
 63
 00:01:36,162 --> 00:01:38,131
-But I realized that I obviously
+{'en': 'But I realized that I obviously', 'he': 'אבל הבנתי שכמובן'}
 
 64
 00:01:38,198 --> 00:01:39,132
-did that without speaking
+{'en': 'did that without speaking', 'he': 'עשיתי את זה בלי לדבר'}
 
 65
 00:01:39,199 --> 00:01:41,301
-to you first, and I wanted to
+{'en': 'to you first, and I wanted to', 'he': 'איתך קודם, ורציתי'}
 
 66
 00:01:41,367 --> 00:01:43,603
-just come here and make sure
+{'en': 'just come here and make sure', 'he': 'פשוט לבוא לכאן ולוודא'}
 
 67
 00:01:43,670 --> 00:01:46,206
-you were all right with it.
+{'en': 'you were all right with it.', 'he': 'שזה בסדר מבחינתך.'}
 
 68
 00:01:46,272 --> 00:01:49,375
->> Victor: Well, I'll be damned.
+{'en': ">> Victor: Well, I'll be damned.", 'he': '>> ויקטור: ובכן, אני הייתי הלום.'}
 
 69
 00:01:49,442 --> 00:01:50,810
->> Abby: Mom. Hi.
+{'en': '>> Abby: Mom. Hi.', 'he': '>> אבי: אמא. היי.'}
 
 70
 00:01:50,877 --> 00:01:52,045
-How are you?
+{'en': 'How are you?', 'he': 'מה שלומך?'}
 
 71
 00:01:52,111 --> 00:01:52,846
-How are things?
+{'en': 'How are things?', 'he': 'איך הדברים?'}
 
 72
 00:01:52,912 --> 00:01:53,713
-I've been so concerned
+{'en': "I've been so concerned", 'he': 'הייתי כל כך מודאגת'}
 
 73
 00:01:53,780 --> 00:01:54,647
-since I've been back.
+{'en': "since I've been back.", 'he': 'מאז שחזרתי.'}
 
 74
 00:01:54,714 --> 00:01:55,548
->> Ashley: Oh, honey, don't
+{'en': ">> Ashley: Oh, honey, don't", 'he': '>> אשלי: או, מתוקה, אל'}
 
 75
 00:01:55,615 --> 00:01:56,382
-worry about me.
+{'en': 'worry about me.', 'he': 'תדאגי בקשר אלי.'}
 
 76
 00:01:56,449 --> 00:01:57,250
-I'm in good hands.
+{'en': "I'm in good hands.", 'he': 'אני בידיים טובות.'}
 
 77
 00:01:57,317 --> 00:01:58,218
-You know that.
+{'en': 'You know that.', 'he': 'את יודעת את זה.'}
 
 78
 00:01:58,284 --> 00:01:59,652
-I think I'm making progress.
+{'en': "I think I'm making progress.", 'he': 'אני חושבת שאני עושה התקדמות.'}
 
 79
 00:01:59,719 --> 00:02:00,720
-You know, I'm starting
+{'en': "You know, I'm starting", 'he': 'את יודעת, אני מתחילה'}
 
 80
 00:02:00,787 --> 00:02:02,322
-to get a handle on my life.
+{'en': 'to get a handle on my life.', 'he': 'להשתלט על החיים שלי.'}
 
 81
 00:02:02,388 --> 00:02:03,356
->> Abby: Well, I'm sure
+{'en': ">> Abby: Well, I'm sure", 'he': '>> אבי: ובכן, אני בטוחה'}
 
 82
 00:02:03,423 --> 00:02:04,691
-that hasn't been easy,
+{'en': "that hasn't been easy,", 'he': 'שזה לא היה קל,'}
 
 83
 00:02:04,757 --> 00:02:06,259
-but progress is good, right?
+{'en': 'but progress is good, right?', 'he': 'אבל התקדמות זה טוב, נכון?'}
 
 84
 00:02:06,326 --> 00:02:08,194
->> Ashley: Definitely.
+{'en': '>> Ashley: Definitely.', 'he': '>> אשלי: בהחלט.'}
 
 85
 00:02:08,261 --> 00:02:09,229
-I think people have
+{'en': 'I think people have', 'he': 'אני חושבת שאנשים'}
 
 86
 00:02:09,295 --> 00:02:10,230
-stopped looking for signs
+{'en': 'stopped looking for signs', 'he': 'הפסיקו לחפש סימנים'}
 
 87
 00:02:10,296 --> 00:02:11,397
-that I'm not quite myself.
+{'en': "that I'm not quite myself.", 'he': 'שאני לא בדיוק עצמי.'}
 
 88
 00:02:11,464 --> 00:02:12,665
->> Abby: I hope I haven't
+{'en': ">> Abby: I hope I haven't", 'he': '>> אבי: אני מקווה שלא'}
 
 89
 00:02:12,732 --> 00:02:13,600
-been doing that.
+{'en': 'been doing that.', 'he': 'עשיתי את זה.'}
 
 90
 00:02:13,666 --> 00:02:14,534
-And if I have,
+{'en': 'And if I have,', 'he': 'ואם כן,'}
 
 91
 00:02:14,601 --> 00:02:15,335
-please forgive me.
+{'en': 'please forgive me.', 'he': 'אנא סלחי לי.'}
 
 92
 00:02:15,401 --> 00:02:16,536
-It's just...
+{'en': "It's just...", 'he': 'זה פשוט...'}
 
 93
 00:02:16,603 --> 00:02:18,238
-Well, it's so unusual to think
+{'en': "Well, it's so unusual to think", 'he': 'ובכן, זה כל כך יוצא דופן לחשוב'}
 
 94
 00:02:18,304 --> 00:02:19,906
-that my mom that I've known
+{'en': "that my mom that I've known", 'he': 'שאמא שלי שהכרתי'}
 
 95
 00:02:19,973 --> 00:02:22,475
-my entire life could be...
+{'en': 'my entire life could be...', 'he': 'כל חיי יכולה להיות...'}
 
 96
 00:02:22,542 --> 00:02:24,010
-someone else.
+{'en': 'someone else.', 'he': 'מישהי אחרת.'}
 
 97
 00:02:24,077 --> 00:02:24,978
->> Ashley: I know.
+{'en': '>> Ashley: I know.', 'he': '>> אשלי: אני יודעת.'}
 
 98
 00:02:25,044 --> 00:02:25,845
-It's really hard
+{'en': "It's really hard", 'he': 'זה ממש קשה'}
 
 99
 00:02:25,912 --> 00:02:27,714
-to understand, and even more
+{'en': 'to understand, and even more', 'he': 'להבנה, ואפילו יותר'}
 
 100
 00:02:27,780 --> 00:02:28,982
-difficult to accept.
+{'en': 'difficult to accept.', 'he': 'קשה לקבל.'}
 
 101
 00:02:29,048 --> 00:02:30,283
@@ -664,7 +664,7 @@ difficult to accept.
 
 167
 00:04:45,318 --> 00:04:47,020
-ובכן, אני מניח ששإ
+{'en': 'Well, I suppose Harrison', 'he': 'ובכן, אני מניח שהריסון'}
 
 168
 00:04:47,086 --> 00:04:48,154
@@ -704,99 +704,99 @@ difficult to accept.
 
 177
 00:04:59,065 --> 00:05:00,033
-the Tuileries Gardens.
+{'en': 'the Tuileries Gardens.', 'he': 'גני טווילרי.'}
 
 178
 00:05:00,099 --> 00:05:00,933
-You can take an actual
+{'en': 'You can take an actual', 'he': 'אתה יכול לקחת ממש'}
 
 179
 00:05:01,000 --> 00:05:02,101
-boat ride on the Seine,
+{'en': 'boat ride on the Seine,', 'he': 'שיט בסירה על הסן,'}
 
 180
 00:05:02,168 --> 00:05:03,169
-maybe even take a day trip
+{'en': 'maybe even take a day trip', 'he': 'אולי אפילו לקחת טיול יומי'}
 
 181
 00:05:03,236 --> 00:05:04,137
-to Versailles.
+{'en': 'to Versailles.', 'he': 'לוורסאי.'}
 
 182
 00:05:04,203 --> 00:05:05,371
-I bet Harrison would get a kick
+{'en': 'I bet Harrison would get a kick', 'he': 'אני מתערב שהריסון היה נהנה'}
 
 183
 00:05:05,438 --> 00:05:06,472
-out of seeing where the kings
+{'en': 'out of seeing where the kings', 'he': 'מ לראות איפה המלכים'}
 
 184
 00:05:06,539 --> 00:05:07,440
-and queens lived.
+{'en': 'and queens lived.', 'he': 'והמלכות חיו.'}
 
 185
 00:05:07,507 --> 00:05:10,576
-Oh, then there's the Louvre.
+{'en': "Oh, then there's the Louvre.", 'he': 'אה, ואז יש את הלובר.'}
 
 186
 00:05:10,643 --> 00:05:11,744
-Do you think he's too young
+{'en': "Do you think he's too young", 'he': 'אתה חושב שהוא צעיר מדי'}
 
 187
 00:05:11,811 --> 00:05:12,945
-to appreciate the Mona Lisa?
+{'en': 'to appreciate the Mona Lisa?', 'he': 'כדי להעריך את המונה ליזה?'}
 
 188
 00:05:13,012 --> 00:05:15,081
->> Claire: No, I think Harrison
+{'en': '>> Claire: No, I think Harrison', 'he': '>> קלייר: לא, אני חושבת שהריסון'}
 
 189
 00:05:15,148 --> 00:05:16,416
-already has a keen appreciation
+{'en': 'already has a keen appreciation', 'he': 'כבר יש לו הערכה רבה'}
 
 190
 00:05:16,482 --> 00:05:17,950
-for the arts.
+{'en': 'for the arts.', 'he': 'לאמנות.'}
 
 191
 00:05:18,017 --> 00:05:19,552
->> Kyle: Okay, I'll set up
+{'en': ">> Kyle: Okay, I'll set up", 'he': '>> קייל: בסדר, אני אסדר'}
 
 192
 00:05:19,619 --> 00:05:20,920
-a tour guide while I'm at work.
+{'en': "a tour guide while I'm at work.", 'he': 'מדריך טיולים בזמן שאני בעבודה.'}
 
 193
 00:05:20,987 --> 00:05:22,055
-And don't worry,
+{'en': "And don't worry,", 'he': 'ואל תדאגי,'}
 
 194
 00:05:22,121 --> 00:05:23,356
-since it's your first time in
+{'en': "since it's your first time in", 'he': 'מכיוון שזו הפעם הראשונה שלך ב'}
 
 195
 00:05:23,423 --> 00:05:24,824
-Paris, you won't have to be on
+{'en': "Paris, you won't have to be on", 'he': 'פריז, לא תצטרכי להיות ב'}
 
 196
 00:05:24,891 --> 00:05:26,025
-call 24/7. You'll have plenty
+{'en': "call 24/7. You'll have plenty", 'he': 'כוננות מסביב שעון. יהיה לך המון'}
 
 197
 00:05:26,092 --> 00:05:27,093
-of time to do the things
+{'en': 'of time to do the things', 'he': 'זמן לעשות את הדברים'}
 
 198
 00:05:27,160 --> 00:05:28,161
-that you want to do too.
+{'en': 'that you want to do too.', 'he': 'שאת רוצה לעשות גם.'}
 
 199
 00:05:28,227 --> 00:05:30,296
->> Claire: Uh, when? Won't you
+{'en': ">> Claire: Uh, when? Won't you", 'he': '>> קלייר: אה, מתי? אתה לא'}
 
 200
 00:05:30,363 --> 00:05:31,531
-be working most of the time?
+{'en': 'be working most of the time?', 'he': 'תעבוד רוב הזמן?'}
 
 201
 00:05:31,597 --> 00:05:32,799
@@ -828,7 +828,7 @@ be working most of the time?
 
 208
 00:05:40,606 --> 00:05:41,641
-ואני בטוח שגם האריسون
+{'en': "And I'm sure Harrison", 'he': 'ואני בטוחה שהריסון'}
 
 209
 00:05:41,708 --> 00:05:42,642
@@ -888,7 +888,7 @@ be working most of the time?
 
 223
 00:06:04,831 --> 00:06:07,200
-אבל אני חוששת שהאריسون
+{'en': "but I'm afraid that Harrison", 'he': 'אבל אני חוששת שהריסון'}
 
 224
 00:06:07,266 --> 00:06:09,736
@@ -956,47 +956,47 @@ be working most of the time?
 
 240
 00:06:38,131 --> 00:06:40,566
->> Abby: Right, but...
+{'en': '>> Abby: Right, but...', 'he': '>> אבי: נכון, אבל...'}
 
 241
 00:06:40,633 --> 00:06:41,567
->> Ashley: Did something happen
+{'en': '>> Ashley: Did something happen', 'he': '>> אשלי: קרה משהו'}
 
 242
 00:06:41,634 --> 00:06:42,468
-that I'm not aware of?
+{'en': "that I'm not aware of?", 'he': 'שאני לא מודעת אליו?'}
 
 243
 00:06:42,535 --> 00:06:43,503
-I mean, I know I've been
+{'en': "I mean, I know I've been", 'he': 'כלומר, אני יודעת שהייתי'}
 
 244
 00:06:43,569 --> 00:06:44,370
-a little preoccupied with
+{'en': 'a little preoccupied with', 'he': 'קצת טרודה בגלל'}
 
 245
 00:06:44,437 --> 00:06:45,438
-everything going on with me, so.
+{'en': 'everything going on with me, so.', 'he': 'כל מה שקורה איתי, אז.'}
 
 246
 00:06:45,505 --> 00:06:47,406
->> Abby: No, Mom, I...
+{'en': '>> Abby: No, Mom, I...', 'he': '>> אבי: לא, אמא, אני...'}
 
 247
 00:06:47,473 --> 00:06:50,443
-Our relationship is great. Uh...
+{'en': 'Our relationship is great. Uh...', 'he': 'המערכת יחסים שלנו מצוינת. אה...'}
 
 248
 00:06:50,510 --> 00:06:52,211
-Besides a few changes at
+{'en': 'Besides a few changes at', 'he': 'חוץ מכמה שינויים ב'}
 
 249
 00:06:52,278 --> 00:06:54,180
-Chancellor-Winters, Devon
+{'en': 'Chancellor-Winters, Devon', 'he': 'צנסלור-וינטרס, דבון'}
 
 250
 00:06:54,247 --> 00:06:56,115
-and I are tighter than ever.
+{'en': 'and I are tighter than ever.', 'he': 'ואני קרובים מתמיד.'}
 
 251
 00:06:56,182 --> 00:06:57,416
@@ -1024,7 +1024,7 @@ and I are tighter than ever.
 
 257
 00:07:03,523 --> 00:07:04,657
-להكي, אני חושבת
+{'en': '>> Abby: To be honest, I think', 'he': '>> אבי: לומר את האמת, אני חושבת'}
 
 258
 00:07:04,724 --> 00:07:05,892
@@ -1040,7 +1040,7 @@ and I are tighter than ever.
 
 261
 00:07:08,327 --> 00:07:09,228
-תעצری רגע.
+{'en': 'stop right there.', 'he': 'תעצרי בדיוק שם.'}
 
 262
 00:07:09,295 --> 00:07:10,863
@@ -1056,7 +1056,7 @@ and I are tighter than ever.
 
 265
 00:07:13,933 --> 00:07:15,635
-ראی, זה בדיוק העניין.
+{'en': ">> Abby: See, that's just it.", 'he': '>> אבי: ראי, זה בדיוק העניין.'}
 
 266
 00:07:15,701 --> 00:07:17,336
@@ -1184,7 +1184,7 @@ and I are tighter than ever.
 
 297
 00:08:00,479 --> 00:08:01,514
-שאם דבון ואני נתחתن,
+{'en': 'that if Devon and I get', 'he': 'שאם דבון ואני נתחתן,'}
 
 298
 00:08:01,581 --> 00:08:03,649
@@ -1236,167 +1236,167 @@ and I are tighter than ever.
 
 310
 00:08:26,873 --> 00:08:27,807
-I can't imagine why
+{'en': "I can't imagine why", 'he': 'אני לא יכולה לדמיין למה'}
 
 311
 00:08:27,874 --> 00:08:28,774
-you wouldn't.
+{'en': "you wouldn't.", 'he': 'לא תעשי את זה.'}
 
 312
 00:08:28,841 --> 00:08:29,876
->> Victor: You know,
+{'en': '>> Victor: You know,', 'he': '>> ויקטור: את יודעת,'}
 
 313
 00:08:29,942 --> 00:08:33,012
-I gotta tell you...
+{'en': 'I gotta tell you...', 'he': 'אני חייב לומר לך...'}
 
 314
 00:08:33,079 --> 00:08:34,347
-a daughter's engagement
+{'en': "a daughter's engagement", 'he': 'אירוסין של בת'}
 
 315
 00:08:34,413 --> 00:08:37,617
-to another guy,
+{'en': 'to another guy,', 'he': 'לבחור אחר,'}
 
 316
 00:08:37,683 --> 00:08:38,851
-that's quite a milestone
+{'en': "that's quite a milestone", 'he': 'זה ציון דרך די משמעותי'}
 
 317
 00:08:38,918 --> 00:08:40,119
-in a father's life, you know?
+{'en': "in a father's life, you know?", 'he': 'בחייו של אב, את יודעת?'}
 
 318
 00:08:40,186 --> 00:08:41,187
->> Devon: Of course.
+{'en': '>> Devon: Of course.', 'he': '>> דבון: כמובן.'}
 
 319
 00:08:41,254 --> 00:08:42,288
->> Victor: Especially if it's
+{'en': ">> Victor: Especially if it's", 'he': '>> ויקטור: במיוחד אם זו'}
 
 320
 00:08:42,355 --> 00:08:43,022
-not her first engagement.
+{'en': 'not her first engagement.', 'he': 'לא האירוסין הראשונים שלה.'}
 
 321
 00:08:43,089 --> 00:08:44,090
-This is the second time
+{'en': 'This is the second time', 'he': 'זו הפעם השנייה'}
 
 322
 00:08:44,156 --> 00:08:45,091
-around for her.
+{'en': 'around for her.', 'he': 'בצד שלה.'}
 
 323
 00:08:45,157 --> 00:08:46,359
->> Devon: And let me assure you,
+{'en': '>> Devon: And let me assure you,', 'he': '>> דבון: ותן לי להבטיח לך,'}
 
 324
 00:08:46,425 --> 00:08:47,693
-it will be the last time.
+{'en': 'it will be the last time.', 'he': 'זו תהיה הפעם האחרונה.'}
 
 325
 00:08:47,760 --> 00:08:49,161
->> Victor: I'm glad to hear you
+{'en': ">> Victor: I'm glad to hear you", 'he': '>> ויקטור: אני שמח לשמוע אותך'}
 
 326
 00:08:49,228 --> 00:08:51,530
-say that.
+{'en': 'say that.', 'he': 'אומר את זה.'}
 
 327
 00:08:51,597 --> 00:08:52,665
->> Devon: So, does this mean
+{'en': '>> Devon: So, does this mean', 'he': '>> דבון: אז, האם זה אומר'}
 
 328
 00:08:52,732 --> 00:08:53,799
-that you do approve?
+{'en': 'that you do approve?', 'he': 'שאתה כן מאשר?'}
 
 329
 00:08:53,866 --> 00:08:56,469
-[ Victor laughing ]
+{'en': '[ Victor laughing ]', 'he': '[ ויקטור צוחק ]'}
 
 330
 00:08:56,535 --> 00:08:57,937
->> Victor: Do you honestly think
+{'en': '>> Victor: Do you honestly think', 'he': '>> ויקטור: אתה באמת חושב'}
 
 331
 00:08:58,004 --> 00:08:59,171
-you wouldn't have heard from me
+{'en': "you wouldn't have heard from me", 'he': 'שלא היית שומע ממני'}
 
 332
 00:08:59,238 --> 00:09:02,942
-if I hadn't approved, huh?
+{'en': "if I hadn't approved, huh?", 'he': 'אם לא הייתי מאשר, אה?'}
 
 333
 00:09:03,009 --> 00:09:05,311
-You know...
+{'en': 'You know...', 'he': 'אתה יודע...'}
 
 334
 00:09:05,378 --> 00:09:06,913
-what impresses me more than
+{'en': 'what impresses me more than', 'he': 'מה שמרשים אותי יותר מכל דבר'}
 
 335
 00:09:06,979 --> 00:09:07,947
-anything is the fact
+{'en': 'anything is the fact', 'he': 'הוא העובדה'}
 
 336
 00:09:08,014 --> 00:09:09,782
-that you came to me personally,
+{'en': 'that you came to me personally,', 'he': 'שבאת אליי באופן אישי,'}
 
 337
 00:09:09,849 --> 00:09:12,318
-and you told me, all right?
+{'en': 'and you told me, all right?', 'he': 'ואמרת לי, בסדר?'}
 
 338
 00:09:12,385 --> 00:09:13,853
-That proves what a man
+{'en': 'That proves what a man', 'he': 'זה מוכיח איזה גבר'}
 
 339
 00:09:13,920 --> 00:09:14,587
-you have become.
+{'en': 'you have become.', 'he': 'הפכת להיות.'}
 
 340
 00:09:14,654 --> 00:09:17,056
-Your father, my friend,
+{'en': 'Your father, my friend,', 'he': 'אבא שלך, חבר שלי,'}
 
 341
 00:09:17,123 --> 00:09:19,692
-Neil Winters, would be proud
+{'en': 'Neil Winters, would be proud', 'he': 'ניל וינטרס, היה גאה'}
 
 342
 00:09:19,759 --> 00:09:21,327
-of what you have become.
+{'en': 'of what you have become.', 'he': 'במה שהפכת להיות.'}
 
 343
 00:09:21,394 --> 00:09:22,895
-Come here.
+{'en': 'Come here.', 'he': 'בוא לכאן.'}
 
 344
 00:09:22,962 --> 00:09:24,430
->> Devon: Mr. Newman,
+{'en': '>> Devon: Mr. Newman,', 'he': '>> דבון: מר ניומן,'}
 
 345
 00:09:24,497 --> 00:09:26,132
-thank you so much.
+{'en': 'thank you so much.', 'he': 'תודה רבה לך.'}
 
 346
 00:09:26,198 --> 00:09:28,701
-It means the world to me.
+{'en': 'It means the world to me.', 'he': 'זה אומר בשבילי עולם ומלואו.'}
 
 347
 00:09:28,768 --> 00:09:29,602
->> Victor: Welcome to
+{'en': '>> Victor: Welcome to', 'he': '>> ויקטור: ברוך הבא'}
 
 348
 00:09:29,669 --> 00:09:31,137
-the family, you hear?
+{'en': 'the family, you hear?', 'he': 'למשפחה, אתה שומע?'}
 
 349
 00:09:31,203 --> 00:09:32,305
->> Devon: Thank you.
+{'en': '>> Devon: Thank you.', 'he': '>> דבון: תודה.'}
 
 350
 00:09:32,371 --> 00:09:33,339
->> Kyle: What are you talking
+{'en': '>> Kyle: What are you talking', 'he': '>> קייל: על מה אתה מדבר'}
 
 351
 00:09:33,406 --> 00:09:34,040
@@ -1404,11 +1404,11 @@ the family, you hear?
 
 352
 00:09:34,106 --> 00:09:35,541
-התכסיס הקטן שלך לעצור אותي
+{'en': 'Your little ploy to stop me', 'he': 'התכסיס הקטן שלך לעצור אותי'}
 
 353
 00:09:35,608 --> 00:09:36,542
-מלקחת את האריسون
+{'en': 'from taking Harrison', 'he': 'מלקחת את האריسون'}
 
 354
 00:09:36,609 --> 00:09:37,443
@@ -1456,7 +1456,7 @@ the family, you hear?
 
 365
 00:09:51,691 --> 00:09:52,792
-שאני לא יכול לקחת את האריسون איתי?
+{'en': "I can't take Harrison with me?", 'he': 'ששאני לא יכול לקחת את האריسون איתי?'}
 
 366
 00:09:52,858 --> 00:09:53,893
@@ -1528,7 +1528,7 @@ the family, you hear?
 
 383
 00:10:16,148 --> 00:10:17,616
-ורציתי לקחת את הבן שלי איתي.
+{'en': 'wanted to take my son with me.', 'he': 'ורציתי לקחת את הבן שלי איתי.'}
 
 384
 00:10:17,683 --> 00:10:18,851
@@ -1540,7 +1540,7 @@ the family, you hear?
 
 386
 00:10:19,819 --> 00:10:21,253
-לגרור את האריسون איתך
+{'en': 'Dragging Harrison along', 'he': 'לגרור את האריسون איתך'}
 
 387
 00:10:21,320 --> 00:10:22,888
@@ -1596,7 +1596,7 @@ the family, you hear?
 
 400
 00:10:39,472 --> 00:10:41,240
-אין נסיעות בשביל האריسون.
+{'en': 'No travel for Harrison.', 'he': 'אין נסיעות בשביל האריسون.'}
 
 401
 00:10:41,307 --> 00:10:42,475
@@ -1680,7 +1680,7 @@ the family, you hear?
 
 421
 00:11:14,607 --> 00:11:17,543
-והבלתי פוסק שלך באודרה ובקלير.
+{'en': 'distrust of Audra and Claire.', 'he': 'והחוסר אמון שלך באודרה ובקלייר.'}
 
 422
 00:11:26,252 --> 00:11:27,219
@@ -1812,7 +1812,7 @@ the family, you hear?
 
 454
 00:12:07,593 --> 00:12:08,627
-להולlywood, להפוך למוגולית
+{'en': 'Hollywood now, become a movie', 'he': 'להוליווד עכשיו, להפוך למוגול סרטים'}
 
 455
 00:12:08,694 --> 00:12:10,062
@@ -1956,7 +1956,7 @@ the family, you hear?
 
 490
 00:13:01,447 --> 00:13:03,082
-אני מקווה שאתה מכיר אותي
+{'en': 'Are you coming back to Paris or?', 'he': 'אתה חוזר לפריז או?'}
 
 491
 00:13:03,149 --> 00:13:04,717
@@ -2036,7 +2036,7 @@ the family, you hear?
 
 510
 00:13:36,715 --> 00:13:38,551
-שבאjust לכאן כדי להגיד, אה,
+{'en': 'you just came here to say, uh,', 'he': 'באת לכאן סתם כדי להגיד, אה,'}
 
 511
 00:13:38,617 --> 00:13:39,518
@@ -2148,55 +2148,55 @@ the family, you hear?
 
 538
 00:14:16,822 --> 00:14:17,957
-what Abby says.
+{'en': 'what Abby says.', 'he': 'מה שאבי אומרת.'}
 
 539
 00:14:18,023 --> 00:14:19,258
-And we're gonna hold off on
+{'en': "And we're gonna hold off on", 'he': 'ואנחנו הולכים להמתין עם'}
 
 540
 00:14:19,325 --> 00:14:20,292
-making any wedding plans
+{'en': 'making any wedding plans', 'he': 'לעשות תוכניות חתונה כלשהן'}
 
 541
 00:14:20,359 --> 00:14:21,393
-until we know for sure when
+{'en': 'until we know for sure when', 'he': 'עד שנבער בוודאות מתי'}
 
 542
 00:14:21,460 --> 00:14:22,094
-Ashley's gonna come home.
+{'en': "Ashley's gonna come home.", 'he': 'אשלי הולכת לחזור הביתה.'}
 
 543
 00:14:22,161 --> 00:14:23,762
->> Victor: Of course.
+{'en': '>> Victor: Of course.', 'he': '>> ויקטור: כמובן.'}
 
 544
 00:14:23,829 --> 00:14:25,030
->> Devon: I have to tell you,
+{'en': '>> Devon: I have to tell you,', 'he': '>> דבון: אני חייב להגיד לך,'}
 
 545
 00:14:25,097 --> 00:14:27,099
-I'm-- I'm starting to get
+{'en': "I'm-- I'm starting to get", 'he': 'אני-- אני מתחיל'}
 
 546
 00:14:27,166 --> 00:14:28,000
-a little concerned myself,
+{'en': 'a little concerned myself,', 'he': 'להיות מודאג בעצמי מעט,'}
 
 547
 00:14:28,067 --> 00:14:29,034
-and I would love to get
+{'en': 'and I would love to get', 'he': 'והייתי שמח לקבל'}
 
 548
 00:14:29,101 --> 00:14:29,969
-your take on the whole
+{'en': 'your take on the whole', 'he': 'את דעתך על כל'}
 
 549
 00:14:30,035 --> 00:14:31,136
-situation with Ashley.
+{'en': 'situation with Ashley.', 'he': 'המצב עם אשלי.'}
 
 550
 00:14:31,203 --> 00:14:32,438
->> Victor: But I don't know
+{'en': ">> Victor: But I don't know", 'he': '>> ויקטור: אבל אני לא יודע'}
 
 551
 00:14:32,504 --> 00:14:33,906
@@ -2220,7 +2220,7 @@ situation with Ashley.
 
 556
 00:14:39,211 --> 00:14:42,081
-I think I'm just trying to
+{'en': "I think I'm just trying to", 'he': 'אני חושב שאני סתם מנסה'}
 
 557
 00:14:42,147 --> 00:14:44,817
@@ -2280,7 +2280,7 @@ I think I'm just trying to
 
 571
 00:15:01,967 --> 00:15:02,735
-there's something
+{'en': "there's something", 'he': 'יש כאן משהו'}
 
 572
 00:15:02,801 --> 00:15:04,770
@@ -2296,7 +2296,7 @@ there's something
 
 575
 00:15:08,007 --> 00:15:08,941
->> Victor: You know, Ashley's
+{'en': ">> Victor: You know, Ashley's", 'he': '>> ויקטור: אתה יודע, אשלי היא'}
 
 576
 00:15:09,008 --> 00:15:09,975
@@ -2308,7 +2308,7 @@ there's something
 
 578
 00:15:10,876 --> 00:15:12,811
->> Victor: She's Abby's mother.
+{'en': ">> Victor: She's Abby's mother.", 'he': '>> ויקטור: היא אמא של אבי.'}
 
 579
 00:15:12,878 --> 00:15:15,881
@@ -2336,7 +2336,7 @@ there's something
 
 585
 00:15:25,491 --> 00:15:26,759
->> Victor: Meaning...
+{'en': '>> Victor: Meaning...', 'he': '>> ויקטור: כלומר...'}
 
 586
 00:15:26,825 --> 00:15:29,762
@@ -2356,7 +2356,7 @@ there's something
 
 590
 00:15:36,869 --> 00:15:38,170
->> Claire: Actually, Harrison
+{'en': '>> Claire: Actually, Harrison', 'he': '>> קלייר: בעצם, האריسون'}
 
 591
 00:15:38,237 --> 00:15:40,239
@@ -2400,203 +2400,203 @@ there's something
 
 601
 00:15:54,787 --> 00:15:56,455
-case there's any raised voices?
+{'en': "case there's any raised voices?", 'he': 'במקרה שיהיו קולות מורמים?'}
 
 602
 00:15:56,522 --> 00:15:57,656
-Kyle tends to
+{'en': 'Kyle tends to', 'he': 'קייל נוטה'}
 
 603
 00:15:57,723 --> 00:15:59,124
-yell when he gets upset.
+{'en': 'yell when he gets upset.', 'he': 'לצעוק כשהוא מתעצבן.'}
 
 604
 00:16:03,662 --> 00:16:05,197
-You didn't actually think
+{'en': "You didn't actually think", 'he': 'לא באמת חשבת'}
 
 605
 00:16:05,264 --> 00:16:06,965
-that I would sit back and do
+{'en': 'that I would sit back and do', 'he': 'שאני אשב בחיבוק ידיים ואעשה'}
 
 606
 00:16:07,032 --> 00:16:08,901
-nothing while you ran off to
+{'en': 'nothing while you ran off to', 'he': 'כלום בזמן שאתה ברחת'}
 
 607
 00:16:08,967 --> 00:16:11,270
-Europe with my son, did you?
+{'en': 'Europe with my son, did you?', 'he': 'לאירופה עם הבן שלי, נכון?'}
 
 608
 00:16:11,337 --> 00:16:13,972
-Everything that I'm doing is for
+{'en': "Everything that I'm doing is for", 'he': 'כל מה שאני עושה הוא בשביל'}
 
 609
 00:16:14,039 --> 00:16:16,842
-one reason and one reason only,
+{'en': 'one reason and one reason only,', 'he': 'סיבה אחת ויחידה בלבד,'}
 
 610
 00:16:16,909 --> 00:16:17,810
-and that is to protect
+{'en': 'and that is to protect', 'he': 'וזאת כדי להגן על'}
 
 611
 00:16:17,876 --> 00:16:18,844
-Harrison at all costs.
+{'en': 'Harrison at all costs.', 'he': 'האריسون בכל מחיר.'}
 
 612
 00:16:18,911 --> 00:16:20,145
->> Kyle: From what?
+{'en': '>> Kyle: From what?', 'he': '>> קייל: ממה?'}
 
 613
 00:16:20,212 --> 00:16:21,213
-Me?
+{'en': 'Me?', 'he': 'ממני?'}
 
 614
 00:16:25,317 --> 00:16:26,352
-Or are you just trying
+{'en': 'Or are you just trying', 'he': 'או שאת סתם מנסה'}
 
 615
 00:16:26,418 --> 00:16:27,519
-to make sure he doesn't have
+{'en': "to make sure he doesn't have", 'he': 'לוודא שלא יהיו לו'}
 
 616
 00:16:27,586 --> 00:16:28,887
-affection for, or is friends
+{'en': 'affection for, or is friends', 'he': 'רגשות חיבה, או חברות'}
 
 617
 00:16:28,954 --> 00:16:30,055
-with, any other woman
+{'en': 'with, any other woman', 'he': 'עם, שום אישה אחרת'}
 
 618
 00:16:30,122 --> 00:16:32,224
-who isn't you?
+{'en': "who isn't you?", 'he': 'שהיא לא את?'}
 
 619
 00:16:32,291 --> 00:16:34,360
-Are you really that insecure?
+{'en': 'Are you really that insecure?', 'he': 'את עד כדי כך חסרת ביטחון?'}
 
 620
 00:16:40,332 --> 00:16:41,300
->> Traci: I--
+{'en': '>> Traci: I--', 'he': '>> טרייסי: אני--'}
 
 621
 00:16:41,367 --> 00:16:43,102
-I've just fallen in love
+{'en': "I've just fallen in love", 'he': 'פשוט התאהבתי'}
 
 622
 00:16:43,168 --> 00:16:44,470
-with this place, Alan.
+{'en': 'with this place, Alan.', 'he': 'במקום הזה, אלן.'}
 
 623
 00:16:44,536 --> 00:16:46,004
-It's meant so many different
+{'en': "It's meant so many different", 'he': 'זה היה כל כך הרבה דברים'}
 
 624
 00:16:46,071 --> 00:16:46,872
-things to us these
+{'en': 'things to us these', 'he': 'שונים בשבילינו ב'}
 
 625
 00:16:46,939 --> 00:16:47,573
-last weeks, hasn't it?
+{'en': "last weeks, hasn't it?", 'he': 'שבועות האחרונים, נכון?'}
 
 626
 00:16:47,639 --> 00:16:49,742
->> Alan: That it has.
+{'en': '>> Alan: That it has.', 'he': '>> אלן: בהחלט כן.'}
 
 627
 00:16:49,808 --> 00:16:51,110
->> Traci: It's the place
+{'en': ">> Traci: It's the place", 'he': '>> טרייסי: זה המקום'}
 
 628
 00:16:51,176 --> 00:16:52,344
-that it all started.
+{'en': 'that it all started.', 'he': 'שהכל התחיל בו.'}
 
 629
 00:16:52,411 --> 00:16:53,445
-Everything started falling
+{'en': 'Everything started falling', 'he': 'הכל התחיל להסתדר'}
 
 630
 00:16:53,512 --> 00:16:54,480
-into place about what
+{'en': 'into place about what', 'he': 'במקום בקשר למה ש'}
 
 631
 00:16:54,546 --> 00:16:55,314
-happened to Ashley.
+{'en': 'happened to Ashley.', 'he': 'קרה לאשלי.'}
 
 632
 00:16:55,381 --> 00:16:56,482
->> Alan: And my brother.
+{'en': '>> Alan: And my brother.', 'he': '>> אלן: וגם אחי.'}
 
 633
 00:16:56,548 --> 00:16:57,516
->> Traci: Yes.
+{'en': '>> Traci: Yes.', 'he': '>> טרייסי: כן.'}
 
 634
 00:16:57,583 --> 00:16:59,118
-Uh, sorry.
+{'en': 'Uh, sorry.', 'he': 'אה, סליחה.'}
 
 635
 00:16:59,184 --> 00:17:00,252
-I didn't mean to bring up
+{'en': "I didn't mean to bring up", 'he': 'לא התכוונתי להעלות'}
 
 636
 00:17:00,319 --> 00:17:00,919
-difficult memories.
+{'en': 'difficult memories.', 'he': 'זיכרונות קשים.'}
 
 637
 00:17:00,986 --> 00:17:02,121
->> Alan: Oh, no, not at all.
+{'en': '>> Alan: Oh, no, not at all.', 'he': '>> אלן: או, לא, בכלל לא.'}
 
 638
 00:17:02,187 --> 00:17:04,323
-Being here has helped me
+{'en': 'Being here has helped me', 'he': 'השהייה כאן עזרה לי'}
 
 639
 00:17:04,390 --> 00:17:06,992
-process my guilt around Martin,
+לעבד את רגשי האשמה שלי לגבי מרטין,
 
 640
 00:17:07,059 --> 00:17:09,795
-and it's mainly thanks to you.
+וזה בעיקר הודות לך.
 
 641
 00:17:09,862 --> 00:17:11,029
->> Traci: No, I don't get
+>> טרייסי: לא, לא מגיע לי
 
 642
 00:17:11,096 --> 00:17:11,930
-credit for that.
+קרדיט על זה.
 
 643
 00:17:11,997 --> 00:17:13,165
->> Alan: What? Of course you do.
+>> אלן: מה? בוודאי שכן.
 
 644
 00:17:13,232 --> 00:17:16,001
-You help me, you know,
+את עוזרת לי, אתה יודע,
 
 645
 00:17:16,068 --> 00:17:17,903
-deal with my feelings of guilt
+להתמודד עם רגשי האשמה שלי
 
 646
 00:17:17,970 --> 00:17:19,605
-around where Martin ended up,
+לגבי מה שקרה עם מרטין בסוף,
 
 647
 00:17:19,671 --> 00:17:22,141
-and, uh, well,
+ואה, ובכן,
 
 648
 00:17:22,207 --> 00:17:23,542
-you helped me get closure.
+עזרת לי לסגור מעגל.
 
 649
 00:17:23,609 --> 00:17:24,710
->> Traci: Well, the way
+>> טרייסי: ובכן, כפי
 
 650
 00:17:24,777 --> 00:17:26,812
-I see it, you did all of that.
+שאני רואה את זה, את כל זה עשית בעצמך.
 
 651
 00:17:26,879 --> 00:17:28,647
@@ -2628,175 +2628,175 @@ I see it, you did all of that.
 
 658
 00:17:39,024 --> 00:17:39,958
-Brighter side, indeed.
+צדדים בהירים, אכן.
 
 659
 00:17:40,025 --> 00:17:40,959
-And the beginning of
+והתחלה של
 
 660
 00:17:41,026 --> 00:17:43,295
-many good times together.
+הרבה זמנים טובים ביחד.
 
 661
 00:17:43,362 --> 00:17:44,530
->> Alan: Speaking of which,
+>> אלן: ודבר אל עניין,
 
 662
 00:17:44,596 --> 00:17:45,697
-when are we going to continue
+מתי אנחנו הולכים להמשיך
 
 663
 00:17:45,764 --> 00:17:46,565
-those good times?
+את הזמנים הטובים האלה?
 
 664
 00:17:46,632 --> 00:17:48,267
-How long will you, uh, be in LA?
+כמה זמן תהיי, אה, בלוס אנג'לס?
 
 665
 00:17:48,333 --> 00:17:51,203
->> Traci: Oh, it's hard to say.
+>> טרייסי: אה, קשה לומר.
 
 666
 00:17:51,270 --> 00:17:53,105
-Uh, I'm guessing maybe a week?
+אה, אני מנחשת שאולי שבוע?
 
 667
 00:17:53,172 --> 00:17:55,140
-And then I want to stop
+ואז אני רוצה לעצור
 
 668
 00:17:55,207 --> 00:17:56,742
-home first before I come back.
+בבית קודם לפני שאני חורגת.
 
 669
 00:17:56,809 --> 00:17:58,043
-I-- I want to stop in
+אני-- אני רוצה לעצור
 
 670
 00:17:58,110 --> 00:17:58,977
-Genoa City and see Jack.
+בג'נואה סיטי ולראות את ג'ק.
 
 671
 00:17:59,044 --> 00:18:00,279
-He's having some problems
+יש לו כמה בעיות
 
 672
 00:18:00,345 --> 00:18:01,580
-in his family and with Jabot.
+במשפחה שלו ועם ז'אבו.
 
 673
 00:18:01,647 --> 00:18:02,648
-I just want to see him
+אני רק רוצה לראות אותו
 
 674
 00:18:02,714 --> 00:18:03,949
-face to face.
+פנים אל פנים.
 
 675
 00:18:04,016 --> 00:18:05,184
-How about you?
+מה איתך?
 
 676
 00:18:05,250 --> 00:18:06,351
-Do you have any plans?
+יש לך תוכניות כלשהן?
 
 677
 00:18:06,418 --> 00:18:08,086
->> Alan: Uh, well, I had some
+>> אלן: אה, ובכן, היו לי כמה
 
 678
 00:18:08,153 --> 00:18:09,955
-speaking engagements lined up.
+הרצאות מתוכננות.
 
 679
 00:18:10,022 --> 00:18:11,256
->> Traci: Really? Well,
+>> טרייסי: באמת? ובכן,
 
 680
 00:18:11,323 --> 00:18:12,758
-that's fantastic. When? Where?
+זה פנומנלי. מתי? איפה?
 
 681
 00:18:12,825 --> 00:18:14,059
-Is there any chance I could get
+יש סיכוי כלשהו שאוכל לחזור
 
 682
 00:18:14,126 --> 00:18:15,127
-back in time to see you?
+בזמן כדי לראות אותך?
 
 683
 00:18:15,194 --> 00:18:16,161
->> Alan: I have
+>> אלן: ביטלתי
 
 684
 00:18:16,228 --> 00:18:17,729
-canceled them, so.
+אותן, אז.
 
 685
 00:18:17,796 --> 00:18:20,299
->> Traci: What? Why?
+>> טרייסי: מה? למה?
 
 686
 00:18:20,365 --> 00:18:21,967
->> Alan: I-- I wanted to spend
+>> אלן: אני-- רציתי לבלות
 
 687
 00:18:22,034 --> 00:18:23,569
-time with you.
+זמן איתך.
 
 688
 00:18:25,838 --> 00:18:26,872
->> Ashley: Oh, honey, I wish
+>> אשלי: אה, מתוקה, הלוואי
 
 689
 00:18:26,939 --> 00:18:28,073
-I could be there with you just
+שיכולתי להיות שם איתך רק
 
 690
 00:18:28,140 --> 00:18:29,007
-to help you chase away
+כדי לעזור לך לגרש
 
 691
 00:18:29,074 --> 00:18:30,275
-all your doubts and fears.
+את כל הספקות והפחדים שלך.
 
 692
 00:18:30,342 --> 00:18:31,643
->> Abby: Me, too.
+>> אבי: גם אני.
 
 693
 00:18:31,710 --> 00:18:33,078
-You know, I'm just, I'm worried
+את יודעת, אני פשוט, אני דואגת
 
 694
 00:18:33,145 --> 00:18:34,146
-that I'm making the wrong
+שאני מקבלת את ההחלטה
 
 695
 00:18:34,213 --> 00:18:35,614
-decision, again.
+השגויה, שוב.
 
 696
 00:18:35,681 --> 00:18:36,748
->> Ashley: It's unrealistic
+>> אשלי: זה לא ריאלי
 
 697
 00:18:36,815 --> 00:18:38,183
-to have expectations that
+לצפות ציפיות
 
 698
 00:18:38,250 --> 00:18:39,117
-you're never gonna hurt
+שאת לעולם לא תפגעי
 
 699
 00:18:39,184 --> 00:18:39,885
-your partner.
+בבן הזוג שלך.
 
 700
 00:18:39,952 --> 00:18:40,786
-It's a part of life.
+זה חלק מהחיים.
 
 701
 00:18:40,853 --> 00:18:41,720
@@ -2972,31 +2972,31 @@ It's a part of life.
 
 744
 00:19:45,684 --> 00:19:46,418
-this really important
+הזמן החשוב הזה
 
 745
 00:19:46,485 --> 00:19:47,219
-time of your life.
+באמת בחיים שלך.
 
 746
 00:19:47,286 --> 00:19:48,420
->> Abby: Well, that's not
+>> אבי: ובכן, זו לא
 
 747
 00:19:48,487 --> 00:19:49,855
-how I see it.
+הדרך שבה אני רואה את זה.
 
 748
 00:19:49,922 --> 00:19:50,989
-I feel like
+אני מרגישה
 
 749
 00:19:51,056 --> 00:19:53,458
-I finally have my mom back.
+שסוף סוף יש לי את אמא שלי בחזרה.
 
 750
 00:19:53,525 --> 00:19:56,128
-And even though you're not here,
+וגם למרות שאת לא כאן,
 
 751
 00:19:56,194 --> 00:19:58,130
@@ -3052,7 +3052,7 @@ And even though you're not here,
 
 764
 00:20:25,991 --> 00:20:27,426
-אה, אז עכשיו את מאשיمة אותי
+{'en': ">> Kyle: Oh, so now you're", 'he': '>> קייל: אה, אז עכשיו את מאשימה אותי'}
 
 765
 00:20:27,492 --> 00:20:28,493
@@ -3068,135 +3068,135 @@ And even though you're not here,
 
 768
 00:20:30,862 --> 00:20:32,664
->> Summer: Just be honest about
+>> סאמר: פשוט תהיה כנה לגבי
 
 769
 00:20:32,731 --> 00:20:33,899
-why you're doing this, Kyle.
+למה אתה עושה את זה, קייל.
 
 770
 00:20:33,966 --> 00:20:35,267
-You want to take Harrison
+אתה רוצה לקחת את האריסון
 
 771
 00:20:35,334 --> 00:20:36,535
-away just to get to me.
+משם רק כדי להגיע אליי.
 
 772
 00:20:36,602 --> 00:20:37,569
->> Kyle: No, thi-- this isn't
+>> קייל: לא, ז-- זה לא
 
 773
 00:20:37,636 --> 00:20:38,804
-about you, Summer.
+קשור אליך, סאמר.
 
 774
 00:20:38,870 --> 00:20:40,238
->> Summer: Oh, no?
+>> סאמר: אה, לא?
 
 775
 00:20:40,305 --> 00:20:41,607
-What's it about, then?
+על מה זה קשור, אם כך?
 
 776
 00:20:41,673 --> 00:20:42,641
-Is it about
+האם זה קשור
 
 777
 00:20:42,708 --> 00:20:44,543
-taking Claire to Paris?
+{'en': 'taking Claire to Paris?', 'he': 'לקחת את קלייר לפריז?'}
 
 778
 00:20:44,610 --> 00:20:46,278
-'Cause has she ever been
+כי האם היא אי פעם הייתה
 
 779
 00:20:46,345 --> 00:20:47,446
-out of the country?
+מחוץ למדינה?
 
 780
 00:20:47,512 --> 00:20:48,580
-Does she know the city?
+האם היא מכירה את העיר?
 
 781
 00:20:48,647 --> 00:20:51,416
-Does she speak the language?
+האם היא דוברת את השפה?
 
 782
 00:20:51,483 --> 00:20:52,751
-Yeah, I didn't think so.
+כן, לא חשבתי כך.
 
 783
 00:20:52,818 --> 00:20:54,252
-And yet you want her to be
+ובכל זאת אתה רוצה שהיא תהיה
 
 784
 00:20:54,319 --> 00:20:55,754
-responsible for Harrison
+אחראית על האריסון
 
 785
 00:20:55,821 --> 00:20:57,489
-while you're out gallivanting
+בזמן שאתה מסתובב לך
 
 786
 00:20:57,556 --> 00:20:58,390
-with your business partner?
+עם השותפה העסקית שלך?
 
 787
 00:20:58,457 --> 00:20:59,725
->> Kyle: Oh, come on, now you're
+>> קייל: אה, נו באמת, עכשיו אתה
 
 788
 00:20:59,791 --> 00:21:00,692
-just being unreasonable
+פשוט לא הגיוני
 
 789
 00:21:00,759 --> 00:21:01,426
-and petty.
+וקטנוני.
 
 790
 00:21:01,493 --> 00:21:02,427
->> Summer: No, you're being
+>> סאמר: לא, אתה לא הגיוני,
 
 791
 00:21:02,494 --> 00:21:03,662
-unreasonable, expecting me to
+שמצפה ממני
 
 792
 00:21:03,729 --> 00:21:05,163
-just smile and wave bye while
+פשוט לחייך ולשלוח שלום בזמן
 
 793
 00:21:05,230 --> 00:21:06,565
-you take Harrison off
+שאתה לוקח את האריסון
 
 794
 00:21:06,632 --> 00:21:07,633
-with two women I don't trust.
+עם שתי נשים שאני לא סומכת עליהן.
 
 795
 00:21:07,699 --> 00:21:09,134
->> Kyle: Okay. What-- what about
+>> קייל: בסדר. מה-- מה לגבי
 
 796
 00:21:09,201 --> 00:21:09,868
-what you're doing?
+מה שאת עושה?
 
 797
 00:21:09,935 --> 00:21:12,037
-First, you demand sole custody
+קודם כל, את דורשת משמורת בלעדית
 
 798
 00:21:12,104 --> 00:21:13,905
-of a child that is
+על ילד שהוא
 
 799
 00:21:13,972 --> 00:21:15,207
-not biologically yours.
+לא שלך ביולוגית.
 
 800
 00:21:15,273 --> 00:21:17,109
-Then, you're doing everything
+אחר כך, את עושה הכל
 
 801
 00:21:17,175 --> 00:21:19,745
@@ -3248,7 +3248,7 @@ Then, you're doing everything
 
 813
 00:21:30,989 --> 00:21:32,190
-היינו נעדרים بالكاد
+>> קייל: היינו נעדרים בקושי
 
 814
 00:21:32,257 --> 00:21:33,025
@@ -3424,7 +3424,7 @@ Then, you're doing everything
 
 857
 00:22:33,351 --> 00:22:34,920
-העובדות לציدي.
+{'en': 'I have the facts on my side.', 'he': 'העובדות לצידי.'}
 
 858
 00:22:34,986 --> 00:22:36,188
@@ -3440,31 +3440,31 @@ Then, you're doing everything
 
 861
 00:22:37,989 --> 00:22:39,191
-You're not the only one who has
+את לא היחידה שיש לה
 
 862
 00:22:39,257 --> 00:22:42,961
-a lawyer who can fight dirty.
+עורך דין שיודע להילחם מלוכלך.
 
 863
 00:22:43,028 --> 00:22:44,463
-Jason, it's Kyle Abbott.
+{'en': "Jason, it's Kyle Abbott.", 'he': "ג'ייסון, זה קייל אבוט."}
 
 864
 00:22:44,529 --> 00:22:47,099
-We need to meet ASAP.
+{'en': 'We need to meet ASAP.', 'he': 'אנחנו חייבים להיפגש בדקה ה-90.'}
 
 865
 00:22:47,165 --> 00:22:49,101
-See you there.
+{'en': 'See you there.', 'he': 'נתראה שם.'}
 
 866
 00:22:49,167 --> 00:22:50,268
-You're not getting away
+{'en': "You're not getting away", 'he': 'את לא הולכת להתחמק'}
 
 867
 00:22:50,335 --> 00:22:52,938
-with this, Summer.
+{'en': 'with this, Summer.', 'he': 'מזה, סאמר.'}
 
 868
 00:23:01,680 --> 00:23:02,914
@@ -3472,131 +3472,131 @@ with this, Summer.
 
 869
 00:23:02,981 --> 00:23:04,349
->> Traci: You did that for me?
+{'en': '>> Traci: You did that for me?', 'he': '>> טרייסי: עשית את זה בשבילי?'}
 
 870
 00:23:04,416 --> 00:23:06,151
-You-- you canceled
+{'en': 'You-- you canceled', 'he': 'אתה-- אתה ביטלת'}
 
 871
 00:23:06,218 --> 00:23:07,452
-speaking engagements?
+{'en': 'speaking engagements?', 'he': 'הרצאות?'}
 
 872
 00:23:07,519 --> 00:23:08,754
->> Alan: Yeah, I just wanted to
+{'en': '>> Alan: Yeah, I just wanted to', 'he': '>> אלן: כן, פשוט רציתי'}
 
 873
 00:23:08,820 --> 00:23:10,589
-spend more time together.
+{'en': 'spend more time together.', 'he': 'לבלות יותר זמן ביחד.'}
 
 874
 00:23:10,655 --> 00:23:12,324
-[ Traci chuckling ]
+{'en': '[ Traci chuckling ]', 'he': '[ טרייסי מפטפטת צוחקת ]'}
 
 875
 00:23:12,390 --> 00:23:13,425
->> Traci: I feel terrible.
+{'en': '>> Traci: I feel terrible.', 'he': '>> טרייסי: אני מרגישה נורא.'}
 
 876
 00:23:13,492 --> 00:23:14,159
->> Alan: No!
+{'en': '>> Alan: No!', 'he': '>> אלן: לא!'}
 
 877
 00:23:14,226 --> 00:23:15,193
->> Traci: I hope it didn't
+{'en': ">> Traci: I hope it didn't", 'he': '>> טרייסי: אני מקווה שזה לא'}
 
 878
 00:23:15,260 --> 00:23:15,861
-cause trouble,
+{'en': 'cause trouble,', 'he': 'גרם לבעיות,'}
 
 879
 00:23:15,927 --> 00:23:16,561
-canceling like that.
+{'en': 'canceling like that.', 'he': 'הביטול הזה.'}
 
 880
 00:23:16,628 --> 00:23:17,896
-You say that you get so much
+{'en': 'You say that you get so much', 'he': 'אתה אומר שאתה מפיק כל כך הרבה'}
 
 881
 00:23:17,963 --> 00:23:18,897
-out of those conferences.
+{'en': 'out of those conferences.', 'he': 'מהכנסים האלה.'}
 
 882
 00:23:18,964 --> 00:23:20,499
->> Alan: Please, no worries.
+{'en': '>> Alan: Please, no worries.', 'he': '>> אלן: בבקשה, אל תדאגי.'}
 
 883
 00:23:20,565 --> 00:23:22,234
-Believe me, there'll
+{'en': "Believe me, there'll", 'he': 'תאמיני לי, יהיו'}
 
 884
 00:23:22,300 --> 00:23:23,335
-be plenty more offers.
+{'en': 'be plenty more offers.', 'he': 'עוד המון הצעות.'}
 
 885
 00:23:23,401 --> 00:23:24,469
-In fact, I've already had some.
+{'en': "In fact, I've already had some.", 'he': 'מעשה, כבר היו לי כמה.'}
 
 886
 00:23:24,536 --> 00:23:27,539
-I am, I'm rather sought after.
+{'en': "I am, I'm rather sought after.", 'he': 'כן, אני די מבוקש.'}
 
 887
 00:23:27,606 --> 00:23:28,974
->> Traci: Yes, I--
+{'en': '>> Traci: Yes, I--', 'he': '>> טרייסי: כן, אני--'}
 
 888
 00:23:29,040 --> 00:23:31,543
-I know that firsthand.
+{'en': 'I know that firsthand.', 'he': 'אני יודעת את זה ממקור ראשון.'}
 
 889
 00:23:31,610 --> 00:23:33,178
-[ Traci chuckling ]
+{'en': '[ Traci chuckling ]', 'he': '[ טרייסי צוחקת ]'}
 
 890
 00:23:33,245 --> 00:23:34,579
->> Alan: These last weeks have
+{'en': '>> Alan: These last weeks have', 'he': '>> אלן: השבועות האחרונים היו'}
 
 891
 00:23:34,646 --> 00:23:35,514
-been amazing. I'm just sorry
+{'en': "been amazing. I'm just sorry", 'he': 'מדהימים. אני רק מצטער'}
 
 892
 00:23:35,580 --> 00:23:36,414
-to see you go.
+{'en': 'to see you go.', 'he': 'לראות אותך הולכת.'}
 
 893
 00:23:36,481 --> 00:23:38,216
->> Traci: It's just for now.
+{'en': ">> Traci: It's just for now.", 'he': '>> טרייסי: זה רק בינתיים.'}
 
 894
 00:23:38,283 --> 00:23:39,384
->> Alan: I know. I know.
+{'en': '>> Alan: I know. I know.', 'he': '>> אלן: אני יודע. אני יודע.'}
 
 895
 00:23:39,451 --> 00:23:40,986
-But I'm gonna miss you.
+{'en': "But I'm gonna miss you.", 'he': 'אבל אני הולך להתגעגע אליך.'}
 
 896
 00:23:41,052 --> 00:23:43,455
-This has really been magnificent
+{'en': 'This has really been magnificent', 'he': 'זה באמת היה מדהים'}
 
 897
 00:23:43,522 --> 00:23:44,756
-these last few weeks.
+{'en': 'these last few weeks.', 'he': 'בשבועות האחרונים.'}
 
 898
 00:23:44,823 --> 00:23:46,725
->> Traci: It has.
+{'en': '>> Traci: It has.', 'he': '>> טרייסי: כן, בהחלט.'}
 
 899
 00:23:46,792 --> 00:23:50,695
-Um, so, when are
+{'en': 'Um, so, when are', 'he': 'אמ, אז מתי'}
 
 900
 00:23:50,762 --> 00:23:51,897
-these other opportunities
+{'en': 'these other opportunities', 'he': 'שאר ההזדמנויות האלה'}
 
 901
 00:23:51,963 --> 00:23:52,798
@@ -3628,7 +3628,7 @@ these other opportunities
 
 908
 00:24:12,284 --> 00:24:13,185
-קלير: סאמר,
+{'en': '>> Claire: Summer,', 'he': '>> קלייר: סאמר,'}
 
 909
 00:24:13,251 --> 00:24:14,653
@@ -3640,7 +3640,7 @@ these other opportunities
 
 911
 00:24:15,887 --> 00:24:18,890
-קלير: רק לרגע?
+{'en': '>> Claire: just for a minute?', 'he': '>> קלייר: רק לרגע?'}
 
 912
 00:24:18,957 --> 00:24:20,625
@@ -3680,7 +3680,7 @@ these other opportunities
 
 921
 00:24:34,406 --> 00:24:35,240
-קלير: כבר עשית
+{'en': ">> Claire: You've done", 'he': '>> קלייר: כבר עשית'}
 
 922
 00:24:35,307 --> 00:24:36,041
@@ -3704,7 +3704,7 @@ these other opportunities
 
 927
 00:24:42,280 --> 00:24:43,315
-קלير: כלומר,
+{'en': '>> Claire: I mean,', 'he': '>> קלייר: כלומר,'}
 
 928
 00:24:43,381 --> 00:24:45,817
@@ -3744,7 +3744,7 @@ these other opportunities
 
 937
 00:25:00,899 --> 00:25:03,201
-סאמר: תדעי לך, קלير.
+{'en': '>> Summer: Look, Claire.', 'he': '>> סאמר: תשמעי, קלייר.'}
 
 938
 00:25:03,268 --> 00:25:05,003
@@ -3764,7 +3764,7 @@ these other opportunities
 
 942
 00:25:10,475 --> 00:25:11,409
-קלير: אני יכולה להראות
+{'en': '>> Claire: Can I show', 'he': '>> קלייר: אני יכולה להראות'}
 
 943
 00:25:11,476 --> 00:25:14,446
@@ -3972,7 +3972,7 @@ these other opportunities
 
 994
 00:26:43,101 --> 00:26:43,969
-לא רוצה לשמוע אותي
+{'en': "don't want to hear me", 'he': 'לא רוצה לשמוע אותי'}
 
 995
 00:26:44,035 --> 00:26:44,869
@@ -4004,199 +4004,199 @@ these other opportunities
 
 1002
 00:26:55,680 --> 00:26:56,314
-ends like that.
+{'en': 'ends like that.', 'he': 'נגמר ככה.'}
 
 1003
 00:26:56,381 --> 00:26:57,415
->> Kyle: And one day, you'll
+{'en': ">> Kyle: And one day, you'll", 'he': '>> קייל: ויום אחד, תתעוררי'}
 
 1004
 00:26:57,482 --> 00:26:58,917
-wake up and find that things
+{'en': 'wake up and find that things', 'he': 'ותגלי שהדברים'}
 
 1005
 00:26:58,984 --> 00:27:00,785
-have turned sour
+{'en': 'have turned sour', 'he': 'הפכו למכוערים'}
 
 1006
 00:27:00,852 --> 00:27:03,088
-and mean and vindictive,
+{'en': 'and mean and vindictive,', 'he': 'ואכזריים ונקמניים,'}
 
 1007
 00:27:03,154 --> 00:27:04,522
-and you'll be in the battle
+{'en': "and you'll be in the battle", 'he': 'ואת תהיי בעיצומו של קרב'}
 
 1008
 00:27:04,589 --> 00:27:06,224
-of your life with Devon
+{'en': 'of your life with Devon', 'he': 'חייך מול דבון'}
 
 1009
 00:27:06,291 --> 00:27:08,660
-for custody of Dominic.
+{'en': 'for custody of Dominic.', 'he': 'על משמורתו של דומיניק.'}
 
 1010
 00:27:08,727 --> 00:27:10,261
->> Abby: Kyle, trust me,
+{'en': '>> Abby: Kyle, trust me,', 'he': '>> אבי: קייל, תאמין לי,'}
 
 1011
 00:27:10,328 --> 00:27:12,130
-I've been there before
+{'en': "I've been there before", 'he': 'הייתי שם בעבר'}
 
 1012
 00:27:12,197 --> 00:27:13,865
-and I know how awful it is.
+{'en': 'and I know how awful it is.', 'he': 'ואני יודעת כמה נורא זה.'}
 
 1013
 00:27:13,932 --> 00:27:15,867
-But things have a way of
+{'en': 'But things have a way of', 'he': 'אבל לדברים יש דרך'}
 
 1014
 00:27:15,934 --> 00:27:17,602
-working themselves out.
+{'en': 'working themselves out.', 'he': 'להסתדר מעצמם.'}
 
 1015
 00:27:17,669 --> 00:27:19,104
-And I know that you and Summer
+{'en': 'And I know that you and Summer', 'he': 'ואני יודעת שאתה וסאמר'}
 
 1016
 00:27:19,170 --> 00:27:20,372
-are gonna work through this.
+{'en': 'are gonna work through this.', 'he': 'תעברו את זה.'}
 
 1017
 00:27:20,438 --> 00:27:22,440
-You just can't give up hope.
+{'en': "You just can't give up hope.", 'he': 'אתה פשוט לא יכול לאבד תקווה.'}
 
 1018
 00:27:22,507 --> 00:27:24,142
->> Kyle: Sorry. I don't
+{'en': ">> Kyle: Sorry. I don't", 'he': '>> קייל: מצטער. אני לא'}
 
 1019
 00:27:24,209 --> 00:27:26,911
-share your optimism.
+{'en': 'share your optimism.', 'he': 'שותף לאופטימיות שלך.'}
 
 1020
 00:27:26,978 --> 00:27:29,681
->> Abby: Okay, well, um,
+{'en': '>> Abby: Okay, well, um,', 'he': '>> אבי: טוב, ובכן, אמ,'}
 
 1021
 00:27:29,748 --> 00:27:31,282
-given your current mood,
+{'en': 'given your current mood,', 'he': 'בהתחשב במצב הרוח שלך כרגע,'}
 
 1022
 00:27:31,349 --> 00:27:32,851
-I'm not going to press you for
+{'en': "I'm not going to press you for", 'he': 'אני לא הולכת ללחוץ עליך'}
 
 1023
 00:27:32,917 --> 00:27:36,721
-a congratulations, but please
+{'en': 'a congratulations, but please', 'he': 'לברך אותי, אבל בבקשה'}
 
 1024
 00:27:36,788 --> 00:27:38,690
-don't rain on my engagement.
+{'en': "don't rain on my engagement.", 'he': 'אל תהרוס לי את האירוסין.'}
 
 1025
 00:27:38,757 --> 00:27:40,225
-And please don't compare
+{'en': "And please don't compare", 'he': 'ובבקשה אל תישווה'}
 
 1026
 00:27:40,291 --> 00:27:42,560
-my future marriage to yours.
+{'en': 'my future marriage to yours.', 'he': 'את נישואיי העתידיים לשלך.'}
 
 1027
 00:27:42,627 --> 00:27:44,863
->> Kyle: I'll try.
+{'en': ">> Kyle: I'll try.", 'he': '>> קייל: אשתדל.'}
 
 1028
 00:27:44,929 --> 00:27:46,664
->> Abby: Okay, look, yes, I have
+{'en': '>> Abby: Okay, look, yes, I have', 'he': '>> אבי: טוב, תראה, כן, היו לי'}
 
 1029
 00:27:46,731 --> 00:27:47,866
-had my own share of doubts,
+{'en': 'had my own share of doubts,', 'he': 'את הספקות שלי,'}
 
 1030
 00:27:47,932 --> 00:27:49,067
-but I am not going to go
+{'en': 'but I am not going to go', 'he': 'אבל אני לא הולכת להיכנס'}
 
 1031
 00:27:49,134 --> 00:27:50,502
-into this marriage
+{'en': 'into this marriage', 'he': 'לנישואים האלה'}
 
 1032
 00:27:50,568 --> 00:27:51,803
-with those doubts, okay?
+{'en': 'with those doubts, okay?', 'he': 'יחד עם הספקות האלה, בסדר?'}
 
 1033
 00:27:51,870 --> 00:27:53,271
-So, just please be happy
+{'en': 'So, just please be happy', 'he': 'אז פשוט תהיה שמח'}
 
 1034
 00:27:53,338 --> 00:27:54,039
-for me.
+{'en': 'for me.', 'he': 'בשבילי.'}
 
 1035
 00:27:54,105 --> 00:27:54,873
->> Kyle: Okay.
+{'en': '>> Kyle: Okay.', 'he': '>> קייל: בסדר.'}
 
 1036
 00:27:54,939 --> 00:27:56,107
-Yeah, when the time comes,
+{'en': 'Yeah, when the time comes,', 'he': 'כן, כשיגיע הזמן,'}
 
 1037
 00:27:56,174 --> 00:27:57,175
-just don't say
+{'en': "just don't say", 'he': 'רק אל תגידי'}
 
 1038
 00:27:57,242 --> 00:27:57,976
-I didn't warn you.
+{'en': "I didn't warn you.", 'he': 'שלא הזהרתי אותך.'}
 
 1039
 00:27:58,043 --> 00:27:59,310
->> Victor: Hello, my darling.
+{'en': '>> Victor: Hello, my darling.', 'he': '>> ויקטור: שלום, יקירתי.'}
 
 1040
 00:27:59,377 --> 00:28:00,545
->> Kyle: Hey.
+{'en': '>> Kyle: Hey.', 'he': '>> קייל: היי.'}
 
 1041
 00:28:00,612 --> 00:28:05,250
->> Abby: Daddy, hi.
+{'en': '>> Abby: Daddy, hi.', 'he': '>> אבי: אבא, היי.'}
 
 1042
 00:28:05,316 --> 00:28:06,351
->> Victor: I'm so happy
+{'en': ">> Victor: I'm so happy", 'he': '>> ויקטור: אני כל כך שמח'}
 
 1043
 00:28:06,418 --> 00:28:07,919
-about the news.
+{'en': 'about the news.', 'he': 'על החדשות.'}
 
 1044
 00:28:07,986 --> 00:28:09,087
->> Kyle: Congrats, man.
+{'en': '>> Kyle: Congrats, man.', 'he': '>> קייל: מזל טוב, גבר.'}
 
 1045
 00:28:09,154 --> 00:28:10,789
-I hope it's a match
+{'en': "I hope it's a match", 'he': 'אני מקווה שזה שידוך'}
 
 1046
 00:28:10,855 --> 00:28:12,457
-made in heaven.
+{'en': 'made in heaven.', 'he': 'משמיים.'}
 
 1047
 00:28:12,524 --> 00:28:14,793
-Excuse me.
+{'en': 'Excuse me.', 'he': 'סלחו לי.'}
 
 1048
 00:28:14,859 --> 00:28:16,294
->> Victor: Have a seat, please.
+{'en': '>> Victor: Have a seat, please.', 'he': '>> ויקטור: שב בבקשה.'}
 
 1049
 00:28:16,361 --> 00:28:17,128
->> Devon: Yeah, yeah.
+{'en': '>> Devon: Yeah, yeah.', 'he': '>> דבון: כן, כן.'}
 
 1050
 00:28:17,195 --> 00:28:18,029
->> Victor: There you go.
+{'en': '>> Victor: There you go.', 'he': '>> ויקטור: בבקשה.'}
 
 1051
 00:28:18,096 --> 00:28:18,897
@@ -4220,11 +4220,11 @@ Excuse me.
 
 1056
 00:28:26,471 --> 00:28:27,639
-קלير: רק רציתי שתדעי
+{'en': '>> Claire: I just wanted you', 'he': '>> קלייר: רק רציתי שתדעי'}
 
 1057
 00:28:27,705 --> 00:28:28,940
-כמה האריسون התאכזב
+{'en': 'to know how disappointed', 'he': 'כמה האריسون התאכזב'}
 
 1058
 00:28:29,007 --> 00:28:30,208
@@ -4244,7 +4244,7 @@ Excuse me.
 
 1062
 00:28:34,379 --> 00:28:35,280
-קלير: הוא כל כך נרגש
+{'en': ">> Claire: He's so excited", 'he': '>> קלייר: הוא כל כך נרגש'}
 
 1063
 00:28:35,346 --> 00:28:36,314
@@ -4288,7 +4288,7 @@ Excuse me.
 
 1073
 00:28:48,927 --> 00:28:49,861
-סאמר: קלير, את יכולה
+{'en': '>> Summer: Claire, you can', 'he': '>> סאמר: קלייר, את יכולה'}
 
 1074
 00:28:49,928 --> 00:28:53,231
@@ -4308,7 +4308,7 @@ Excuse me.
 
 1078
 00:28:58,369 --> 00:29:00,338
-עם האריسون.
+{'en': 'relationship with Harrison.', 'he': 'מערכת היחסים עם האריسون.'}
 
 1079
 00:29:00,405 --> 00:29:02,774
@@ -4316,7 +4316,7 @@ Excuse me.
 
 1080
 00:29:02,841 --> 00:29:05,743
-קלير: כן, אני מבינה את זה.
+{'en': '>> Claire: Yes, I get that.', 'he': '>> קלייר: כן, אני מבינה את זה.'}
 
 1081
 00:29:05,810 --> 00:29:07,112
@@ -4396,7 +4396,7 @@ Excuse me.
 
 1100
 00:29:34,405 --> 00:29:35,507
-there seeing her,
+{'en': 'there seeing her,', 'he': 'לראות אותה שם,'}
 
 1101
 00:29:35,573 --> 00:29:37,175
@@ -4424,7 +4424,7 @@ there seeing her,
 
 1107
 00:29:46,584 --> 00:29:47,585
-important that you feel
+{'en': 'important that you feel', 'he': 'חשוב שתרגישי'}
 
 1108
 00:29:47,652 --> 00:29:48,419
@@ -4440,7 +4440,7 @@ important that you feel
 
 1111
 00:29:51,189 --> 00:29:53,057
-insisted. You know, she said
+{'en': 'insisted. You know, she said', 'he': 'התעקשה. את יודעת, היא אמרה'}
 
 1112
 00:29:53,124 --> 00:29:55,293
@@ -4480,7 +4480,7 @@ insisted. You know, she said
 
 1121
 00:30:05,036 --> 00:30:05,970
-a good sign.
+{'en': 'a good sign.', 'he': 'סימן טוב.'}
 
 1122
 00:30:06,037 --> 00:30:07,071
@@ -4488,7 +4488,7 @@ a good sign.
 
 1123
 00:30:07,138 --> 00:30:08,806
-So...
+{'en': 'So...', 'he': 'אז...'}
 
 1124
 00:30:08,873 --> 00:30:10,275
@@ -4532,7 +4532,7 @@ So...
 
 1134
 00:30:25,623 --> 00:30:27,225
-do I have to pack?
+{'en': 'do I have to pack?', 'he': 'אני צריך לארוז?'}
 
 1135
 00:30:27,292 --> 00:30:29,727
@@ -4540,11 +4540,11 @@ do I have to pack?
 
 1136
 00:30:29,794 --> 00:30:30,628
-Oh, good.
+{'en': 'Oh, good.', 'he': 'אה, מעולה.'}
 
 1137
 00:30:30,695 --> 00:30:32,630
-[ צחוק של טרייسي ]
+{'en': '[ Traci laughing ]', 'he': '[ טרייסי צוחקת ]'}
 
 1138
 00:30:32,697 --> 00:30:33,731
@@ -4552,7 +4552,7 @@ Oh, good.
 
 1139
 00:30:33,798 --> 00:30:34,599
-and sounded great.
+{'en': 'and sounded great.', 'he': 'ונשמעה מצוין.'}
 
 1140
 00:30:34,666 --> 00:30:35,800
@@ -4560,43 +4560,43 @@ and sounded great.
 
 1141
 00:30:35,867 --> 00:30:36,834
-back to her old self again.
+{'en': 'back to her old self again.', 'he': 'חזרה לעצמה.'}
 
 1142
 00:30:36,901 --> 00:30:37,569
->> Victor: Oh, okay.
+{'en': '>> Victor: Oh, okay.', 'he': '>> ויקטור: אה, בסדר.'}
 
 1143
 00:30:37,635 --> 00:30:38,603
->> Abby: Yeah, but I promised
+{'en': '>> Abby: Yeah, but I promised', 'he': '>> אבי: כן, אבל הבטחתי'}
 
 1144
 00:30:38,670 --> 00:30:39,470
-her we wouldn't make any
+{'en': "her we wouldn't make any", 'he': 'לה שלא נתחיל לתכנן'}
 
 1145
 00:30:39,537 --> 00:30:40,371
-wedding plans until we know
+{'en': 'wedding plans until we know', 'he': 'את החתונה עד שנבדע'}
 
 1146
 00:30:40,438 --> 00:30:41,239
-when she's gonna be home.
+{'en': "when she's gonna be home.", 'he': 'מתי היא חוזרת הביתה.'}
 
 1147
 00:30:41,306 --> 00:30:42,307
->> Devon: Oh, yeah, I wouldn't
+{'en': ">> Devon: Oh, yeah, I wouldn't", 'he': '>> דבון: אה, כן, לא הייתי'}
 
 1148
 00:30:42,373 --> 00:30:43,208
-dream of doing that.
+{'en': 'dream of doing that.', 'he': 'מעז לעשות דבר כזה.'}
 
 1149
 00:30:43,274 --> 00:30:44,342
->> Victor: But she sounded good.
+{'en': '>> Victor: But she sounded good.', 'he': '>> ויקטור: אבל היא נשמעה טוב.'}
 
 1150
 00:30:44,409 --> 00:30:45,243
->> Abby: She did.
+{'en': '>> Abby: She did.', 'he': '>> אבי: לגמרי.'}
 
 1151
 00:30:45,310 --> 00:30:46,211
@@ -4608,7 +4608,7 @@ dream of doing that.
 
 1153
 00:30:47,445 --> 00:30:48,446
-ובכן, אני בטוח ששإ
+{'en': ">> Victor: Well, I'm sure the", 'he': '>> ויקטור: ובכן, אני בטוח ש...'}
 
 1154
 00:30:48,513 --> 00:30:49,948
@@ -4952,51 +4952,51 @@ dream of doing that.
 
 1239
 00:33:09,721 --> 00:33:10,988
-to know each other, right?
+{'en': 'to know each other, right?', 'he': 'להכיר אחת את השנייה, נכון?'}
 
 1240
 00:33:11,055 --> 00:33:13,157
-And that's mostly due to
+{'en': "And that's mostly due to", 'he': 'וזה בעיקר בגלל'}
 
 1241
 00:33:13,224 --> 00:33:16,160
-the circumstances and how
+{'en': 'the circumstances and how', 'he': 'הנסיבות וכמה'}
 
 1242
 00:33:16,227 --> 00:33:19,564
-messy it's been, let's say.
+{'en': "messy it's been, let's say.", 'he': 'המצב היה מבולגן, בוא נגיד ככה.'}
 
 1243
 00:33:19,630 --> 00:33:23,768
-I mean, your aunt, kidnapping.
+{'en': 'I mean, your aunt, kidnapping.', 'he': 'כלומר, הדודה שלך, החטיפה.'}
 
 1244
 00:33:23,835 --> 00:33:24,902
->> Claire: I know the things
+{'en': '>> Claire: I know the things', 'he': '>> קלייר: אני יודעת שמה'}
 
 1245
 00:33:24,969 --> 00:33:26,137
-that my aunt did to your family
+{'en': 'that my aunt did to your family', 'he': 'שדודה שלי עשתה למשפחה שלך'}
 
 1246
 00:33:26,204 --> 00:33:27,071
-were horrible,
+{'en': 'were horrible,', 'he': 'היה נורא,'}
 
 1247
 00:33:27,138 --> 00:33:29,374
-but I'm hoping that we can put
+{'en': "but I'm hoping that we can put", 'he': 'אבל אני מקווה שנוכל לשים'}
 
 1248
 00:33:29,440 --> 00:33:31,709
-all of that behind us now that
+{'en': 'all of that behind us now that', 'he': 'את כל זה מאחורינו עכשיו'}
 
 1249
 00:33:31,776 --> 00:33:33,544
-she's no longer a threat to us.
+{'en': "she's no longer a threat to us.", 'he': 'שהיא כבר לא מהווה איום עלינו.'}
 
 1250
 00:33:33,611 --> 00:33:34,979
->> Summer: Well, some things are
+{'en': '>> Summer: Well, some things are', 'he': '>> סאמר: ובכן, יש דברים שהם'}
 
 1251
 00:33:35,046 --> 00:33:36,080
@@ -5008,195 +5008,195 @@ she's no longer a threat to us.
 
 1253
 00:33:37,882 --> 00:33:39,984
-worse between Kyle and me.
+{'en': 'worse between Kyle and me.', 'he': 'גרועים יותר ביני לבין קייל.'}
 
 1254
 00:33:40,051 --> 00:33:42,320
-The only thing in my life
+{'en': 'The only thing in my life', 'he': 'הדבר היחיד בחיים שלי'}
 
 1255
 00:33:42,387 --> 00:33:43,554
-that's not a mess is
+{'en': "that's not a mess is", 'he': 'שלא נמצא בבלאגן הוא'}
 
 1256
 00:33:43,621 --> 00:33:47,225
-my relationship with Harrison.
+{'en': 'my relationship with Harrison.', 'he': 'הקשר שלי עם האריסון.'}
 
 1257
 00:33:47,291 --> 00:33:49,127
-He is the most important
+{'en': 'He is the most important', 'he': 'הוא הדבר הכי חשוב'}
 
 1258
 00:33:49,193 --> 00:33:49,894
-thing to me.
+{'en': 'thing to me.', 'he': 'לי בעולם.'}
 
 1259
 00:33:49,961 --> 00:33:51,763
->> Claire: I'm sure that he is.
+{'en': ">> Claire: I'm sure that he is.", 'he': '>> קלייר: אני בטוחה שכן.'}
 
 1260
 00:33:51,829 --> 00:33:54,332
->> Summer: I love him more
+{'en': '>> Summer: I love him more', 'he': '>> סאמר: אני אוהבת אותו יותר'}
 
 1261
 00:33:54,399 --> 00:33:56,334
-than you can ever know.
+{'en': 'than you can ever know.', 'he': 'ממה שאת מסוגלת לדמיין.'}
 
 1262
 00:33:56,401 --> 00:33:58,169
->> Claire: And it's clear
+{'en': ">> Claire: And it's clear", 'he': '>> קלייר: וזה ברור'}
 
 1263
 00:33:58,236 --> 00:34:00,571
-how much your little boy
+{'en': 'how much your little boy', 'he': 'כמה הילד המתוק שלך'}
 
 1264
 00:34:00,638 --> 00:34:04,142
-loves you, too.
+{'en': 'loves you, too.', 'he': 'אוהב אותך בחזרה.'}
 
 1265
 00:34:04,208 --> 00:34:05,476
->> Summer: I'm...
+{'en': ">> Summer: I'm...", 'he': '>> סאמר: אני...'}
 
 1266
 00:34:05,543 --> 00:34:07,178
-I'm gonna go upstairs and
+{'en': "I'm gonna go upstairs and", 'he': 'אני עולה למעלה כדי'}
 
 1267
 00:34:07,245 --> 00:34:09,747
-thank Harrison for the drawing.
+{'en': 'thank Harrison for the drawing.', 'he': 'להודות להאריסון על הציור.'}
 
 1268
 00:34:09,814 --> 00:34:12,016
-And I'll leave it to Kyle
+{'en': "And I'll leave it to Kyle", 'he': 'ואני אשאיר לקייל'}
 
 1269
 00:34:12,083 --> 00:34:13,217
-to explain why
+{'en': 'to explain why', 'he': 'את המשימה להסביר למה'}
 
 1270
 00:34:13,284 --> 00:34:14,652
-he's not going to Paris.
+{'en': "he's not going to Paris.", 'he': 'הוא לא נוסע לפריז.'}
 
 1271
 00:34:14,719 --> 00:34:16,621
->> Claire: I understand.
+{'en': '>> Claire: I understand.', 'he': '>> קלייר: אני מבינה.'}
 
 1272
 00:34:16,687 --> 00:34:19,323
-I'm just, uh,
+{'en': "I'm just, uh,", 'he': 'אני רק, אה,'}
 
 1273
 00:34:19,390 --> 00:34:20,691
-I'm sorry that has to be
+{'en': "I'm sorry that has to be", 'he': 'מצטערת שככה הדברים'}
 
 1274
 00:34:20,758 --> 00:34:22,627
-this way for everyone.
+{'en': 'this way for everyone.', 'he': 'צריכים להיות עבור כולם.'}
 
 1275
 00:34:22,693 --> 00:34:26,831
-But, it's your decision to make.
+{'en': "But, it's your decision to make.", 'he': 'אבל זאת ההחלטה שלך.'}
 
 1276
 00:34:26,898 --> 00:34:28,766
->> Summer: That's right.
+{'en': ">> Summer: That's right.", 'he': '>> סאמר: נכון מאוד.'}
 
 1277
 00:34:28,833 --> 00:34:32,203
-My son, my decision.
+{'en': 'My son, my decision.', 'he': 'הבן שלי, ההחלטה שלי.'}
 
 1278
 00:34:32,270 --> 00:34:35,039
-I'm glad that you get it.
+{'en': "I'm glad that you get it.", 'he': 'אני שמחה שאת מבינה את זה.'}
 
 1279
 00:34:44,782 --> 00:34:45,983
->> Kyle: Is it possible that
+{'en': '>> Kyle: Is it possible that', 'he': '>> קייל: יכול להיות ש'}
 
 1280
 00:34:46,050 --> 00:34:46,918
-Summer bribed the judge to
+{'en': 'Summer bribed the judge to', 'he': 'סאמר שיחדה את השופט כדי'}
 
 1281
 00:34:46,984 --> 00:34:47,652
-make this happen?
+{'en': 'make this happen?', 'he': 'לגרום לזה לקרות?'}
 
 1282
 00:34:47,718 --> 00:34:48,686
-Somehow getting him to
+{'en': 'Somehow getting him to', 'he': 'איכשהו לגרום לו'}
 
 1283
 00:34:48,753 --> 00:34:49,987
-rule that I can't take my own
+{'en': "rule that I can't take my own", 'he': 'פסק דין שאני לא יכול לקחת את'}
 
 1284
 00:34:50,054 --> 00:34:52,089
-son out of the country?
+{'en': 'son out of the country?', 'he': 'הבן שלי מחוץ למדינה?'}
 
 1285
 00:34:52,156 --> 00:34:53,291
->> Jason: I know this judge.
+{'en': '>> Jason: I know this judge.', 'he': ">> ג'ייסון: אני מכיר את השופט הזה."}
 
 1286
 00:34:53,357 --> 00:34:54,459
-He would never take a bribe.
+{'en': 'He would never take a bribe.', 'he': 'הוא לעולם לא היה לקח שוחד.'}
 
 1287
 00:34:54,525 --> 00:34:55,626
->> Kyle: She can't get away
+{'en': ">> Kyle: She can't get away", 'he': '>> קייל: היא לא יכולה להתחמק'}
 
 1288
 00:34:55,693 --> 00:34:57,628
-with this. I mean, I'm willing
+{'en': "with this. I mean, I'm willing", 'he': 'מזה. כלומר, אני מוכן'}
 
 1289
 00:34:57,695 --> 00:34:58,763
-to do whatever it takes to
+{'en': 'to do whatever it takes to', 'he': 'לעשות כל מה שצריך כדי'}
 
 1290
 00:34:58,830 --> 00:35:00,198
-stop this madness.
+{'en': 'stop this madness.', 'he': 'לעצור את הטירוף הזה.'}
 
 1291
 00:35:00,264 --> 00:35:01,799
-Can we appeal? There has
+{'en': 'Can we appeal? There has', 'he': 'אנחנו יכולים לערער? חייבת'}
 
 1292
 00:35:01,866 --> 00:35:03,534
-to be some way around this.
+{'en': 'to be some way around this.', 'he': 'להיות דרך לעקוף את זה.'}
 
 1293
 00:35:03,601 --> 00:35:04,802
->> Jason: It could take weeks.
+{'en': '>> Jason: It could take weeks.', 'he': ">> ג'ייסון: זה עלול לקחת שבועות."}
 
 1294
 00:35:04,869 --> 00:35:06,003
-Can you push off your trip?
+{'en': 'Can you push off your trip?', 'he': 'אתה יכול דחות את הנסיעה שלך?'}
 
 1295
 00:35:06,070 --> 00:35:07,038
->> Kyle: No, I can't.
+{'en': ">> Kyle: No, I can't.", 'he': '>> קייל: לא, אני לא יכול.'}
 
 1296
 00:35:07,104 --> 00:35:07,738
-I've already scheduled
+{'en': "I've already scheduled", 'he': 'כבר קבעתי'}
 
 1297
 00:35:07,805 --> 00:35:08,706
-some crucial business meetings
+{'en': 'some crucial business meetings', 'he': 'פגישות עסקיות קריטיות'}
 
 1298
 00:35:08,773 --> 00:35:09,640
-that can't be pushed.
+{'en': "that can't be pushed.", 'he': 'שאי אפשר לדחות.'}
 
 1299
 00:35:09,707 --> 00:35:13,945
-Certainly not by weeks. I mean,
+{'en': 'Certainly not by weeks. I mean,', 'he': 'בטח שלא בשבועות. כלומר,'}
 
 1300
 00:35:14,011 --> 00:35:15,446
-the thought of telling Harrison,
+{'en': 'the thought of telling Harrison,', 'he': 'המחשבה על לספר להאריסון,'}
 
 1301
 00:35:15,513 --> 00:35:17,448
@@ -5224,8 +5224,8 @@ the thought of telling Harrison,
 
 1307
 00:35:46,844 --> 00:35:49,881
-סוני פიקטצ'רס טלוויזיה ו-CBS, בע"מ.
+{'en': 'Sony Pictures Television and CBS, Inc.', 'he': 'סוני פיקצ\'רס טלוויזיה וסי-בי-אס, בע"מ.'}
 
 1308
 00:36:28,085 --> 00:36:31,122
-הצטרפו אليנו שוב ל"צעירים חסרי מנוח".
+{'en': 'Join us again for "The Young and the Restless."', 'he': 'הצטרפו אלינו שוב ל"צעירים חסרי מנוח".'}
