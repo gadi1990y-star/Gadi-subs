@@ -1,36 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Sport",Sport 5
-#EXTVLCOPT:http-referrer=https://hamalsport.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://2lacasaba.site/yessport5/mono.css?token=d1ce54b825eb2e76399a454c56b679e0807c886a&expires=1796983335|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Sport",Sport 5 Plus
-#EXTVLCOPT:http-referrer=https://hamalsport.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://2lacasaba.site/yessport5plus/mono.css?token=cb889291b581373494d157114ebde6b99302d891&expires=1796983338|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Sport",Sport 5 Live
-#EXTVLCOPT:http-referrer=https://hamalsport.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://2lacasaba.site/yessport5live/mono.css?token=bbd978719aadcf39e905e2f0e60affb7742c2bf2&expires=1796983342|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Sport",Sport 5 Gold
-#EXTVLCOPT:http-referrer=https://hamalsport.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://2lacasaba.site/5sportgold/mono.css?token=191f5affc8a007cb9f111ee427174705b963a2aa&expires=1796983345|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Sport",Sport 5 Stars
-#EXTVLCOPT:http-referrer=https://hamalsport.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://2lacasaba.site/5stars/mono.css?token=245238fe8a578df1914833938df6b7094ec7e5e9&expires=1796983347|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Sport",ONE
-#EXTVLCOPT:http-referrer=https://hamalsport.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://2lacasaba.site/onesport/mono.css?token=b9530b8f9baeb387b487042c2bdb3e16a90c86f4&expires=1796983351|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Sport",ONE 2
-#EXTVLCOPT:http-referrer=https://hamalsport.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://2lacasaba.site/onesport2/mono.css?token=685b2c3c12e93b60ee4c671589e7a289835b2aef&expires=1796983353|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Israel",Kan 11 (Backup)
-#EXTVLCOPT:http-referrer=https://1nextbet7.tv/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://1nextbet7.tv/nextslotvid222.mp4|Referer=https://1nextbet7.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/walla_news_il.png" group-title="ערוצי ישראל - שידור חי",וואלה!+ חדשות – שידור חי HD
 https://live.wcdn.co.il/news/prog_index.m3u8
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ynet_live.png" group-title="ערוצי ישראל - שידור חי",ynet Live
@@ -75,14 +43,14 @@ https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/viva_plus/live.liv
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/makan33.png" group-title="ערוצי ישראל - שידור חי",ערוץ מכאן 33 FHD
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport1_israel.png" group-title="ספורט (Sports)",ספורט 1 HD (Sport 1)
-https://2lacasaba.site/yessport1/index.m3u8?token=1e0b14e30fb9568b01e7d46994c5ad25f4a2d0be&expires=1796749309
-#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport2_israel.png" group-title="ספורט (Sports)",ספורט 2 HD (Sport 2)
-https://2lacasaba.site/yessport2/index.m3u8?token=bf7c5efbe8213cc003049505d5476f287339f531&expires=1796749316
-#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport3_israel.png" group-title="ספורט (Sports)",ספורט 3 HD (Sport 3)
-https://2lacasaba.site/yessport3/index.m3u8?token=56c5b7f01f0871c94a744088f80dc6c261768652&expires=1796749325
-#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport4_israel.png" group-title="ספורט (Sports)",ספורט 4 FHD (Sport 4)
-https://2lacasaba.site/yessport4/index.m3u8?token=4f7c67ad905e486003c1177e4026e52e3402a9ab&expires=1796749334
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport1_israel.png" group-title="ספורט (Sports)",ספורט 1 HD (Sport 1) (Backup)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDAiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY3NDM5MDk2NDR9|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport2_israel.png" group-title="ספורט (Sports)",ספורט 2 HD (Sport 2) (Backup)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY3NDM5MTY4ODF9|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport3_israel.png" group-title="ספורט (Sports)",ספורט 3 HD (Sport 3) (Backup)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY3NDM5MjU1MTR9|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport4_israel.png" group-title="ספורט (Sports)",ספורט 4 FHD (Sport 4) (Backup)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIxNDMiLCJjaGFpbiI6InIyIiwidHMiOjE3OTY3NDM5MzU0MjV9|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5.png" group-title="ספורט (Sports)",ערוץ ספורט 5 4K UHD
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_doco_hd.png" group-title="ספורט (Sports)",ערוץ ONE דוקו ספורט HD
@@ -178,21 +146,55 @@ https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/daystar/live.livx/
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_fr_il.png" group-title="ערוצי ישראל - שידור חי",i24NEWS צרפתית ישראל FHD
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/i24_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_israel_hd.png" group-title="ספורט (Sports)",ספורט 5 FHD (5SPORT)
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://hamalsport.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://2lacasaba.site/yessport5/index.m3u8?token=d67baf1de3e51780a3a900cd659e1f1bb4502fd8&expires=1796984012|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_israel_hd.png" group-title="ספורט (Sports)",ספורט 5 FHD (5SPORT) (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_plus.png" group-title="ספורט (Sports)",ספורט 5 פלוס FHD (5PLUS)
-https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://hamalsport.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://2lacasaba.site/yessport5plus/index.m3u8?token=5ee37dd732a22ec1e4e8461569077f9ba3e5b55c&expires=1796984015|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_live.png" group-title="ספורט (Sports)",ספורט 5 לייב FHD (5LIVE)
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://hamalsport.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://2lacasaba.site/yessport5live/index.m3u8?token=5e05b8aaa4cb5ee086a79af37577a7ddcec8501a&expires=1796984019|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_live.png" group-title="ספורט (Sports)",ספורט 5 לייב FHD (5LIVE) (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live_hevc/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_live.png" group-title="ספורט (Sports)",ספורט 5 לייב FHD (5LIVE) (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_gold_hd.png" group-title="ספורט (Sports)",ספורט 5 גולד HD (5GOLD)
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://hamalsport.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://2lacasaba.site/5sportgold/index.m3u8?token=2f8f2cd9cb8140129b3ef8026005290e7a9354ca&expires=1796984023|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_gold_hd.png" group-title="ספורט (Sports)",ספורט 5 גולד HD (5GOLD) (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_stars_hd.png" group-title="ספורט (Sports)",ספורט 5 סטארס FHD (5STARS)
-https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://hamalsport.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://2lacasaba.site/5stars/index.m3u8?token=8a351cb1361fe2ce9e5a8a86d42a8613dd929348&expires=1796984026|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_max_hd.png" group-title="ספורט (Sports)",ספורט 5 מקס FHD (5MAX)
-https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://hamalsport.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://2lacasaba.site/5max/index.m3u8?token=c224bbdde723e7c1351dea45bc9eab0d3203e0f3&expires=1796984028|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_max_hd.png" group-title="ספורט (Sports)",ספורט 5 מקס FHD (5MAX) (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_max_hevc/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_hd.png" group-title="ספורט (Sports)",ערוץ ONE 1 FHD
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://hamalsport.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://2lacasaba.site/onesport/index.m3u8?token=82406de25cb6d12af84a78c1723b8f290c35a2ad&expires=1796984031|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_hd.png" group-title="ספורט (Sports)",ערוץ ONE 1 FHD (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1_hevc/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_hd.png" group-title="ספורט (Sports)",ערוץ ONE 1 FHD (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_2_hd.png" group-title="ספורט (Sports)",ערוץ ONE 2 FHD
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://hamalsport.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://2lacasaba.site/onesport2/index.m3u8?token=e38a069ceda9f26603d3b615508f984948166995&expires=1796984034|Referer=https://hamalsport.tv/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_2_hd.png" group-title="ספורט (Sports)",ערוץ ONE 2 FHD (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2_hevc/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_2_hd.png" group-title="ספורט (Sports)",ערוץ ONE 2 FHD (Backup)
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8|Referer=https://dor2500.github.io/&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/one_edge_hd.png" group-title="ספורט (Sports)",ערוץ ONE Edge HD (אדג' ספורט)
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sky_sports_racing.png" group-title="ספורט (Sports)",Sky Racing 1 HD (סקיי רייסינג ספורט)
