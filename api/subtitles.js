@@ -1,4 +1,7 @@
 const M = {
+  "tt4644488": "dragon ball beerus",
+  "tt38073688": "dragon ball beerus",
+  "tt36264308": "dragon ball beerus",
   "tt0069658": "The.Young.and.the.Restless",
   "tt37959573": "Guller.ve.Gunahlar",
   "tt38074086": "Guller.ve.Gunahlar"
