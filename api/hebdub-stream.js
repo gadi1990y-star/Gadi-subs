@@ -287,8 +287,8 @@ module.exports = async (req, res) => {
         return ((b.size || 0) - (a.size || 0)) ||
           resolutionScore(a.title) - resolutionScore(b.title);
       }
-      return resolutionScore(a.title) - resolutionScore(b.title) ||
-        (a.size || 9e12) - (b.size || 9e12);
+      return ((b.size || 0) - (a.size || 0)) ||
+        resolutionScore(a.title) - resolutionScore(b.title);
     });
     const dubbed = pool;
 
