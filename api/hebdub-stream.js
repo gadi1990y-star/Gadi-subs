@@ -202,7 +202,10 @@ module.exports = async (req, res) => {
     for (const it of all) {
       it.dubbed = DUB_RE.test(it.title) ||
         /hebrew|\bheb\b|עברית/i.test(it.audio || "");
-      const k = it.title.toLowerCase();
+      // Keep dubbed copies from EVERY indexer; dedupe only non-dubbed.
+      const k = it.dubbed
+        ? it.title.toLowerCase() + "|" + it.indexer
+        : it.title.toLowerCase();
       const prev = byTitle.get(k);
       if (!prev || (it.dubbed && !prev.dubbed)) byTitle.set(k, it);
     }
