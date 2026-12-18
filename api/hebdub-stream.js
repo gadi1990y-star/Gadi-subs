@@ -114,6 +114,16 @@ function fmtSize(bytes) {
 
 module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
+  // Optional access token: set ADDON_TOKEN in Vercel and install with
+  // ?token=... on the manifest URL; stream requests must carry it too.
+  const need = process.env.ADDON_TOKEN;
+  if (need) {
+    const u = new URL(req.url || "", "http://x");
+    if (u.searchParams.get("token") !== need) {
+      res.statusCode = 401;
+      return res.json({ streams: [] });
+    }
+  }
   res.setHeader("Content-Type", "application/json; charset=utf-8");
   try {
     const m = decodeURIComponent(req.url || "").match(/\/stream\/(movie|series)\/([^/.]+)/i);
