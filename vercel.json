@@ -1,12 +1,1 @@
-{
-  "rewrites": [
-    {
-      "source": "/subtitles/:path*",
-      "destination": "/api/subtitles"
-    },
-    {
-      "source": "/manifest.json",
-      "destination": "/api/manifest"
-    }
-  ]
-}
+{"rewrites":[{"destination":"/api/subtitles","source":"/subtitles/:path*"},{"destination":"/api/manifest","source":"/manifest.json"},{"destination":"/api/hebdub-manifest","source":"/hebdub/manifest.json"},{"destination":"/api/hebdub-stream","source":"/hebdub/stream/:path*"}]}
