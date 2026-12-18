@@ -206,7 +206,18 @@ module.exports = async (req, res) => {
       const prev = byTitle.get(k);
       if (!prev || (it.dubbed && !prev.dubbed)) byTitle.set(k, it);
     }
-    const results = [...byTitle.values()];
+    let results = [...byTitle.values()];
+    // Drop unrelated titles from name search: keep only releases whose
+    // normalized title starts with the movie/series name (or an alias).
+    if (meta) {
+      const norm = x => x.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      const names = [meta.name, ...(meta.aliases || [])].map(norm).filter(Boolean);
+      const filtered = results.filter(it => {
+        const t = norm(it.title);
+        return names.some(n => t.startsWith(n));
+      });
+      if (filtered.length) results = filtered;
+    }
     for (const it of results) {
       it.dubbed = DUB_RE.test(it.title) ||
         /hebrew|\bheb\b|עברית/i.test(it.audio || "");
