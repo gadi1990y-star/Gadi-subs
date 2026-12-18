@@ -151,7 +151,7 @@ module.exports = async (req, res) => {
       name: "🇮🇱 מדובב",
       title: [it.title, [fmtSize(it.size), it.indexer].filter(Boolean).join(" · ")]
         .filter(Boolean).join("\n"),
-      url: it.nzbUrl,
+      nzbUrl: it.nzbUrl,
       behaviorHints: { notWebReady: true, filename: it.title + ".nzb" }
     }));
 
