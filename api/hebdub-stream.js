@@ -124,8 +124,10 @@ async function easynewsSearch(query) {
     return (json.data || []).map(d => {
       const hash = d["0"], name = d["10"] || d["1"] || "", ext = d["11"] || d["2"] || "";
       const title = name + ext;
+      const auth = encodeURIComponent(user) + ":" + encodeURIComponent(pass) + "@";
       const url = down && farm
-        ? `${down}/${farm}/${port}/${hash}${ext}/${encodeURIComponent(title)}`
+        ? down.replace("https://", "https://" + auth) +
+          `/${farm}/${port}/${hash}${ext}/${encodeURIComponent(title)}`
         : "";
       const alangs = Array.isArray(d.alangs) ? d.alangs.join(",") : "";
       return {
