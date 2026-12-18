@@ -172,16 +172,32 @@ module.exports = async (req, res) => {
       seen.add(k);
       return true;
     });
-    for (const it of results) it.dubbed = DUB_RE.test(it.title);
+    for (const it of results) {
+      it.dubbed = DUB_RE.test(it.title);
+      const m = it.title.match(/S(\d{1,2})[ ._-]?E(\d{1,3})/i);
+      it.seasonNum = m ? Number(m[1]) : null;
+      it.episodeNum = m ? Number(m[2]) : null;
+    }
+    // For a specific episode request, keep only that episode (plus
+    // season packs / unknown numbering below).
+    let pool = results;
+    if (type === "series" && season && episode) {
+      const exact = results.filter(it =>
+        it.seasonNum === Number(season) && it.episodeNum === Number(episode));
+      const packs = results.filter(it =>
+        it.episodeNum === null &&
+        (it.seasonNum === Number(season) || it.seasonNum === null));
+      pool = exact.length ? exact.concat(packs) : results;
+    }
 
     // Hebrew-dubbed first, then resolution, then size. Everything else
     // still shows below.
-    results.sort((a, b) =>
+    pool.sort((a, b) =>
       (b.dubbed - a.dubbed) ||
       resolutionScore(a.title) - resolutionScore(b.title) ||
       (a.size || 9e12) - (b.size || 9e12)
     );
-    const dubbed = results;
+    const dubbed = pool;
 
     const servers = (process.env.NNTP_SERVERS || "")
       .split(",").map(x => x.trim()).filter(Boolean);
