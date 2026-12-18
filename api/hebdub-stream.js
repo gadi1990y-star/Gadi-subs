@@ -21,7 +21,7 @@
 const INDEXERS = [
   { name: "Nzbgeek", keyEnv: "NZBGEEK_API_KEY", urlEnv: "NZBGEEK_API_URL", base: "https://api.nzbgeek.info/api/" },
   { name: "Althub",  keyEnv: "ALTHUB_API_KEY",  urlEnv: "ALTHUB_API_URL",  base: "https://api.althub.co.za/api" },
-  { name: "Nzblife", keyEnv: "NZBLIFE_API_KEY", urlEnv: "NZBLIFE_API_URL", base: "https://api.nzblife.com/api" }
+  { name: "Nzblife", keyEnv: "NZBLIFE_API_KEY", urlEnv: "NZBLIFE_API_URL", base: "https://api.nzb.life/api" }
 ];
 // Extra indexers without code changes: INDEXERS_EXTRA env, entries separated
 // by ";", each "Name|https://api.example.com/api|APIKEY".
@@ -58,11 +58,14 @@ function parseItems(xml) {
     const link = decodeXml((b.match(/<link>([\s\S]*?)<\/link>/) || [])[1]);
     const enc = b.match(/<enclosure[^>]*url="([^"]+)"[^>]*length="(\d+)"/);
     const sizeAttr = b.match(/newznab:attr[^>]*name="size"[^>]*value="(\d+)"/);
+    const audioAttr = b.match(/newznab:attr[^>]*name="(?:audio|language)"[^>]*value="([^"]+)"/i);
+    const audio = audioAttr ? audioAttr[1] : "";
     if (!title || !(link || enc)) continue;
     items.push({
       title,
       nzbUrl: decodeXml(enc ? enc[1] : link),
-      size: Number(sizeAttr ? sizeAttr[1] : (enc ? enc[2] : 0)) || 0
+      size: Number(sizeAttr ? sizeAttr[1] : (enc ? enc[2] : 0)) || 0,
+      audio
     });
   }
   return items;
@@ -202,7 +205,8 @@ module.exports = async (req, res) => {
       return true;
     });
     for (const it of results) {
-      it.dubbed = DUB_RE.test(it.title);
+      it.dubbed = DUB_RE.test(it.title) ||
+        /hebrew|\bheb\b|עברית/i.test(it.audio || "");
       const m = it.title.match(/S(\d{1,2})[ ._-]?E(\d{1,3})/i);
       it.seasonNum = m ? Number(m[1]) : null;
       it.episodeNum = m ? Number(m[2]) : null;
