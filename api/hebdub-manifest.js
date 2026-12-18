@@ -5,9 +5,9 @@ module.exports = async (req, res) => {
   res.setHeader('Content-Type', 'application/json');
   return res.json({
     id: "gadi-hebdub",
-    version: "1.0.0",
-    name: "Gadi HebDub - מדובב עברית",
-    description: "גרסאות מדובבות בעברית מ-Usenet (HEBREW/HEBDUB), כולל קטגוריית Foreign",
+    version: "2.0.0",
+    name: "גדי & Meta - Usenet",
+    description: "חיפוש Usenet בכל הקטגוריות, מדובב עברית ראשון",
     resources: ["stream"],
     types: ["movie", "series"],
     idPrefixes: ["tt"],
