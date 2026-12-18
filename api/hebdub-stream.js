@@ -160,6 +160,25 @@ module.exports = async (req, res) => {
           jobs.push(newznabSearch(idx, {
             t: "search", q: qd, cat: type === "movie" ? MOVIE_CATS : TV_CATS
           }));
+          // Episode-targeted searches so the wanted episode is in the
+          // result set even when generic search returns older releases.
+          if (type === "series" && season && episode) {
+            const se = "S" + String(season).padStart(2, "0") + "E" + String(episode).padStart(2, "0");
+            jobs.push(newznabSearch(idx, { t: "search", q: nm + " " + se, cat: TV_CATS }));
+            const SEASON_EPS = { tt37959573: { 1: 32 }, tt38074086: { 1: 32 } };
+            const lens = SEASON_EPS[ttId];
+            if (lens && Number(season) > 1) {
+              let sum = 0, ok = true;
+              for (let sn = 1; sn < Number(season); sn++) {
+                if (lens[sn]) sum += lens[sn]; else { ok = false; break; }
+              }
+              if (ok) {
+                const abs = sum + Number(episode);
+                jobs.push(newznabSearch(idx, { t: "search", q: nm + " " + abs + " Blm", cat: TV_CATS }));
+                jobs.push(newznabSearch(idx, { t: "search", q: nm + " S" + season + "E" + abs, cat: TV_CATS }));
+              }
+            }
+          }
         }
       }
     }
