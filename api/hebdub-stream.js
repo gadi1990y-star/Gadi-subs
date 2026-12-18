@@ -58,7 +58,7 @@ function parseItems(xml) {
     const link = decodeXml((b.match(/<link>([\s\S]*?)<\/link>/) || [])[1]);
     const enc = b.match(/<enclosure[^>]*url="([^"]+)"[^>]*length="(\d+)"/);
     const sizeAttr = b.match(/newznab:attr[^>]*name="size"[^>]*value="(\d+)"/);
-    const audioAttrs = [...b.matchAll(/newznab:attr[^>]*name="([^"]+)"[^>]*value="([^"]+)"/gi)]
+    const audioAttrs = [...b.matchAll(/newznab:attr[^>]*name="(audio|language)"[^>]*value="([^"]+)"/gi)]
       .map(m => m[1] + "=" + m[2]).join(";");
     const audio = audioAttrs;
     if (!title || !(link || enc)) continue;
@@ -76,7 +76,7 @@ async function newznabSearch(idx, params) {
   const key = idx.key;
   if (!key) return [];
   const base = idx.base;
-  const qs = new URLSearchParams({ ...params, apikey: key, o: "xml", limit: "100", extended: "1", attrs: "audio,language,subs" });
+  const qs = new URLSearchParams({ ...params, apikey: key, o: "xml", limit: "100", extended: "1", attrs: "audio,language" });
   const url = base + (base.includes("?") ? "&" : "?") + qs.toString();
   try {
     const r = await fetch(url, { headers: { "User-Agent": "Gadi-HebDub-addon" } });
