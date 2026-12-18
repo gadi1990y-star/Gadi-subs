@@ -40,7 +40,7 @@ function configuredIndexers() {
 
 const DUB_RE = /hebdub|hebdubbed|hebrew|עברית|מדובב|(?:^|[. _\-\[\(])heb(?:[. _\-\]\)]|$)/i;
 const MOVIE_CATS = "2000,2010,2040,2050";
-const TV_CATS = "5000,5040,5030,5020";
+const TV_CATS = "5000,5040,5030,5020,5080";
 
 function decodeXml(s) {
   return String(s || "")
@@ -139,6 +139,14 @@ module.exports = async (req, res) => {
 
     const configured = configuredIndexers();
     if (!configured.length) return res.json({ streams: [] });
+    if ((req.url || "").includes("debug=1")) {
+      const counts = {};
+      for (const idx of configured) {
+        const r = await newznabSearch(idx, { t: "search", q: "Swapped 2026", cat: MOVIE_CATS });
+        counts[idx.name] = r.length;
+      }
+      return res.json({ debug: counts, configured: configured.map(i => i.name) });
+    }
 
     let meta = await cinemetaTitle(type, ttId);
     // Titles Cinemeta doesn't know (e.g. Turkish series): known aliases.
