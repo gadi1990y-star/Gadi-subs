@@ -147,11 +147,14 @@ module.exports = async (req, res) => {
       (a.size || 9e12) - (b.size || 9e12)
     );
 
+    const servers = (process.env.NNTP_SERVERS || "")
+      .split(",").map(x => x.trim()).filter(Boolean);
     const streams = dubbed.slice(0, 30).map(it => ({
       name: "🇮🇱 מדובב",
       title: [it.title, [fmtSize(it.size), it.indexer].filter(Boolean).join(" · ")]
         .filter(Boolean).join("\n"),
       nzbUrl: it.nzbUrl,
+      ...(servers.length ? { servers } : {}),
       behaviorHints: { notWebReady: true, filename: it.title + ".nzb" }
     }));
 
