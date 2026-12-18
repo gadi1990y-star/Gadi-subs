@@ -101,6 +101,46 @@ async function cinemetaTitle(type, ttId) {
   }
 }
 
+async function easynewsSearch(query) {
+  const user = process.env.EASYNEWS_USERNAME;
+  const pass = process.env.EASYNEWS_PASSWORD;
+  if (!user || !pass || !query) return [];
+  const params = new URLSearchParams({
+    st: "adv", sb: "1",
+    fex: "m4v,3gp,mov,divx,xvid,wmv,avi,mpg,mpeg,mp4,mkv,avc,flv,webm",
+    "fty[]": "VIDEO", spamf: "1", u: "1", gx: "1", pno: "1", sS: "3",
+    s1: "dsize", s1d: "-", s2: "relevance", s2d: "-", s3: "dtime", s3d: "-",
+    pby: "100", safeO: "0", gps: query
+  });
+  try {
+    const r = await fetch("https://members.easynews.com/2.0/search/solr-search/advanced?" + params.toString(), {
+      headers: { Authorization: "Basic " + Buffer.from(user + ":" + pass).toString("base64") }
+    });
+    if (!r.ok) return [];
+    const json = await r.json();
+    const down = json.downURL || "";
+    const farm = json.dlFarm || "";
+    const port = json.dlPort || "";
+    return (json.data || []).map(d => {
+      const hash = d["0"], name = d["10"] || d["1"] || "", ext = d["11"] || d["2"] || "";
+      const title = name + ext;
+      const url = down && farm
+        ? `${down}/${farm}/${port}/${hash}${ext}/${encodeURIComponent(title)}`
+        : "";
+      const alangs = Array.isArray(d.alangs) ? d.alangs.join(",") : "";
+      return {
+        title,
+        size: d.rawSize || d.size || 0,
+        indexer: "Easynews",
+        directUrl: url,
+        audio: alangs
+      };
+    }).filter(it => it.title && it.directUrl);
+  } catch (e) {
+    return [];
+  }
+}
+
 function resolutionScore(title) {
   const t = title.toLowerCase();
   if (t.includes("1080p")) return 0;      // best for kids / TV
@@ -215,6 +255,19 @@ module.exports = async (req, res) => {
       }
     }
 
+    if (meta && process.env.EASYNEWS_USERNAME) {
+      const names = [meta.name, ...(meta.aliases || [])]
+        .filter((v, i, a) => v && a.indexOf(v) === i).slice(0, 2);
+      for (const nm of names) {
+        let q = nm;
+        if (type === "movie" && meta.year) q += " " + meta.year;
+        if (type === "series" && season && episode) {
+          q += " S" + String(season).padStart(2, "0") + "E" + String(episode).padStart(2, "0");
+        }
+        jobs.push(easynewsSearch(q));
+        jobs.push(easynewsSearch(q + " HEBREW"));
+      }
+    }
     const all = (await Promise.all(jobs)).flat();
     const byTitle = new Map();
     for (const it of all) {
@@ -294,7 +347,13 @@ module.exports = async (req, res) => {
 
     const servers = (process.env.NNTP_SERVERS || "")
       .split(",").map(x => x.trim()).filter(Boolean);
-    const streams = dubbed.slice(0, 50).map(it => ({
+    const streams = dubbed.slice(0, 50).map(it => it.directUrl ? ({
+      name: it.dubbed ? "🇮🇱 מדובב" : "Easynews",
+      title: [it.title, [fmtSize(it.size), it.indexer].filter(Boolean).join(" · ")]
+        .filter(Boolean).join("\n"),
+      url: it.directUrl,
+      behaviorHints: { notWebReady: true, filename: it.title }
+    }) : ({
       name: it.dubbed ? "🇮🇱 מדובב" : "Usenet",
       title: [it.title, [fmtSize(it.size), it.indexer].filter(Boolean).join(" · ")]
         .filter(Boolean).join("\n"),
