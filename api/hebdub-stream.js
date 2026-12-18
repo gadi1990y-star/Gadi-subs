@@ -23,10 +23,24 @@ const INDEXERS = [
   { name: "Althub",  keyEnv: "ALTHUB_API_KEY",  urlEnv: "ALTHUB_API_URL",  base: "https://api.althub.co.za/api" },
   { name: "Nzblife", keyEnv: "NZBLIFE_API_KEY", urlEnv: "NZBLIFE_API_URL", base: "https://api.nzblife.com/api" }
 ];
+// Extra indexers without code changes: INDEXERS_EXTRA env, entries separated
+// by ";", each "Name|https://api.example.com/api|APIKEY".
+function extraIndexers() {
+  return (process.env.INDEXERS_EXTRA || "").split(";").map(x => x.trim()).filter(Boolean)
+    .map(entry => {
+      const [name, base, key] = entry.split("|").map(x => (x || "").trim());
+      return name && base && key ? { name, base, key } : null;
+    }).filter(Boolean);
+}
+function configuredIndexers() {
+  const list = INDEXERS.filter(i => process.env[i.keyEnv])
+    .map(i => ({ name: i.name, base: process.env[i.urlEnv] || i.base, key: process.env[i.keyEnv] }));
+  return list.concat(extraIndexers());
+}
 
 const DUB_RE = /hebdub|hebdubbed|hebrew|עברית|מדובב/i;
 const MOVIE_CATS = "2000,2010,2040,2050";
-const TV_CATS = "5000,5040,5030";
+const TV_CATS = "5000,5040,5030,5020";
 
 function decodeXml(s) {
   return String(s || "")
@@ -55,9 +69,9 @@ function parseItems(xml) {
 }
 
 async function newznabSearch(idx, params) {
-  const key = process.env[idx.keyEnv];
+  const key = idx.key;
   if (!key) return [];
-  const base = process.env[idx.urlEnv] || idx.base;
+  const base = idx.base;
   const qs = new URLSearchParams({ ...params, apikey: key, o: "xml", limit: "100" });
   const url = base + (base.includes("?") ? "&" : "?") + qs.toString();
   try {
@@ -76,7 +90,8 @@ async function cinemetaTitle(type, ttId) {
     const data = await r.json();
     const meta = data && data.meta;
     if (!meta || !meta.name) return null;
-    return { name: meta.name, year: (meta.releaseInfo || meta.year || "").toString().slice(0, 4) };
+    const aliases = Array.isArray(meta.aliases) ? meta.aliases.filter(Boolean) : [];
+    return { name: meta.name, aliases, year: (meta.releaseInfo || meta.year || "").toString().slice(0, 4) };
   } catch (e) {
     return null;
   }
@@ -108,7 +123,7 @@ module.exports = async (req, res) => {
     if (!/^tt\d+$/.test(ttId || "")) return res.json({ streams: [] });
     const imdbNumeric = ttId.replace(/^tt0*/, "");
 
-    const configured = INDEXERS.filter(i => process.env[i.keyEnv]);
+    const configured = configuredIndexers();
     if (!configured.length) return res.json({ streams: [] });
 
     const meta = await cinemetaTitle(type, ttId);
@@ -122,35 +137,47 @@ module.exports = async (req, res) => {
         if (episode) p.ep = episode;
         jobs.push(newznabSearch(idx, p));
       }
-      // Text search with dub keywords catches Foreign-category releases
-      // whose imdbid metadata is missing on the indexer.
+      // Name-based text search (all aliases) catches releases whose
+      // imdbid metadata is missing on the indexer, incl. Foreign category.
       if (meta) {
-        const q = [meta.name, type === "movie" ? meta.year : "", "HEBREW"].filter(Boolean).join(" ");
-        jobs.push(newznabSearch(idx, {
-          t: "search", q, cat: type === "movie" ? MOVIE_CATS : TV_CATS
-        }));
+        const names = [meta.name, ...(meta.aliases || [])]
+          .filter((v, i, a) => v && a.indexOf(v) === i).slice(0, 4);
+        for (const nm of names) {
+          const q = [nm, type === "movie" ? meta.year : ""].filter(Boolean).join(" ");
+          jobs.push(newznabSearch(idx, {
+            t: "search", q, cat: type === "movie" ? MOVIE_CATS : TV_CATS
+          }));
+          const qd = [nm, type === "movie" ? meta.year : "", "HEBREW"].filter(Boolean).join(" ");
+          jobs.push(newznabSearch(idx, {
+            t: "search", q: qd, cat: type === "movie" ? MOVIE_CATS : TV_CATS
+          }));
+        }
       }
     }
 
     const all = (await Promise.all(jobs)).flat();
     const seen = new Set();
-    const dubbed = all.filter(it => {
-      if (!DUB_RE.test(it.title)) return false;
+    const results = all.filter(it => {
       const k = it.title.toLowerCase();
       if (seen.has(k)) return false;
       seen.add(k);
       return true;
     });
+    for (const it of results) it.dubbed = DUB_RE.test(it.title);
 
-    dubbed.sort((a, b) =>
+    // Hebrew-dubbed first, then resolution, then size. Everything else
+    // still shows below.
+    results.sort((a, b) =>
+      (b.dubbed - a.dubbed) ||
       resolutionScore(a.title) - resolutionScore(b.title) ||
       (a.size || 9e12) - (b.size || 9e12)
     );
+    const dubbed = results;
 
     const servers = (process.env.NNTP_SERVERS || "")
       .split(",").map(x => x.trim()).filter(Boolean);
-    const streams = dubbed.slice(0, 30).map(it => ({
-      name: "🇮🇱 מדובב",
+    const streams = dubbed.slice(0, 50).map(it => ({
+      name: it.dubbed ? "🇮🇱 מדובב" : "Usenet",
       title: [it.title, [fmtSize(it.size), it.indexer].filter(Boolean).join(" · ")]
         .filter(Boolean).join("\n"),
       nzbUrl: it.nzbUrl,
