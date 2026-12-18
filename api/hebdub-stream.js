@@ -76,7 +76,7 @@ async function newznabSearch(idx, params) {
   const key = idx.key;
   if (!key) return [];
   const base = idx.base;
-  const qs = new URLSearchParams({ ...params, apikey: key, o: "xml", limit: "100" });
+  const qs = new URLSearchParams({ ...params, apikey: key, o: "xml", limit: "100", extended: "1", attrs: "audio,language,subs" });
   const url = base + (base.includes("?") ? "&" : "?") + qs.toString();
   try {
     const r = await fetch(url, { headers: { "User-Agent": "Gadi-HebDub-addon" } });
