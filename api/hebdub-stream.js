@@ -177,6 +177,11 @@ module.exports = async (req, res) => {
       const m = it.title.match(/S(\d{1,2})[ ._-]?E(\d{1,3})/i);
       it.seasonNum = m ? Number(m[1]) : null;
       it.episodeNum = m ? Number(m[2]) : null;
+      if (it.episodeNum === null) {
+        // Turkish numbering: "41.Blm" / "41. Bolum"
+        const b = it.title.match(/(\d{1,3})\.?\s*(?:Blm|Bolum|Bölüm)/i);
+        if (b) it.episodeNum = Number(b[1]);
+      }
     }
     // For a specific episode request, keep only that episode (plus
     // season packs / unknown numbering below).
