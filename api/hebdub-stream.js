@@ -279,11 +279,17 @@ module.exports = async (req, res) => {
 
     // Hebrew-dubbed first, then resolution, then size. Everything else
     // still shows below.
-    pool.sort((a, b) =>
-      (b.dubbed - a.dubbed) ||
-      resolutionScore(a.title) - resolutionScore(b.title) ||
-      (a.size || 9e12) - (b.size || 9e12)
-    );
+    // Dubbed first; within dubbed, bigger file first (GB), then
+    // resolution. Non-dubbed: resolution, then smaller first.
+    pool.sort((a, b) => {
+      if (a.dubbed !== b.dubbed) return b.dubbed - a.dubbed;
+      if (a.dubbed) {
+        return ((b.size || 0) - (a.size || 0)) ||
+          resolutionScore(a.title) - resolutionScore(b.title);
+      }
+      return resolutionScore(a.title) - resolutionScore(b.title) ||
+        (a.size || 9e12) - (b.size || 9e12);
+    });
     const dubbed = pool;
 
     const servers = (process.env.NNTP_SERVERS || "")
