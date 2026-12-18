@@ -58,8 +58,9 @@ function parseItems(xml) {
     const link = decodeXml((b.match(/<link>([\s\S]*?)<\/link>/) || [])[1]);
     const enc = b.match(/<enclosure[^>]*url="([^"]+)"[^>]*length="(\d+)"/);
     const sizeAttr = b.match(/newznab:attr[^>]*name="size"[^>]*value="(\d+)"/);
-    const audioAttr = b.match(/newznab:attr[^>]*name="(?:audio|language)"[^>]*value="([^"]+)"/i);
-    const audio = audioAttr ? audioAttr[1] : "";
+    const audioAttrs = [...b.matchAll(/newznab:attr[^>]*name="([^"]+)"[^>]*value="([^"]+)"/gi)]
+      .map(m => m[1] + "=" + m[2]).join(";");
+    const audio = audioAttrs;
     if (!title || !(link || enc)) continue;
     items.push({
       title,
@@ -197,13 +198,15 @@ module.exports = async (req, res) => {
     }
 
     const all = (await Promise.all(jobs)).flat();
-    const seen = new Set();
-    const results = all.filter(it => {
+    const byTitle = new Map();
+    for (const it of all) {
+      it.dubbed = DUB_RE.test(it.title) ||
+        /hebrew|\bheb\b|עברית/i.test(it.audio || "");
       const k = it.title.toLowerCase();
-      if (seen.has(k)) return false;
-      seen.add(k);
-      return true;
-    });
+      const prev = byTitle.get(k);
+      if (!prev || (it.dubbed && !prev.dubbed)) byTitle.set(k, it);
+    }
+    const results = [...byTitle.values()];
     for (const it of results) {
       it.dubbed = DUB_RE.test(it.title) ||
         /hebrew|\bheb\b|עברית/i.test(it.audio || "");
