@@ -184,7 +184,8 @@ module.exports = async (req, res) => {
     if ((req.url || "").includes("debug=1")) {
       const counts = {};
       for (const idx of configured) {
-        const r = await newznabSearch(idx, { t: "search", q: "Swapped 2026", cat: MOVIE_CATS });
+        const r = await newznabSearch(idx, { t: "search", q: "Guller ve Gunahlar 45 Blm", cat: TV_CATS });
+        counts[idx.name + "_titles"] = r.slice(0, 3).map(x => x.title);
         counts[idx.name] = r.length;
         if (!r.length) {
           try {
