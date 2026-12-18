@@ -38,7 +38,7 @@ function configuredIndexers() {
   return list.concat(extraIndexers());
 }
 
-const DUB_RE = /hebdub|hebdubbed|hebrew|עברית|מדובב/i;
+const DUB_RE = /hebdub|hebdubbed|hebrew|עברית|מדובב|(?:^|[. _\-\[\(])heb(?:[. _\-\]\)]|$)/i;
 const MOVIE_CATS = "2000,2010,2040,2050";
 const TV_CATS = "5000,5040,5030,5020";
 
