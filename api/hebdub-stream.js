@@ -144,6 +144,16 @@ module.exports = async (req, res) => {
       for (const idx of configured) {
         const r = await newznabSearch(idx, { t: "search", q: "Swapped 2026", cat: MOVIE_CATS });
         counts[idx.name] = r.length;
+        if (!r.length) {
+          try {
+            const base = idx.base;
+            const qs = new URLSearchParams({ t: "search", q: "Swapped 2026", cat: MOVIE_CATS, apikey: idx.key, o: "xml", limit: "5" });
+            const resp = await fetch(base + (base.includes("?") ? "&" : "?") + qs.toString());
+            const txt = (await resp.text()).slice(0, 300).replace(/apikey=[^&" ]+/gi, "apikey=***");
+            counts[idx.name + "_status"] = resp.status;
+            counts[idx.name + "_body"] = txt;
+          } catch (e) { counts[idx.name + "_err"] = String(e).slice(0, 200); }
+        }
       }
       return res.json({ debug: counts, configured: configured.map(i => i.name) });
     }
