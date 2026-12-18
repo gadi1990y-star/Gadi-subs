@@ -126,7 +126,16 @@ module.exports = async (req, res) => {
     const configured = configuredIndexers();
     if (!configured.length) return res.json({ streams: [] });
 
-    const meta = await cinemetaTitle(type, ttId);
+    let meta = await cinemetaTitle(type, ttId);
+    // Titles Cinemeta doesn't know (e.g. Turkish series): known aliases.
+    const KNOWN = {
+      tt37959573: ["Guller ve Gunahlar", "Sins and Roses"],
+      tt38074086: ["Guller ve Gunahlar", "Sins and Roses"]
+    };
+    if (KNOWN[ttId]) {
+      meta = meta || { name: KNOWN[ttId][0], aliases: KNOWN[ttId].slice(1), year: "" };
+      meta.aliases = [...new Set([...(meta.aliases || []), ...KNOWN[ttId]])];
+    }
     const jobs = [];
     for (const idx of configured) {
       if (type === "movie") {
