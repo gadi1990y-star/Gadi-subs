@@ -187,8 +187,22 @@ module.exports = async (req, res) => {
     // season packs / unknown numbering below).
     let pool = results;
     if (type === "series" && season && episode) {
+      // Turkish series: absolute numbering across seasons (S2E13 = ep 45
+      // when season 1 had 32). Known season lengths:
+      const SEASON_EPS = { tt37959573: { 1: 32 }, tt38074086: { 1: 32 } };
+      let absolute = null;
+      const lens = SEASON_EPS[ttId];
+      if (lens && Number(season) > 1) {
+        let sum = 0, ok = true;
+        for (let sn = 1; sn < Number(season); sn++) {
+          if (lens[sn]) sum += lens[sn]; else { ok = false; break; }
+        }
+        if (ok) absolute = sum + Number(episode);
+      }
       const exact = results.filter(it =>
-        it.seasonNum === Number(season) && it.episodeNum === Number(episode));
+        (it.seasonNum === Number(season) && it.episodeNum === Number(episode)) ||
+        (absolute !== null && it.episodeNum === absolute &&
+         (it.seasonNum === null || it.seasonNum === Number(season))));
       const packs = results.filter(it =>
         it.episodeNum === null &&
         (it.seasonNum === Number(season) || it.seasonNum === null));
