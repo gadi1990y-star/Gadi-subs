@@ -14,7 +14,7 @@ module.exports = async (req, res) => {
   return res.json({
     id: "gadi-hebdub",
     version: "2.0.0",
-    name: "גדי & Meta - Usenet",
+    name: "Nzb Life",
     description: "חיפוש Usenet בכל הקטגוריות, מדובב עברית ראשון",
     resources: ["stream"],
     types: ["movie", "series"],
