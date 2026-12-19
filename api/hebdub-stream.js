@@ -19,7 +19,6 @@
 // must be tested in Nuvio after installing and setting the env vars.
 
 const INDEXERS = [
-  { name: "Nzbgeek", keyEnv: "NZBGEEK_API_KEY", urlEnv: "NZBGEEK_API_URL", base: "https://api.nzbgeek.info/api/" },
   { name: "Nzblife", keyEnv: "NZBLIFE_API_KEY", urlEnv: "NZBLIFE_API_URL", base: "https://api.nzb.life/api" }
 ];
 // Extra indexers without code changes: INDEXERS_EXTRA env, entries separated
