@@ -12,7 +12,7 @@ module.exports = async (req, res) => {
   }
   res.setHeader('Content-Type', 'application/json');
   return res.json({
-    id: "gadi-hebdub",
+    id: "gadi-nzblife",
     version: "2.0.0",
     name: "Nzb Life",
     description: "חיפוש Usenet בכל הקטגוריות, מדובב עברית ראשון",
