@@ -13,6 +13,29 @@ const M = {
   "tt31589662": "Georgie.and.Mandys.First.Marriage"
 };
 
+// Nuvio sends some series with a TMDB id (Guller ve Gunahlar arrives as
+// tmdb:300388:2:15), so resolve tmdb:<id> to IMDb before the lookup --
+// otherwise this addon returns nothing and another addon's Hebrew shows.
+const KNOWN_TMDB = { "300388": "tt38074086" };
+const tmdbCache = new Map();
+async function resolveTmdb(tmdbId) {
+  if (KNOWN_TMDB[tmdbId]) return KNOWN_TMDB[tmdbId];
+  const hit = tmdbCache.get(tmdbId);
+  if (hit && Date.now() - hit.at < 6 * 3600 * 1000) return hit.ttId;
+  let ttId = null;
+  try {
+    const r = await fetch("https://tmdb.elfhosted.com/meta/series/tmdb:" + tmdbId + ".json",
+      { signal: AbortSignal.timeout(2500) });
+    if (r.ok) {
+      const d = await r.json();
+      const cand = d && d.meta && (d.meta.imdb_id || d.meta.id);
+      if (/^tt\d+$/.test(cand || "")) ttId = cand;
+    }
+  } catch (e) {}
+  tmdbCache.set(tmdbId, { at: Date.now(), ttId });
+  return ttId;
+}
+
 let treeCache = { ts: 0, files: [] };
 
 async function getRepoFiles() {
@@ -37,7 +60,14 @@ export default async function handler(req, res) {
   try {
     const m = decodeURIComponent(req.url || "").match(/\/subtitles\/series\/([^/.]+)/i);
     if (!m) return res.json({ subtitles: [] });
-    const [id, s, e] = m[1].split(":");
+    const parts = m[1].split(":");
+    let id, s, e;
+    if (parts[0] === "tmdb") {
+      id = await resolveTmdb(parts[1]);
+      s = parts[2]; e = parts[3];
+    } else {
+      [id, s, e] = parts;
+    }
     const show = M[id];
     if (!show || !s || !e) return res.json({ subtitles: [] });
 
