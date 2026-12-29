@@ -14,6 +14,13 @@ const M = {
   "tt23791028": "Kan.Cicekleri"
 };
 
+// Movies: IMDb id -> repo folder + subtitle language. English movie
+// subtitles live under "english subs/", not in the Hebrew "subs/" tree,
+// and must be served with their real language, never as "heb".
+const MOVIES = {
+  "tt43612870": { dir: "english subs/Kupa Rashit The Movie", lang: "eng" } // קופה ראשית: הסרט
+};
+
 // Nuvio sends some series with a TMDB id (Guller ve Gunahlar arrives as
 // tmdb:300388:2:15), so resolve tmdb:<id> to IMDb before the lookup --
 // otherwise this addon returns nothing and another addon's Hebrew shows.
@@ -59,6 +66,22 @@ export default async function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Content-Type", "application/json; charset=utf-8");
   try {
+    const movie = decodeURIComponent(req.url || "").match(/\/subtitles\/movie\/([^/.]+)/i);
+    if (movie) {
+      const entry = MOVIES[movie[1]];
+      if (!entry) return res.json({ subtitles: [] });
+      const files = await getRepoFiles();
+      const prefix = entry.dir + "/";
+      const matched = files.filter(p =>
+        p.toLowerCase().startsWith(prefix.toLowerCase()));
+      const subs = matched.map((p, idx) => ({
+        id: `gadi-movie-${movie[1]}-${idx}`,
+        url: `https://raw.githubusercontent.com/gadi1990y-star/Gadi-subs/main/${p.split("/").map(encodeURIComponent).join("/")}`,
+        lang: entry.lang,
+        SubFileName: p.split("/").pop()
+      }));
+      return res.json({ subtitles: subs });
+    }
     const m = decodeURIComponent(req.url || "").match(/\/subtitles\/series\/([^/.]+)/i);
     if (!m) return res.json({ subtitles: [] });
     const parts = m[1].split(":");
