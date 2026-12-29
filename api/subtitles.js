@@ -10,13 +10,14 @@ const M = {
   "tt0069658": "The.Young.and.the.Restless",
   "tt37959573": "Guller.ve.Gunahlar",
   "tt38074086": "Guller.ve.Gunahlar",
-  "tt31589662": "Georgie.and.Mandys.First.Marriage"
+  "tt31589662": "Georgie.and.Mandys.First.Marriage",
+  "tt23791028": "Kan.Cicekleri"
 };
 
 // Nuvio sends some series with a TMDB id (Guller ve Gunahlar arrives as
 // tmdb:300388:2:15), so resolve tmdb:<id> to IMDb before the lookup --
 // otherwise this addon returns nothing and another addon's Hebrew shows.
-const KNOWN_TMDB = { "300388": "tt38074086" };
+const KNOWN_TMDB = { "300388": "tt38074086", "219290": "tt23791028" };
 const tmdbCache = new Map();
 async function resolveTmdb(tmdbId) {
   if (KNOWN_TMDB[tmdbId]) return KNOWN_TMDB[tmdbId];
