@@ -18,7 +18,9 @@ const M = {
 // subtitles live under "english subs/", not in the Hebrew "subs/" tree,
 // and must be served with their real language, never as "heb".
 const MOVIES = {
-  "tt43612870": { dir: "english subs/Kupa Rashit The Movie", lang: "eng" } // קופה ראשית: הסרט
+  "tt43612870": { dir: "english subs/Kupa Rashit The Movie", lang: "eng" }, // קופה ראשית: הסרט
+  "tt12839480": { dir: "english subs/Saving Shuli", lang: "eng" }, // לשחרר את שולי (2021)
+  "tt37624414": { dir: "english subs/Saving Shuli San", lang: "eng" } // לשחרר את שולי סאן (2025)
 };
 
 // Nuvio sends some series with a TMDB id (Guller ve Gunahlar arrives as
