@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Israeli EPG archive built by Instinct. Sources: free-epg.de, open-epg.com. Rolling window: last 7 days + all future. -->
-<tv generator-info-name="Instinct IL EPG archive" generator-info-url="https://github.com/gadi1990y-star/Gadi-subs" source-info-name="free-epg.de + open-epg.com" date="20261231010417 +0200" build="2026-12-30T23:04:17Z">
+<tv generator-info-name="Instinct IL EPG archive" generator-info-url="https://github.com/gadi1990y-star/Gadi-subs" source-info-name="free-epg.de + open-epg.com" date="20261231010702 +0200" build="2026-12-30T23:07:02Z">
   <channel id="yesMOVIESDRAMA.il">
     <display-name>IL: YES MOVIES DRAMA HD</display-name>
     <display-name>yes MOVIES DRAMA</display-name>
@@ -1173,6 +1173,7 @@
     <icon src="https://images.open-epg.com/18748365.png"/>
   </channel>
   <channel id="israelcinema.il">
+    <display-name>IL: HOT ISRAEL CINEMA HD</display-name>
     <display-name>ערוץ הקולנוע הישראלי</display-name>
     <display-name>ערוץ הקולנוע הישראלי.il</display-name>
     <icon src="https://images.open-epg.com/18748457.png"/>
@@ -3645,7 +3646,7 @@
   <programme start="20270102221400 +0200" stop="20270103001000 +0200" channel="ערוץ14.il"><title>הפטריוטים בהגשת ינון מגל</title><desc>הפטריוטים בהגשת ינון מגל. כ' עב'. כ' סמ'. שידור חי.</desc></programme>
   <programme start="20270103001000 +0200" stop="20270103004000 +0200" channel="ערוץ14.il"><title>שיחה עם עודד הרוש - סבלימינל</title><desc>שיחה עם עודד הרוש מארח את סבלימינל. כ' עב'. כ' סמ'. ש.ח.</desc></programme>
   <programme start="20270103004000 +0200" stop="20270103010500 +0200" channel="ערוץ14.il"><title>סוכנת הכאוס</title><desc>חלוקת פשקווילים, פילוג בין ספרדים לאשכנזים ואפילו הפעלת סוכן במגזר החרדי, הם רק חלק מהשיטות שבהן השתמשו אנשי קפלן כדי ליצור כאוס בקרב החברה החרדית. כ' עב'. כ' סמ'. ש.ח.</desc></programme>
-  <programme start="20270103010500 +0200" stop="20270103013000 +0200" channel="ערוץ14.il"><title>סוכנת הכאוס</title></programme>
+  <programme start="20270103010500 +0200" stop="20270103013000 +0200" channel="ערוץ14.il"><title>סוכנת הכאוס</title><desc>חלוקת פשקווילים, פילוג בין ספרדים לאשכנזים ואפילו הפעלת סוכן במגזר החרדי, הם רק חלק מהשיטות שבהן השתמשו אנשי קפלן כדי ליצור כאוס בקרב החברה החרדית. כ' עב'. כ' סמ'. ש.ח.</desc></programme>
   <programme start="20270103013000 +0200" stop="20270103020000 +0200" channel="ערוץ14.il"><title>האנוסים</title></programme>
   <programme start="20270103020000 +0200" stop="20270103033000 +0200" channel="ערוץ14.il"><title>הפטריוטים בהגשת ינון מגל</title></programme>
   <programme start="20270103033000 +0200" stop="20270103041800 +0200" channel="ערוץ14.il"><title>שבע עם שרון גל</title></programme>
@@ -7585,7 +7586,7 @@
   <programme start="20270102223700 +0200" stop="20270102232900 +0200" channel="VivaPremium.il"><title>אהבתה של אנה - פרק 10</title><desc>לקראת החתונה, משפחת אדם ואנשי החברה מנסים למנוע את נישואיו לאנה ומאיימים על מעמדו ורכושו. השניים מתגברים על הלחצים ונישאים, אך החגיגה נקטעת כשאדם נעצר באשמת פעילות נגד השלטון. כ' עב'.</desc></programme>
   <programme start="20270102232900 +0200" stop="20270103002200 +0200" channel="VivaPremium.il"><title>רשימת החלומות</title><desc>רודריגו וגבריאלה מגלים כמה ''שיחה תמימה'' על סלבריטאים מועדפים עלולה לשנות את חייהם, כשפנטזיה הופכת למציאות - והכול משתבש בקומדיה רומנטית מפתיעה. כ' עב'.</desc></programme>
   <programme start="20270103002200 +0200" stop="20270103010700 +0200" channel="VivaPremium.il"><title>הצוואה - פרק 115</title><desc>קפטן קוניה נרצח באורוות האחוזה. סופיה המבועתת מבינה שאין ראיות נגד ויסנטה, אך נאלצת להעמיד פנים שהכול כרגיל. אוליביה נוקמת בקלאודיה, וקלאודיה מעלילה על פליקס סוזנה. פדרו אומר לאינז שהוא לא עם מריאנה. ש.ח.</desc></programme>
-  <programme start="20270103010700 +0200" stop="20270103014800 +0200" channel="VivaPremium.il"><title>תשמור עליי - פרק 14</title></programme>
+  <programme start="20270103010700 +0200" stop="20270103014800 +0200" channel="VivaPremium.il"><title>תשמור עליי - פרק 14</title><desc>קטלינה חוזרת לאחוזה ומאשימה את ארמיס במתקפות. ברברה וסלבדור מתוודים על רגשותיהם ומתנשקים, אינס מתחפשת למורה לפסנתר כדי להתקרב לבנה, וקטלינה מתחילה לעקוב אחרי אביה. כ' עב'. ש.ח.</desc></programme>
   <programme start="20270103014800 +0200" stop="20270103022300 +0200" channel="VivaPremium.il"><title>חדש! המבט שלה 3 - פרק 6</title></programme>
   <programme start="20270103022300 +0200" stop="20270103030500 +0200" channel="VivaPremium.il"><title>חזור אליי - פרק 51</title></programme>
   <programme start="20270103030500 +0200" stop="20270103034700 +0200" channel="VivaPremium.il"><title>חזור אליי - פרק 52</title></programme>
@@ -12582,7 +12583,7 @@
   <programme start="20270102230000 +0200" stop="20270102234900 +0200" channel="ערוץהנופש.il"><title>המסע המופלא של אהרוני וגידי 7 - פרק סיום</title><desc>ביקור במכולת סינית שמוכרת דברים מוזרים, שיעור בישול איטלקי, ודו-קרב יריות במשחק וידאו, אהרוני וגידי נפרדים מאמריקה בדרכם הייחודית. כ' עב'. ש.ח.</desc></programme>
   <programme start="20270102234900 +0200" stop="20270103001900 +0200" channel="ערוץהנופש.il"><title>הכי בעולם 3 - טרוגיר</title><desc>ירדן הראל מגלה יעד חדש ומפתיע: הריוויירה הקרואטית. נטייל בעיר העתיקה, נצלול לביקור בספינה טבועה (לא הטיטניק) ונענה על השאלה הקולינרית: מה זה אוכל דלמתי ולמה הוא כל כך טעים? ת.פ. כ' עב'. ש.ח.</desc></programme>
   <programme start="20270103003600 +0200" stop="20270103010600 +0200" channel="ערוץהנופש.il"><title>הכי בעולם 3 - בוקרשט</title><desc>הפעם חופשה אורבנית בבירת רומניה: נטפס על שער הניצחון, נאכל קבב דונר, ונתפנק בפארק מים מטורף. והאתגר הגדול של הפרק: לגרום לירדן לנהוג במכונית מיניאטורית ברחבי בוקרשט בלי להרוס אותה או את העיר. ת.פ כ עב ש.ח.</desc></programme>
-  <programme start="20270103010600 +0200" stop="20270103013100 +0200" channel="ערוץהנופש.il"><title>חוויה יוונית - הרפתקת צלילה</title></programme>
+  <programme start="20270103010600 +0200" stop="20270103013100 +0200" channel="ערוץהנופש.il"><title>חוויה יוונית - הרפתקת צלילה</title><desc>פיטר אנדרה קופץ על הספינה ויוצא להרפתקת צלילה סולו בזמן שדימיטרי מגלה את הסיבה לעצי הדקל הגוססים סביב הים התיכון. כ' עב'. ש.ח.</desc></programme>
   <programme start="20270103013100 +0200" stop="20270103014000 +0200" channel="ערוץהנופש.il"><title>אוהד הנווד 2 - פרק 7</title></programme>
   <programme start="20270103014000 +0200" stop="20270103020100 +0200" channel="ערוץהנופש.il"><title>השף המטייל - צפון קווינסלנד</title></programme>
   <programme start="20270103020100 +0200" stop="20270103022300 +0200" channel="ערוץהנופש.il"><title>מטיילים עם דר' כריס 2 - 3. ההמבורגר הלוה</title></programme>
@@ -15089,7 +15090,7 @@
   <programme start="20270103005100 +0200" stop="20270103010000 +0200" channel="בייבי.il"><title>ירח - פרק 8</title><desc>סדרת לילה. חווית צפייה היוצרת אווירה נעימה ומרגיעה לפעוטות ולהורים לקראת שנת הלילה. כ' עב'. מדובב.  ש.ח.</desc></programme>
   <programme start="20270103010000 +0200" stop="20270103010400 +0200" channel="בייבי.il"><title>עצמו את העיניים - פרק 12</title><desc>שבו, עצמו את העיניים והירגעו. זה הזמן ללכת לישון. כ' עב'.  ש.ח.</desc></programme>
   <programme start="20270103010400 +0200" stop="20270103010700 +0200" channel="בייבי.il"><title>העולם המופלא - פרק 16</title><desc>צילומי טבע מרהיבים בנושאים שונים ובסביבה משתנה: חיות, יערות גשם, שקיעות, ים ועוד. כ' עב'. מדובב.  ש.ח.</desc></programme>
-  <programme start="20270103010700 +0200" stop="20270103011000 +0200" channel="בייבי.il"><title>לילה טוב - פרק 12</title></programme>
+  <programme start="20270103010700 +0200" stop="20270103011000 +0200" channel="בייבי.il"><title>לילה טוב - פרק 12</title><desc>אמרו לילה טוב ליום ותנו לעצמכם לשקוע לשנת לילה נעימה. כ' עב'.  ש.ח.</desc></programme>
   <programme start="20270103011000 +0200" stop="20270103012000 +0200" channel="בייבי.il"><title>אוקיינוס - פרק 2</title></programme>
   <programme start="20270103012000 +0200" stop="20270103013000 +0200" channel="בייבי.il"><title>הנחל - פרק 13</title></programme>
   <programme start="20270103013000 +0200" stop="20270103014000 +0200" channel="בייבי.il"><title>פרחים - פרק 11</title></programme>
@@ -21444,7 +21445,7 @@
   <programme start="20270103004300 +0200" stop="20270103005000 +0200" channel="JimJam.il"><title>דייזי ואולי: 4</title><desc>סדרה לגיל הרך המעודדת ילדים להיות סקרנים ולחקור את העולם סביבם.</desc></programme>
   <programme start="20270103005000 +0200" stop="20270103005700 +0200" channel="JimJam.il"><title>דייזי ואולי: 5</title><desc>סדרה לגיל הרך המעודדת ילדים להיות סקרנים ולחקור את העולם סביבם.</desc></programme>
   <programme start="20270103005700 +0200" stop="20270103010600 +0200" channel="JimJam.il"><title>דייזי ואולי: 6</title><desc>סדרה לגיל הרך המעודדת ילדים להיות סקרנים ולחקור את העולם סביבם.</desc></programme>
-  <programme start="20270103010600 +0200" stop="20270103011700 +0200" channel="JimJam.il"><title>ראף-ראף, טוויט ודייב: 3</title></programme>
+  <programme start="20270103010600 +0200" stop="20270103011700 +0200" channel="JimJam.il"><title>ראף-ראף, טוויט ודייב: 3</title><desc>רף-ראף הגור, טוויט האפרוח ודייב הפנדה יוצאים למסע הרפתקאות עם האטי האוגר. על הדרך הם פותרים חידות מרתקות. מי מהם יענה נכון?</desc></programme>
   <programme start="20270103011700 +0200" stop="20270103013000 +0200" channel="JimJam.il"><title>ראף-ראף, טוויט ודייב: 4</title></programme>
   <programme start="20270103013000 +0200" stop="20270103014300 +0200" channel="JimJam.il"><title>ליאו שומר חיות הבר 2: 2</title></programme>
   <programme start="20270103014300 +0200" stop="20270103015000 +0200" channel="JimJam.il"><title>טילדה: 5</title></programme>
@@ -27945,7 +27946,7 @@
   <programme start="20270102163000 +0200" stop="20270102195500 +0200" channel="SHANSONTV.il"><title>הבאזאר הסלבי</title><desc>קונצרט. כוכבי השנסון.</desc></programme>
   <programme start="20270102195500 +0200" stop="20270102211000 +0200" channel="SHANSONTV.il"><title>רשמקול</title><desc>מיטב הלהיטים של להקת ABBA.</desc></programme>
   <programme start="20270102211000 +0200" stop="20270103000500 +0200" channel="SHANSONTV.il"><title>הבאזאר הסלבי</title><desc>קונצרט. כוכבי השנסון.</desc></programme>
-  <programme start="20270103010500 +0200" stop="20270103020500 +0200" channel="SHANSONTV.il"><title>השאנסון בעולם</title></programme>
+  <programme start="20270103010500 +0200" stop="20270103020500 +0200" channel="SHANSONTV.il"><title>השאנסון בעולם</title><desc>פופ. מיקס-סלט.</desc></programme>
   <programme start="20270103020500 +0200" stop="20270103033000 +0200" channel="SHANSONTV.il"><title>השורה הראשונה</title></programme>
   <programme start="20270103033000 +0200" stop="20270103035500 +0200" channel="SHANSONTV.il"><title>רשמקול</title></programme>
   <programme start="20270103035500 +0200" stop="20270103052500 +0200" channel="SHANSONTV.il"><title>שאנסון, שאנסון, שאנסון!</title></programme>
@@ -28819,7 +28820,7 @@
   <programme start="20270103004300 +0200" stop="20270103005000 +0200" channel="JimJamRUS.il"><title>דייזי ואולי: 4</title><desc>סדרה לגיל הרך המעודדת ילדים להיות סקרנים ולחקור את העולם סביבם.</desc></programme>
   <programme start="20270103005000 +0200" stop="20270103005700 +0200" channel="JimJamRUS.il"><title>דייזי ואולי: 5</title><desc>סדרה לגיל הרך המעודדת ילדים להיות סקרנים ולחקור את העולם סביבם.</desc></programme>
   <programme start="20270103005700 +0200" stop="20270103010600 +0200" channel="JimJamRUS.il"><title>דייזי ואולי: 6</title><desc>סדרה לגיל הרך המעודדת ילדים להיות סקרנים ולחקור את העולם סביבם.</desc></programme>
-  <programme start="20270103010600 +0200" stop="20270103011700 +0200" channel="JimJamRUS.il"><title>ראף-ראף, טוויט ודייב: 3</title></programme>
+  <programme start="20270103010600 +0200" stop="20270103011700 +0200" channel="JimJamRUS.il"><title>ראף-ראף, טוויט ודייב: 3</title><desc>רף-ראף הגור, טוויט האפרוח ודייב הפנדה יוצאים למסע הרפתקאות עם האטי האוגר. על הדרך הם פותרים חידות מרתקות. מי מהם יענה נכון?</desc></programme>
   <programme start="20270103011700 +0200" stop="20270103013000 +0200" channel="JimJamRUS.il"><title>ראף-ראף, טוויט ודייב: 4</title></programme>
   <programme start="20270103013000 +0200" stop="20270103014300 +0200" channel="JimJamRUS.il"><title>ליאו שומר חיות הבר 2: 2</title></programme>
   <programme start="20270103014300 +0200" stop="20270103015000 +0200" channel="JimJamRUS.il"><title>טילדה: 5</title></programme>
@@ -35735,7 +35736,7 @@
   <programme start="20270102224800 +0200" stop="20270102233600 +0200" channel="hotisraelentertainment.il"><title>לגעת באושר</title><desc>טלנובלה. פרק 70: נדב חושב שעפרה לא רוצה אותו יותר, לאחר שראה אותה עם נתי. איצ'ו מנסה לשכנע את קארין שהוא אוהב אותה. ארנון וימית מבשרים לחווה שהם עומדים להתחתן, וזו עושה סצינה שגורמת לימית לצאת. כ' עב'</desc></programme>
   <programme start="20270102233600 +0200" stop="20270103002000 +0200" channel="hotisraelentertainment.il"><title>לגעת באושר</title><desc>טלנובלה. פרק 71: לבנה מגלה שדן הוא אבי זיו. היא בורחת מהפאב, וזיו לא מבין למה. נדב ואירית מנסים לשקם את נישואיהם. נדב מבקש לפגוש את האם הפונדקאית. עפרה לא חשה בטוב וימית לוקחת אותה לקליניקה. כ' עב'.</desc></programme>
   <programme start="20270103002000 +0200" stop="20270103010700 +0200" channel="hotisraelentertainment.il"><title>לגעת באושר</title><desc>טלנובלה. פרק 72: ימית מודיעה לנדב ואירית שהיא נוסעת. זיו חוזר הביתה ונמנע מלדבר עם דן. לבנה מספרת לעפרה על הגילוי. איצ'ו רוצה לגדל עם קארין את הילד, אך היא מעוניינת לעבור הפלה. כ' עב'.</desc></programme>
-  <programme start="20270103010700 +0200" stop="20270103013700 +0200" channel="hotisraelentertainment.il"><title>חדש! גולסטאר פיליפינים</title></programme>
+  <programme start="20270103010700 +0200" stop="20270103013700 +0200" channel="hotisraelentertainment.il"><title>חדש! גולסטאר פיליפינים</title><desc>הקבוצות נערכות לאימון הבא שיקבע מי יישן בווילה ומי יישן על החוף - אימון שמסתיים בדרמה גדולה. בערב, החבורה נערכת לטקס החזרה שיקבע מי מבין המנופים יחזור לקבוצה.</desc></programme>
   <programme start="20270103013700 +0200" stop="20270103020300 +0200" channel="hotisraelentertainment.il"><title>חדש! גולסטאר פיליפינים</title></programme>
   <programme start="20270103020300 +0200" stop="20270103023300 +0200" channel="hotisraelentertainment.il"><title>חדש! גולסטאר פיליפינים</title></programme>
   <programme start="20270103023300 +0200" stop="20270103025600 +0200" channel="hotisraelentertainment.il"><title>פולמון 2</title></programme>
