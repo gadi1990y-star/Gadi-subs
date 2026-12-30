@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Israeli EPG archive built by Instinct. Sources: free-epg.de, open-epg.com. Rolling window: last 7 days + all future. -->
-<tv generator-info-name="Instinct IL EPG archive" generator-info-url="https://github.com/gadi1990y-star/Gadi-subs" source-info-name="free-epg.de + open-epg.com" date="20261231010702 +0200" build="2026-12-30T23:07:02Z">
+<tv generator-info-name="Instinct IL EPG archive" generator-info-url="https://github.com/gadi1990y-star/Gadi-subs" source-info-name="free-epg.de + open-epg.com" date="20261231010929 +0200" build="2026-12-30T23:09:29Z">
   <channel id="yesMOVIESDRAMA.il">
     <display-name>IL: YES MOVIES DRAMA HD</display-name>
     <display-name>yes MOVIES DRAMA</display-name>
@@ -1163,6 +1163,7 @@
     <icon src="https://images.open-epg.com/x1739.png"/>
   </channel>
   <channel id="i24hebrew.il">
+    <display-name>IL: YES I24 NEWS HD</display-name>
     <display-name>I24 עברית</display-name>
     <display-name>I24 עברית.il</display-name>
     <icon src="https://images.open-epg.com/18748421.png"/>
@@ -5679,7 +5680,7 @@
   <programme start="20270102231500 +0200" stop="20270102233800 +0200" channel="ערוץ24החדש.il"><title>קול הסיפור - הראל סקעת</title><desc>''קול הסיפור'', סדרת דוקו-מוזיקה על מיטב הזמרים, הזמרות והלהקות בישראל, מתחילת דרכם ועד היום. כ' עב'. ש.ח.</desc></programme>
   <programme start="20270102233800 +0200" stop="20270103000100 +0200" channel="ערוץ24החדש.il"><title>קומדי סטור</title><desc>תוכנית המערכונים פורצת הדרך ששודרה במשך שלוש עונות וחשפה את הקהל הישראלי למטבעות לשון חדשים ודמויות שהפכו לחלק מפנתיאון ההומור הישראלי. בהשתתפות: צביקה הדר, אסף אשתר, גיל ססובר, איתי שגב ועוד. כ' עב'. ש.ח.</desc></programme>
   <programme start="20270103002200 +0200" stop="20270103010900 +0200" channel="ערוץ24החדש.il"><title>משחק החיים - פרק 41</title><desc>ירון מנסה לשכנע את ליה לא להתיחס ברצינות לפתק שקבלה אבל ליה חושדת ומספרת לו על הבגידה של קובי בלונדון. אודי וענבר בקאמבק ואודי אף אומר לה שהוא אוהב אותה. הרופא מכין את מישל להוצאות כספיות גדולות.כ' עב ש.ח.</desc></programme>
-  <programme start="20270103010900 +0200" stop="20270103013400 +0200" channel="ערוץ24החדש.il"><title>קרוב רחוק - פרק 86</title></programme>
+  <programme start="20270103010900 +0200" stop="20270103013400 +0200" channel="ערוץ24החדש.il"><title>קרוב רחוק - פרק 86</title><desc>כולם מנסים לעכל את החדשות המרות על מצבו של ארי, וארי מקבל החלטה לגבי ההמשך. דין חוזר הביתה לבדוק אם אימא שלו שוב ברחה ומופתע ממה שמחכה לו שם. כ' עב'.</desc></programme>
   <programme start="20270103013400 +0200" stop="20270103022500 +0200" channel="ערוץ24החדש.il"><title>עושות טובה</title></programme>
   <programme start="20270103022500 +0200" stop="20270103025500 +0200" channel="ערוץ24החדש.il"><title>קסם המזרח</title></programme>
   <programme start="20270103025500 +0200" stop="20270103053000 +0200" channel="ערוץ24החדש.il"><title>טיסת לילה</title></programme>
