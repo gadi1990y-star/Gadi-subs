@@ -201155,4 +201155,730 @@
 <programme start="20270105010500 +0200" stop="20270105025500 +0200" channel="pp-live:pengutv~a7_348093">
   <title>מהדורת 15</title>
 </programme>
+<channel id="pp-live:pengutv~a4_326558">
+  <display-name>📺 DE: SP 1 4K</display-name>
+  <display-name>DE: SP 1 4K</display-name>
+  <display-name>SP 1 4K</display-name>
+  <display-name>DE | SKY SPORT 4K UHD</display-name>
+  <display-name>SKY SPORT 4K UHD</display-name>
+  <icon src="http://myserveriptv.com:2082/images/326558.png"/>
+</channel>
+<programme start="20270101013000 +0100" stop="20270101053000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270101053000 +0100" stop="20270101060000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270101060000 +0100" stop="20270101090000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270101090000 +0100" stop="20270101110000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Villa Park Stadion in Brimingham, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270101110000 +0100" stop="20270101130000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Autodromo Hermanos Rodriguez in Mexico City, Mexiko.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270101130000 +0100" stop="20270101150000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Yas Marina Circuit in Yas Island, Abu Dhabi, Vereinigte Arabische Emirate.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270101150000 +0100" stop="20270101163500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Benetton Formula</title>
+  <desc>Anlässlich des 30-jährigen Jubiläums ihrer gewonnenen Weltmeisterschaften wird die Geschichte der legendären italienischen Scuderia erzählt. Erfahren Sie, wie ihre Innovationen die Formel 1 revolutionierten und den Rennsport nachhaltig prägten!</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270101163500 +0100" stop="20270101183500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Hill Dickinson Stadium in Liverpool, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270101183500 +0100" stop="20270101203500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Villa Park Stadion in Brimingham, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270101203500 +0100" stop="20270101221000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Ein Sommer in Italien - WM 1990</title>
+  <desc>Im Sommer 1990 erlebt Deutschland einen Freudentaumel: Die Nationalmannschaft wird in Italien Fußballweltmeister und schreibt unter Teamchef Franz Beckenbauer Sportgeschichte. Jahrzehnte später wird das Turnier neu beleuchtet, mit persönlichen Erinnerungen der Spieler und Archivfunden aus dem FIFA-Bestand. Es zeigt auch ein Land im Umbruch. Im Mittelpunkt stehen Zusammenhalt, Loyalität und das Gefühl von Aufbruch in einem frisch wiedervereinigten Deutschland.</desc>
+  <category>Movie</category>
+</programme>
+<programme start="20270101221000 +0100" stop="20270102001000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Autodromo Hermanos Rodriguez in Mexico City, Mexiko.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102001000 +0100" stop="20270102021000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Yas Marina Circuit in Yas Island, Abu Dhabi, Vereinigte Arabische Emirate.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102021000 +0100" stop="20270102022500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Programminformation</title>
+  <category>Special</category>
+</programme>
+<programme start="20270102022500 +0100" stop="20270102042500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>DFB-Pokal</title>
+  <desc>Aus der Allianz Arena München, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102042500 +0100" stop="20270102062500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>DFB-Pokal</title>
+  <desc>Aus dem Deutsche Bank Park, Frankfurt, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102062500 +0100" stop="20270102082500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem St. James' Park in Newcastle upon Tyne, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102082500 +0100" stop="20270102102500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Selhurst Park in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102102500 +0100" stop="20270102105500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.1.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270102105500 +0100" stop="20270102112000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.2.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270102112000 +0100" stop="20270102132000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Villa Park Stadion in Brimingham, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102132000 +0100" stop="20270102155000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem American Express Community Stadium in Brighton, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102155000 +0100" stop="20270102182000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Anfield in Liverpool, Merseyside, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102182000 +0100" stop="20270102203000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Vitality Stadium in Bournemouth, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102203000 +0100" stop="20270102223000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem American Express Community Stadium in Brighton, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270102223000 +0100" stop="20270103000500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Ein Sommer in Italien - WM 1990</title>
+  <desc>Im Sommer 1990 erlebt Deutschland einen Freudentaumel: Die Nationalmannschaft wird in Italien Fußballweltmeister und schreibt unter Teamchef Franz Beckenbauer Sportgeschichte. Jahrzehnte später wird das Turnier neu beleuchtet, mit persönlichen Erinnerungen der Spieler und Archivfunden aus dem FIFA-Bestand. Es zeigt auch ein Land im Umbruch. Im Mittelpunkt stehen Zusammenhalt, Loyalität und das Gefühl von Aufbruch in einem frisch wiedervereinigten Deutschland.</desc>
+  <category>Movie</category>
+</programme>
+<programme start="20270103000500 +0100" stop="20270103020500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Yas Marina Circuit in Yas Island, Abu Dhabi, Vereinigte Arabische Emirate.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270103020500 +0100" stop="20270103034000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Benetton Formula</title>
+  <desc>Anlässlich des 30-jährigen Jubiläums ihrer gewonnenen Weltmeisterschaften wird die Geschichte der legendären italienischen Scuderia erzählt. Erfahren Sie, wie ihre Innovationen die Formel 1 revolutionierten und den Rennsport nachhaltig prägten!</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270103034000 +0100" stop="20270103041000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.4.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270103041000 +0100" stop="20270103044000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.5.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270103044000 +0100" stop="20270103051500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.6.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270103051500 +0100" stop="20270103071500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Anfield in Liverpool, Merseyside, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270103071500 +0100" stop="20270103085000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Ein Sommer in Italien - WM 1990</title>
+  <desc>Im Sommer 1990 erlebt Deutschland einen Freudentaumel: Die Nationalmannschaft wird in Italien Fußballweltmeister und schreibt unter Teamchef Franz Beckenbauer Sportgeschichte. Jahrzehnte später wird das Turnier neu beleuchtet, mit persönlichen Erinnerungen der Spieler und Archivfunden aus dem FIFA-Bestand. Es zeigt auch ein Land im Umbruch. Im Mittelpunkt stehen Zusammenhalt, Loyalität und das Gefühl von Aufbruch in einem frisch wiedervereinigten Deutschland.</desc>
+  <category>Movie</category>
+</programme>
+<programme start="20270103085000 +0100" stop="20270103105000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem American Express Community Stadium in Brighton, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270103105000 +0100" stop="20270103125000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Anfield in Liverpool, Merseyside, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270103125000 +0100" stop="20270103145000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Vitality Stadium in Bournemouth, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270103145000 +0100" stop="20270103170000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Stamford Bridge Stadion in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270103170000 +0100" stop="20270103193000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Etihad Stadium in Manchester, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270103193000 +0100" stop="20270103200000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL: Match of the Week: Die Analyse</title>
+  <desc>Direkt im Anschluss an das Spitzenspiel der Premier League zerlegen Experten die entscheidenden Spielszenen. Detaillierte Taktik-Analysen, Zeitlupen und fundierte Bewertungen beleuchten die Schlüsselsituationen der absoluten Toppartie.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270103200000 +0100" stop="20270103203000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL: All Goals: Die Highlight-Show</title>
+  <desc>Im Anschluss an das &quot;Match of the Week&quot; stehen alle Tore und Höhepunkte des Spieltags im Fokus.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270103203000 +0100" stop="20270103223000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Stamford Bridge Stadion in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270103223000 +0100" stop="20270103231000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Begleitet wird der extreme Saisonstart 2026 bei der Rallye Monte-Carlo, bei dem sich Oliver Solberg auf Eis und Nebel gegen sein Vorbild Sébastien Ogier beweisen muss, während Hyundai unter dem neuen Teamchef Andrew Wheatley seinen Neuanfang startet.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270103231000 +0100" stop="20270103235500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Die Staffel der Dokumentationsreihe wirft einen Blick hinter die Kulissen der Rallye-Weltmeisterschaftssaison 2026 und begleitet Toyota, Hyundai und M-Sport Ford auf ihrem Weg durch die letzte Saison der Rally1-Fahrzeuggeneration.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270103235500 +0100" stop="20270104004000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Wir bekommen exklusive Einblicke in die Höhepunkte und Herausforderungen des Rallye-Sports.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270104004000 +0100" stop="20270104012500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Wir bekommen exklusive Einblicke in die Höhepunkte und Herausforderungen des Rallye-Sports.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270104012500 +0100" stop="20270104021000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Die preisgekrönte Serie More than Machine kehrt mit der 3. Staffel zurück und bietet einen Blick hinter die Kulissen der WRC-Saison 2026, in der bis zur letzten Sekunde um den Titel gekämpft wurde.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270104021000 +0100" stop="20270104041000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Yas Marina Circuit in Yas Island, Abu Dhabi, Vereinigte Arabische Emirate.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270104041000 +0100" stop="20270104054500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Benetton Formula</title>
+  <desc>Anlässlich des 30-jährigen Jubiläums ihrer gewonnenen Weltmeisterschaften wird die Geschichte der legendären italienischen Scuderia erzählt. Erfahren Sie, wie ihre Innovationen die Formel 1 revolutionierten und den Rennsport nachhaltig prägten!</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270104054500 +0100" stop="20270104074500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Stamford Bridge Stadion in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270104074500 +0100" stop="20270104094500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Etihad Stadium in Manchester, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270104094500 +0100" stop="20270104103000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Die preisgekrönte Serie More than Machine kehrt mit der 3. Staffel zurück und bietet einen Blick hinter die Kulissen der WRC-Saison 2026, in der bis zur letzten Sekunde um den Titel gekämpft wurde.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270104103000 +0100" stop="20270104105000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Programminformation</title>
+  <category>Special</category>
+</programme>
+<programme start="20270104105000 +0100" stop="20270104145000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270104145000 +0100" stop="20270104185000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270104185000 +0100" stop="20270104225000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270104225000 +0100" stop="20270105025000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270105025000 +0100" stop="20270105060000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270105060000 +0100" stop="20270105084500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270105084500 +0100" stop="20270105104500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Stamford Bridge Stadion in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105104500 +0100" stop="20270105124500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Etihad Stadium in Manchester, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105124500 +0100" stop="20270105144500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Yas Marina Circuit in Yas Island, Abu Dhabi, Vereinigte Arabische Emirate.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105144500 +0100" stop="20270105162000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Ein Sommer in Italien - WM 1990</title>
+  <desc>Im Sommer 1990 erlebt Deutschland einen Freudentaumel: Die Nationalmannschaft wird in Italien Fußballweltmeister und schreibt unter Teamchef Franz Beckenbauer Sportgeschichte. Jahrzehnte später wird das Turnier neu beleuchtet, mit persönlichen Erinnerungen der Spieler und Archivfunden aus dem FIFA-Bestand. Es zeigt auch ein Land im Umbruch. Im Mittelpunkt stehen Zusammenhalt, Loyalität und das Gefühl von Aufbruch in einem frisch wiedervereinigten Deutschland.</desc>
+  <category>Movie</category>
+</programme>
+<programme start="20270105162000 +0100" stop="20270105182000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Stamford Bridge Stadion in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105182000 +0100" stop="20270105202000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Etihad Stadium in Manchester, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105202000 +0100" stop="20270105223000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Emirates Stadium in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105223000 +0100" stop="20270106000500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Ein Sommer in Italien - WM 1990</title>
+  <desc>Im Sommer 1990 erlebt Deutschland einen Freudentaumel: Die Nationalmannschaft wird in Italien Fußballweltmeister und schreibt unter Teamchef Franz Beckenbauer Sportgeschichte. Jahrzehnte später wird das Turnier neu beleuchtet, mit persönlichen Erinnerungen der Spieler und Archivfunden aus dem FIFA-Bestand. Es zeigt auch ein Land im Umbruch. Im Mittelpunkt stehen Zusammenhalt, Loyalität und das Gefühl von Aufbruch in einem frisch wiedervereinigten Deutschland.</desc>
+  <category>Movie</category>
+</programme>
+<programme start="20270106000500 +0100" stop="20270106020500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>DFB-Pokal</title>
+  <desc>Aus dem Deutsche Bank Park, Frankfurt, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270106020500 +0100" stop="20270106034000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Benetton Formula</title>
+  <desc>Anlässlich des 30-jährigen Jubiläums ihrer gewonnenen Weltmeisterschaften wird die Geschichte der legendären italienischen Scuderia erzählt. Erfahren Sie, wie ihre Innovationen die Formel 1 revolutionierten und den Rennsport nachhaltig prägten!</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270106034000 +0100" stop="20270106054000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Yas Marina Circuit in Yas Island, Abu Dhabi, Vereinigte Arabische Emirate.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270106054000 +0100" stop="20270106071500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Ein Sommer in Italien - WM 1990</title>
+  <desc>Im Sommer 1990 erlebt Deutschland einen Freudentaumel: Die Nationalmannschaft wird in Italien Fußballweltmeister und schreibt unter Teamchef Franz Beckenbauer Sportgeschichte. Jahrzehnte später wird das Turnier neu beleuchtet, mit persönlichen Erinnerungen der Spieler und Archivfunden aus dem FIFA-Bestand. Es zeigt auch ein Land im Umbruch. Im Mittelpunkt stehen Zusammenhalt, Loyalität und das Gefühl von Aufbruch in einem frisch wiedervereinigten Deutschland.</desc>
+  <category>Movie</category>
+</programme>
+<programme start="20270106071500 +0100" stop="20270106091500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Emirates Stadium in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270106091500 +0100" stop="20270106094500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.1.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270106094500 +0100" stop="20270106101500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.2.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270106101500 +0100" stop="20270106104500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.3.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270106104500 +0100" stop="20270106111500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.4.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270106111500 +0100" stop="20270106114500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.5.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270106114500 +0100" stop="20270106121500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.6.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270106121500 +0100" stop="20270106124000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.7.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270106124000 +0100" stop="20270106144000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>DFB-Pokal</title>
+  <desc>Aus der Allianz Arena München, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270106144000 +0100" stop="20270106164000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>DFB-Pokal</title>
+  <desc>Aus dem Deutsche Bank Park, Frankfurt, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270106164000 +0100" stop="20270106170500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.1.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270106170500 +0100" stop="20270106190500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Stamford Bridge Stadion in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270106190500 +0100" stop="20270106210500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Emirates Stadium in London, Großbritannien.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270106210500 +0100" stop="20270106231500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Elland Road Stadium in Leeds, England, Vereinigtes Königreich.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270106231500 +0100" stop="20270107011500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Etihad Stadium in Manchester, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270107011500 +0100" stop="20270107025000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Ein Sommer in Italien - WM 1990</title>
+  <desc>Im Sommer 1990 erlebt Deutschland einen Freudentaumel: Die Nationalmannschaft wird in Italien Fußballweltmeister und schreibt unter Teamchef Franz Beckenbauer Sportgeschichte. Jahrzehnte später wird das Turnier neu beleuchtet, mit persönlichen Erinnerungen der Spieler und Archivfunden aus dem FIFA-Bestand. Es zeigt auch ein Land im Umbruch. Im Mittelpunkt stehen Zusammenhalt, Loyalität und das Gefühl von Aufbruch in einem frisch wiedervereinigten Deutschland.</desc>
+  <category>Movie</category>
+</programme>
+<programme start="20270107025000 +0100" stop="20270107045000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Yas Marina Circuit in Yas Island, Abu Dhabi, Vereinigte Arabische Emirate.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270107045000 +0100" stop="20270107062500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Benetton Formula</title>
+  <desc>Anlässlich des 30-jährigen Jubiläums ihrer gewonnenen Weltmeisterschaften wird die Geschichte der legendären italienischen Scuderia erzählt. Erfahren Sie, wie ihre Innovationen die Formel 1 revolutionierten und den Rennsport nachhaltig prägten!</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270107062500 +0100" stop="20270107082500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Elland Road Stadium in Leeds, England, Vereinigtes Königreich.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270107082500 +0100" stop="20270107091000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Die preisgekrönte Serie More than Machine kehrt mit der 3. Staffel zurück und bietet einen Blick hinter die Kulissen der WRC-Saison 2026, in der bis zur letzten Sekunde um den Titel gekämpft wurde.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270107091000 +0100" stop="20270107105000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Ein Sommer in Italien - WM 1990</title>
+  <desc>Im Sommer 1990 erlebt Deutschland einen Freudentaumel: Die Nationalmannschaft wird in Italien Fußballweltmeister und schreibt unter Teamchef Franz Beckenbauer Sportgeschichte. Jahrzehnte später wird das Turnier neu beleuchtet, mit persönlichen Erinnerungen der Spieler und Archivfunden aus dem FIFA-Bestand. Es zeigt auch ein Land im Umbruch. Im Mittelpunkt stehen Zusammenhalt, Loyalität und das Gefühl von Aufbruch in einem frisch wiedervereinigten Deutschland.</desc>
+  <category>Movie</category>
+</programme>
+<programme start="20270107105000 +0100" stop="20270107125000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>DFB-Pokal</title>
+  <desc>Aus der Allianz Arena München, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270107125000 +0100" stop="20270107145000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>DFB-Pokal</title>
+  <desc>Aus dem Deutsche Bank Park, Frankfurt, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270107145000 +0100" stop="20270107153000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Begleitet wird der extreme Saisonstart 2026 bei der Rallye Monte-Carlo, bei dem sich Oliver Solberg auf Eis und Nebel gegen sein Vorbild Sébastien Ogier beweisen muss, während Hyundai unter dem neuen Teamchef Andrew Wheatley seinen Neuanfang startet.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270107153000 +0100" stop="20270107161500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Die Staffel der Dokumentationsreihe wirft einen Blick hinter die Kulissen der Rallye-Weltmeisterschaftssaison 2026 und begleitet Toyota, Hyundai und M-Sport Ford auf ihrem Weg durch die letzte Saison der Rally1-Fahrzeuggeneration.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270107161500 +0100" stop="20270107170000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Wir bekommen exklusive Einblicke in die Höhepunkte und Herausforderungen des Rallye-Sports.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270107170000 +0100" stop="20270107174500 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Wir bekommen exklusive Einblicke in die Höhepunkte und Herausforderungen des Rallye-Sports.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270107174500 +0100" stop="20270107183000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>WRC: More Than Machine</title>
+  <desc>Die preisgekrönte Serie More than Machine kehrt mit der 3. Staffel zurück und bietet einen Blick hinter die Kulissen der WRC-Saison 2026, in der bis zur letzten Sekunde um den Titel gekämpft wurde.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270107183000 +0100" stop="20270107203000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Elland Road Stadium in Leeds, England, Vereinigtes Königreich.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270107203000 +0100" stop="20270107230000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Old Trafford Stadion in Manchester, England.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270107230000 +0100" stop="20270107233000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL: Match of the Week: Die Analyse</title>
+  <desc>Direkt im Anschluss an das Spitzenspiel der Premier League zerlegen Experten die entscheidenden Spielszenen. Detaillierte Taktik-Analysen, Zeitlupen und fundierte Bewertungen beleuchten die Schlüsselsituationen der absoluten Toppartie.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270107233000 +0100" stop="20270108000000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL: All Goals: Die Highlight-Show</title>
+  <desc>Im Anschluss an das &quot;Match of the Week&quot; stehen alle Tore und Höhepunkte des Spieltags im Fokus.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270108000000 +0100" stop="20270108020000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Elland Road Stadium in Leeds, England, Vereinigtes Königreich.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270108020000 +0100" stop="20270108040000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>F1</title>
+  <desc>Vom Yas Marina Circuit in Yas Island, Abu Dhabi, Vereinigte Arabische Emirate.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270108040000 +0100" stop="20270108043000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.1.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270108043000 +0100" stop="20270108050000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>Golf: Greatest Holes</title>
+  <desc>Ep.2.</desc>
+  <category>Series</category>
+</programme>
+<programme start="20270108050000 +0100" stop="20270108070000 +0100" channel="pp-live:pengutv~a4_326558">
+  <title>PL</title>
+  <desc>Aus dem Old Trafford Stadion in Manchester, England.</desc>
+  <category>Sports</category>
+</programme>
+<channel id="pp-live:pengutv~a4_326578">
+  <display-name>📺 DE: SBL 4K</display-name>
+  <display-name>DE: SBL 4K</display-name>
+  <display-name>SBL 4K</display-name>
+  <display-name>DE | SKY SPORT BUNDESLIGA 4K UHD</display-name>
+  <display-name>SKY SPORT BUNDESLIGA 4K UHD</display-name>
+  <icon src="http://myserveriptv.com:2082/images/326578.png"/>
+</channel>
+<programme start="20270101023000 +0100" stop="20270101043000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus dem Deutsche Bank Park, Frankfurt, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270101043000 +0100" stop="20270101063000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus dem Stadion An der Alten Försterei in Berlin, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270101063000 +0100" stop="20270101083000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus der Allianz Arena München, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270101083000 +0100" stop="20270101084500 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Programminformation</title>
+  <category>Special</category>
+</programme>
+<programme start="20270101084500 +0100" stop="20270101164500 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270101164500 +0100" stop="20270102004500 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270102004500 +0100" stop="20270102060000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270102060000 +0100" stop="20270102140000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270102140000 +0100" stop="20270102220000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270102220000 +0100" stop="20270103060000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270103060000 +0100" stop="20270103140000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270103140000 +0100" stop="20270103220000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270103220000 +0100" stop="20270104060000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270104060000 +0100" stop="20270104110000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270104110000 +0100" stop="20270104130000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus der MHPArena in Stuttgart.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270104130000 +0100" stop="20270104150000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus dem RheinEnergieSTADION, Köln, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270104150000 +0100" stop="20270104170000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus dem Signal Iduna Park, Dortmund, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270104170000 +0100" stop="20270104190000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus der Ursapharm-Arena an der Kaiserlinde in Spiesen-Elversberg, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270104190000 +0100" stop="20270104210000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus der VELTINS-Arena, Gelsenkirchen, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270104210000 +0100" stop="20270104223000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Mythos Schalke - Ein Leben lang</title>
+  <desc>Die Entwicklung des FC Schalke 04 in der 2. Bundesliga reichte vom Abstiegskampf der Liga bis hin zum umjubelten Aufstieg im Jahr 2026. Mit einzigartigen Blicken hinter die Kulissen wird dabei auch die Bedeutung und Größe des Vereins nachgezeichnet.</desc>
+  <category>Soccer</category>
+</programme>
+<programme start="20270104223000 +0100" stop="20270105003000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus der Allianz Arena München, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105003000 +0100" stop="20270105023000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus dem Volksparkstadion, Hamburg, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105023000 +0100" stop="20270105043000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus der MEWA Arena in Mainz, Rheinland-Pfalz, Deutschland.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105043000 +0100" stop="20270105044500 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Programminformation</title>
+  <category>Special</category>
+</programme>
+<programme start="20270105044500 +0100" stop="20270105064500 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>BL</title>
+  <desc>Aus der MHPArena in Stuttgart.</desc>
+  <category>Sports</category>
+</programme>
+<programme start="20270105064500 +0100" stop="20270105081500 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Mythos Schalke - Ein Leben lang</title>
+  <desc>Die Entwicklung des FC Schalke 04 in der 2. Bundesliga reichte vom Abstiegskampf der Liga bis hin zum umjubelten Aufstieg im Jahr 2026. Mit einzigartigen Blicken hinter die Kulissen wird dabei auch die Bedeutung und Größe des Vereins nachgezeichnet.</desc>
+  <category>Soccer</category>
+</programme>
+<programme start="20270105081500 +0100" stop="20270105083000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Programminformation</title>
+  <category>Special</category>
+</programme>
+<programme start="20270105083000 +0100" stop="20270105163000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270105163000 +0100" stop="20270106003000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270106003000 +0100" stop="20270106060000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270106060000 +0100" stop="20270106140000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270106140000 +0100" stop="20270106220000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270106220000 +0100" stop="20270107060000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270107060000 +0100" stop="20270107140000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270107140000 +0100" stop="20270107220000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270107220000 +0100" stop="20270108060000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
+<programme start="20270108060000 +0100" stop="20270108073000 +0100" channel="pp-live:pengutv~a4_326578">
+  <title>Sendepause</title>
+  <desc>Aktuell liegt eine Sendepause vor und alle Übertragungen sind vorübergehend eingestellt.</desc>
+  <category>Special</category>
+</programme>
 </tv>
